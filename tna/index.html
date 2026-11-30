@@ -82,6 +82,14 @@ textarea{min-height:84px;resize:vertical}
 .yn span{display:block;border:1px solid #C6CFDA;border-radius:6px;padding:.4em 1.1em;font-weight:600;background:#fff}
 .yn input:checked+span{background:var(--night);border-color:var(--night);color:#fff}
 .yn input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.seg.three{grid-template-columns:repeat(3,1fr)}
+.seg.three span{font-weight:500;font-size:.95rem}
+.sug{font-family:var(--body);font-weight:500;font-size:.82rem;color:#7A5A00;background:#FBF3DD;border-radius:999px;padding:.1em .7em;margin-inline-start:8px}
+.legend{background:#F6F8FA;border-radius:8px;padding:14px 18px;margin-bottom:8px;font-size:.94rem}
+.legend summary{cursor:pointer;font-weight:600;color:var(--night)}
+.legend ol,.legend ul{margin:6px 0 0;padding-inline-start:1.3em}
+.legend ul.plain{list-style:none;padding:0}
+.legend .grid2{margin-top:10px;gap:10px 26px}
 .gapbox{background:#F6F8FA;border-radius:8px;padding:18px 20px;margin-top:18px}
 .gapbox>h3{font-size:1.12rem}
 .actions{display:flex;justify-content:space-between;gap:12px;margin-top:26px;flex-wrap:wrap}
@@ -123,7 +131,7 @@ footer .wrap{max-width:1120px;display:flex;justify-content:space-between;gap:14p
 footer a{color:inherit}
 [hidden]{display:none!important}
 .ltr{direction:ltr;unicode-bidi:isolate}
-@media (max-width:640px){table{font-size:.9rem}th,td{padding:9px 4px}.bar{min-width:38px}td:first-child{min-width:8.5em}.card{padding:22px 18px}.grid2{grid-template-columns:1fr}.scale{grid-template-columns:1fr}.ends{grid-column:1}header nav a.hide-s{display:none}.rhead{flex-direction:column}}
+@media (max-width:640px){table{font-size:.9rem}th,td{padding:9px 4px}.bar{min-width:38px}td:first-child{min-width:7.5em}th:nth-child(4),td:nth-child(4){display:none}.card{padding:22px 18px}.grid2{grid-template-columns:1fr}.scale{grid-template-columns:1fr}.ends{grid-column:1}header nav a.hide-s{display:none}.rhead{flex-direction:column}}
 @media print{
   body{background:#fff;font-size:12pt}
   header,footer,.lead,.prog,.actions,.cta .row,.noprint{display:none!important}
@@ -193,13 +201,22 @@ en:{
        s1:"Demand planning and forecasting",s2:"Inventory control",s3:"Sourcing and supplier management",s4:"Warehousing and logistics",
        p1:"Planning and scheduling work",p2:"Managing risks and changes",p3:"Clear roles and cross-team coordination",
        k1:"Communication and reporting",k2:"Time management and prioritising",k3:"Supervising and leading people"},
- s4h:"How does the team rate today?", s4p:"For each capability, say how much it matters for the result you chose, and how well the team does it today.",
- imp:"Importance", cur:"Level today", lowHigh:["Low","High"], weakStrong:["Weak","Strong"],
- s5h:"Why does the gap exist?", s5p:"These are the biggest gaps. Four quick questions on each tell us whether training is the right fix.",
- rq:["Do people know exactly what good performance looks like here?","Could they do it well if they really had to?","Do they have the time, tools and systems to do it?","Do they get feedback, and does doing it well matter to them?"],
+ s4h:"How does the team rate today?", s4p:"For each capability, rate how much it matters for the result you chose, how well the team does it today, and how many people the gap affects.",
+ imp:"Importance", cur:"Level today", reach:"People affected", lowHigh:["Low","High"], weakStrong:["Weak","Strong"],
+ reachOpt:["A few","About half","Most"],
+ legH:"What the numbers mean", legCur:"Level today", legImp:"Importance",
+ curA:["Rarely done, or done differently every time","Done, but the results are unreliable","Done adequately, with regular problems","Done well, with occasional problems","Done consistently well, and reviewed"],
+ impA:{1:"Little effect on the result",3:"A clear effect on the result",5:"The result depends on it"},
+ sug:"Suggested for this type of team",
+ fMetric:"How is that result measured? <small>(optional, but it makes the report much stronger)</small>", phMetric:"For example: error rate, days to complete a request",
+ fNow:"Value today", fTarget:"Target",
+ s5h:"Why does the gap exist?", s5p:"These are the biggest gaps. Six quick questions on each tell us whether training is the right fix.",
+ rq:["Do people know exactly what good performance looks like here, and do they get feedback on it?","Could they do it well if they really had to?","Do they have the time, tools and systems to do it?","Does doing it well make any difference to them, in recognition, pay or career?","Are the right people in these roles, with a workload that allows it?","Do people want to do this part of the job?"],
  yes:"Yes", no:"No", unsure:"Not sure",
  s6h:"Is the team ready for training?", s6p:"Three conditions decide whether training turns into results.",
  rd:["A manager is willing to sponsor this and follow up afterwards","People can be released from work to attend","There is a number we can use to see whether it worked"],
+ rMeasure:"How success will be measured", mNow:"today", mTarget:"target", mNone:"No measure was given. Choose one number to track before and after, otherwise nobody can show the training worked.",
+ priNote:"Priority combines importance, the size of the gap and how many people it affects.", privacy:"Privacy notice",
  s7h:"Where should we send your report?", s7p:"Your report appears on the next screen. We ask for your work details so we can follow up with you and answer questions about it.",
  fName:"Your name", fCompany:"Company", fTitle:"Job title", fEmail:"Work email", fPhone:"Mobile <small>(optional)</small>",
  consent:"I agree that Polaris may contact me about this report. Polaris does not share these details with anyone.",
@@ -211,12 +228,12 @@ en:{
      n:"The priority is <b>{cap}</b>, but the answers suggest training alone will not fix it. Start with the actions listed below.",
      u:"The priority is <b>{cap}</b>. The cause is not clear yet, so observe the work or interview the team before committing budget."},
  rGoal:"Result the team wants to improve", rProblem:"The problem in your words",
- rPri:"Priority of each capability", thCap:"Capability", thImp:"Importance", thCur:"Today", thGap:"Gap", thPri:"Priority",
+ rPri:"Priority of each capability", thCap:"Capability", thImp:"Importance", thCur:"Today", thGap:"Gap", thPri:"Priority", thReach:"Affects",
  pri:{h:"High",m:"Medium",l:"Low"},
  rDiag:"What is behind the top gaps", cause:"Likely causes", rec:"Recommended action",
  v:{t:"Training is the right fix",p:"Training will help, with conditions",n:"Training alone will not fix this",u:"Cause not clear yet"},
- c:{skill:"People lack the knowledge or skill to do it well",expect:"The expected standard is not clear to people",res:"Time, tools or systems are getting in the way",fb:"There is little feedback, or doing it well makes no difference to people"},
- a:{skill:"Run training built around this team's own work: {prog}.",expect:"Before any training, write down the standard: what good looks like, with examples. A one-page guide is often enough.",res:"Fix the obstacle first: workload, tools, system access or the process itself. Training people to do what the system prevents wastes the budget.",fb:"Agree how managers will give feedback and what doing it well means for people. Without this, skills learned in training fade within weeks.",u:"Spend a day observing the work and talk to three or four people in the team. Then run this analysis again."},
+ c:{skill:"People lack the knowledge or skill to do it well",expect:"The expected standard is unclear, or people get no feedback on it",res:"Time, tools or systems are getting in the way",inc:"Doing it well makes no difference to people",cap:"The role or the workload does not fit the people in it",mot:"People are reluctant to do this part of the job"},
+ a:{skill:"Run training built around this team's own work: {prog}.",expect:"Before any training, write down the standard: what good looks like, with examples. A one-page guide is often enough.",res:"Fix the obstacle first: workload, tools, system access or the process itself. Training people to do what the system prevents wastes the budget.",inc:"Agree what doing it well means for people: recognition, appraisal or progression. Without this, skills learned in training fade within weeks.",cap:"Review who is in the role and how much they carry. Training cannot fix a poor fit or an impossible workload.",mot:"Find out why people avoid it by talking to them. Training does not create motivation, and the reason is often one of the other causes.",u:"Spend a day observing the work and talk to three or four people in the team. Then run this analysis again."},
  progs:{q:"a Quality and Lean Six Sigma programme, from a short workshop up to Green Belt",s:"a Supply chain programme built on your own products and suppliers",p:"the Challenge of Egypt simulation, where the team practises this on a project it can afford to get wrong",k:"a Skills development programme designed for this group"},
  rReady:"Readiness for training", readyAll:"All three conditions are in place. Training has a good chance of turning into results.",
  readyMiss:"Sort these out before the first session:", rdMiss:["Name a manager who will sponsor the training and follow up on it","Agree with line managers when people can be released","Choose one number to measure before and after"],
@@ -244,13 +261,22 @@ ar:{
        s1:"تخطيط الطلب والتنبؤ به",s2:"ضبط المخزون",s3:"الشراء وإدارة الموردين",s4:"المخازن واللوجستيات",
        p1:"تخطيط العمل وجدولته",p2:"إدارة المخاطر والتغييرات",p3:"وضوح الأدوار والتنسيق بين الفرق",
        k1:"التواصل وإعداد التقارير",k2:"إدارة الوقت وترتيب الأولويات",k3:"الإشراف وقيادة الأفراد"},
- s4h:"ما مستوى الفريق اليوم؟", s4p:"لكل قدرة، حدّد أهميتها للنتيجة التي اخترتها، ومستوى الفريق فيها اليوم.",
- imp:"الأهمية", cur:"المستوى اليوم", lowHigh:["منخفضة","عالية"], weakStrong:["ضعيف","قوي"],
- s5h:"لماذا توجد الفجوة؟", s5p:"هذه أكبر الفجوات. أربعة أسئلة سريعة عن كل واحدة توضّح هل التدريب هو الحل المناسب.",
- rq:["هل يعرف الأفراد بوضوح ما هو الأداء الجيد المطلوب هنا؟","هل يستطيعون أداءها جيدًا لو اضطروا لذلك فعلًا؟","هل لديهم الوقت والأدوات والأنظمة اللازمة؟","هل يحصلون على ملاحظات على أدائهم، وهل يفرق معهم أن يؤدوها جيدًا؟"],
+ s4h:"ما مستوى الفريق اليوم؟", s4p:"لكل قدرة، حدّد أهميتها للنتيجة التي اخترتها، ومستوى الفريق فيها اليوم، وعدد من تؤثر عليهم الفجوة.",
+ imp:"الأهمية", cur:"المستوى اليوم", reach:"عدد المتأثرين", lowHigh:["منخفضة","عالية"], weakStrong:["ضعيف","قوي"],
+ reachOpt:["قليلون","نحو النصف","الأغلبية"],
+ legH:"معنى الأرقام", legCur:"المستوى اليوم", legImp:"الأهمية",
+ curA:["لا تُنفَّذ إلا نادرًا، أو تُنفَّذ بطريقة مختلفة كل مرة","تُنفَّذ، لكن النتائج غير مضمونة","تُنفَّذ بشكل مقبول مع مشكلات متكررة","تُنفَّذ جيدًا مع مشكلات قليلة","تُنفَّذ جيدًا بثبات، وتُراجَع بانتظام"],
+ impA:{1:"أثرها على النتيجة ضعيف",3:"أثرها على النتيجة واضح",5:"النتيجة تعتمد عليها"},
+ sug:"مقترحة لهذا النوع من الفرق",
+ fMetric:"كيف تُقاس هذه النتيجة؟ <small>(اختياري، لكنه يقوّي التقرير كثيرًا)</small>", phMetric:"مثال: نسبة الأخطاء، عدد أيام إنجاز الطلب",
+ fNow:"القيمة اليوم", fTarget:"المستهدف",
+ s5h:"لماذا توجد الفجوة؟", s5p:"هذه أكبر الفجوات. ستة أسئلة سريعة عن كل واحدة توضّح هل التدريب هو الحل المناسب.",
+ rq:["هل يعرف الأفراد بوضوح ما هو الأداء الجيد المطلوب هنا، وهل يحصلون على ملاحظات عليه؟","هل يستطيعون أداءها جيدًا لو اضطروا لذلك فعلًا؟","هل لديهم الوقت والأدوات والأنظمة اللازمة؟","هل يفرق معهم أن يؤدوها جيدًا، في التقدير أو الأجر أو المسار الوظيفي؟","هل الأشخاص المناسبون في هذه الأدوار، وحجم العمل يسمح بذلك؟","هل يرغب الأفراد في أداء هذا الجزء من العمل؟"],
  yes:"نعم", no:"لا", unsure:"غير متأكد",
  s6h:"هل الفريق جاهز للتدريب؟", s6p:"ثلاثة شروط تحدد هل سيتحول التدريب إلى نتائج.",
  rd:["يوجد مدير مستعد لرعاية التدريب ومتابعة ما بعده","يمكن تفريغ الأفراد من العمل للحضور","يوجد رقم نقيس به هل نجح التدريب"],
+ rMeasure:"كيف سيُقاس النجاح", mNow:"اليوم", mTarget:"المستهدف", mNone:"لم يُحدَّد مقياس. اختر رقمًا واحدًا تتابعه قبل التدريب وبعده، وإلا لن يستطيع أحد إثبات أن التدريب نجح.",
+ priNote:"الأولوية تجمع بين الأهمية وحجم الفجوة وعدد المتأثرين بها.", privacy:"إشعار الخصوصية",
  s7h:"إلى من نرسل التقرير؟", s7p:"سيظهر تقريرك في الشاشة التالية. نطلب بيانات عملك لنتابع معك ونجيب عن أي سؤال حوله.",
  fName:"الاسم", fCompany:"الشركة", fTitle:"المسمى الوظيفي", fEmail:"البريد الإلكتروني للشركة", fPhone:"الموبايل <small>(اختياري)</small>",
  consent:"أوافق على أن تتواصل معي Polaris بخصوص هذا التقرير. Polaris لا تشارك هذه البيانات مع أي جهة.",
@@ -262,12 +288,12 @@ ar:{
      n:"الأولوية هي <b>{cap}</b>، لكن الإجابات تشير إلى أن التدريب وحده لن يحلها. ابدأ بالإجراءات المذكورة أدناه.",
      u:"الأولوية هي <b>{cap}</b>. السبب غير واضح بعد، فراقب العمل أو قابل الفريق قبل تخصيص ميزانية."},
  rGoal:"النتيجة التي يريد الفريق تحسينها", rProblem:"المشكلة بكلماتك",
- rPri:"أولوية كل قدرة", thCap:"القدرة", thImp:"الأهمية", thCur:"اليوم", thGap:"الفجوة", thPri:"الأولوية",
+ rPri:"أولوية كل قدرة", thCap:"القدرة", thImp:"الأهمية", thCur:"اليوم", thGap:"الفجوة", thPri:"الأولوية", thReach:"المتأثرون",
  pri:{h:"عالية",m:"متوسطة",l:"منخفضة"},
  rDiag:"ما وراء أكبر الفجوات", cause:"الأسباب المرجحة", rec:"الإجراء المقترح",
  v:{t:"التدريب هو الحل المناسب",p:"التدريب سيفيد بشروط",n:"التدريب وحده لن يحل هذه الفجوة",u:"السبب غير واضح بعد"},
- c:{skill:"الأفراد تنقصهم المعرفة أو المهارة لأدائها جيدًا",expect:"مستوى الأداء المطلوب غير واضح للأفراد",res:"الوقت أو الأدوات أو الأنظمة تعوق الأداء",fb:"الملاحظات على الأداء قليلة، أو لا يفرق مع الأفراد أن يؤدوها جيدًا"},
- a:{skill:"نفّذ تدريبًا مبنيًا على عمل هذا الفريق نفسه: {prog}.",expect:"قبل أي تدريب، اكتب المعيار: ما هو الأداء الجيد، مع أمثلة. دليل من صفحة واحدة يكفي غالبًا.",res:"عالج العائق أولًا: ضغط العمل أو الأدوات أو صلاحيات النظام أو الإجراء نفسه. تدريب الأفراد على ما يمنعهم النظام من تطبيقه يضيّع الميزانية.",fb:"اتفق على طريقة تقديم المديرين للملاحظات، وعلى ما يعنيه الأداء الجيد للأفراد. بدون ذلك تختفي مهارات التدريب خلال أسابيع.",u:"خصّص يومًا لمراقبة العمل وتحدث مع ثلاثة أو أربعة من الفريق، ثم أعد هذا التحليل."},
+ c:{skill:"الأفراد تنقصهم المعرفة أو المهارة لأدائها جيدًا",expect:"مستوى الأداء المطلوب غير واضح، أو لا يحصل الأفراد على ملاحظات عليه",res:"الوقت أو الأدوات أو الأنظمة تعوق الأداء",inc:"لا يفرق مع الأفراد أن يؤدوها جيدًا",cap:"الدور أو حجم العمل لا يناسب من يشغلونه",mot:"الأفراد لا يرغبون في أداء هذا الجزء من العمل"},
+ a:{skill:"نفّذ تدريبًا مبنيًا على عمل هذا الفريق نفسه: {prog}.",expect:"قبل أي تدريب، اكتب المعيار: ما هو الأداء الجيد، مع أمثلة. دليل من صفحة واحدة يكفي غالبًا.",res:"عالج العائق أولًا: ضغط العمل أو الأدوات أو صلاحيات النظام أو الإجراء نفسه. تدريب الأفراد على ما يمنعهم النظام من تطبيقه يضيّع الميزانية.",inc:"اتفق على ما يعنيه الأداء الجيد للأفراد: تقدير أو تقييم أو ترقٍّ. بدون ذلك تختفي مهارات التدريب خلال أسابيع.",cap:"راجع من يشغل الدور وحجم ما يتحمله. التدريب لا يعالج عدم ملاءمة الشخص للدور ولا حجم عمل مستحيلًا.",mot:"اعرف سبب تجنّبهم لهذا العمل بالحديث معهم. التدريب لا يصنع الرغبة، والسبب غالبًا أحد الأسباب الأخرى.",u:"خصّص يومًا لمراقبة العمل وتحدث مع ثلاثة أو أربعة من الفريق، ثم أعد هذا التحليل."},
  progs:{q:"برنامج في الجودة و Lean Six Sigma، من ورشة قصيرة حتى Green Belt",s:"برنامج في سلاسل الإمداد مبني على منتجاتك ومورديك",p:"محاكاة Challenge of Egypt، حيث يتدرب الفريق على ذلك في مشروع يحتمل الخطأ",k:"برنامج لتنمية المهارات مصمم لهذه المجموعة"},
  rReady:"الجاهزية للتدريب", readyAll:"الشروط الثلاثة متوفرة. فرصة تحول التدريب إلى نتائج جيدة.",
  readyMiss:"عالج هذه النقاط قبل أول جلسة:", rdMiss:["حدّد مديرًا يرعى التدريب ويتابع ما بعده","اتفق مع المديرين المباشرين على مواعيد تفريغ الأفراد","اختر رقمًا واحدًا تقيسه قبل التدريب وبعده"],
@@ -280,13 +306,15 @@ ar:{
 var FREE = ["gmail.com","googlemail.com","yahoo.com","yahoo.co.uk","ymail.com","hotmail.com","hotmail.co.uk","outlook.com","outlook.sa","live.com","msn.com","icloud.com","me.com","aol.com","proton.me","protonmail.com","gmx.com","mail.com","yandex.com","zoho.com"];
 var CAPS = {q:["q1","q2","q3","q4"],s:["s1","s2","s3","s4"],p:["p1","p2","p3"],k:["k1","k2","k3"]};
 var TOTAL = 7;
-var S = {step:1, team:"", size:"", func:"", goals:[], note:"", caps:[], imp:{}, cur:{}, rc:{}, rd:{}, name:"", company:"", title:"", email:"", phone:"", consent:false};
+var ORDER = ["qpks","sqpk","qpks","pkqs","kqps","qkps","qpks"];
+var REACH = [0.6,0.8,1];
+var S = {step:1, team:"", size:"", func:"", goals:[], note:"", metric:"", mnow:"", mtarget:"", caps:[], imp:{}, cur:{}, reach:{}, rc:{}, rd:{}, name:"", company:"", title:"", email:"", phone:"", consent:false};
 var lang = (function(){ try{var s=localStorage.getItem("tnaLang"); if(s) return s;}catch(e){} return (navigator.language||"en").toLowerCase().indexOf("ar")===0?"ar":"en"; })();
 var app = document.getElementById("app");
 function t(k){ return T[lang][k]; }
 function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
 function areaOf(id){ return id.charAt(0); }
-function pri(id){ return S.imp[id]*(5-S.cur[id]); }
+function pri(id){ return Math.round(S.imp[id]*(5-S.cur[id])*REACH[S.reach[id]]*10)/10; }
 function level(p){ return p>=12?"h":p>=6?"m":"l"; }
 function ranked(){ return S.caps.slice().sort(function(a,b){ return pri(b)-pri(a) || S.imp[b]-S.imp[a]; }); }
 function top(){ return ranked().filter(function(id){return pri(id)>0;}).slice(0,3); }
@@ -328,17 +356,20 @@ function render(){
   } else if(S.step===2){
     var g=t("goals"); h=head("s2h","s2p")+'<div class="chips">';
     Object.keys(g).forEach(function(k){ h+='<label><input type="checkbox" name="goal" value="'+k+'"'+(S.goals.indexOf(k)>-1?' checked':'')+'><span>'+g[k]+'</span></label>'; });
-    h+='</div><label class="f" for="note">'+t("fGoalNote")+'</label><textarea id="note">'+esc(S.note)+'</textarea>';
+    h+='</div><label class="f" for="note">'+t("fGoalNote")+'</label><textarea id="note">'+esc(S.note)+'</textarea>'+
+      '<label class="f" for="metric">'+t("fMetric")+'</label><input type="text" id="metric" value="'+esc(S.metric)+'" placeholder="'+esc(t("phMetric"))+'" autocomplete="off">'+
+      '<div class="grid2"><div><label class="f" for="mnow">'+t("fNow")+'</label><input type="text" id="mnow" value="'+esc(S.mnow)+'" autocomplete="off"></div><div><label class="f" for="mtarget">'+t("fTarget")+'</label><input type="text" id="mtarget" value="'+esc(S.mtarget)+'" autocomplete="off"></div></div>';
   } else if(S.step===3){
     h=head("s3h","s3p");
-    Object.keys(CAPS).forEach(function(a){ h+='<div class="group"><h3>'+t("areas")[a]+'</h3><div class="chips">';
+    (ORDER[S.func]||"qspk").split("").forEach(function(a,ai){ h+='<div class="group"><h3>'+t("areas")[a]+(ai===0?' <span class="sug">'+t("sug")+'</span>':'')+'</h3><div class="chips">';
       CAPS[a].forEach(function(id){ h+='<label><input type="checkbox" name="cap" value="'+id+'"'+(S.caps.indexOf(id)>-1?' checked':'')+'><span>'+t("caps")[id]+'</span></label>'; });
       h+='</div></div>'; });
   } else if(S.step===4){
-    h=head("s4h","s4p");
+    h=head("s4h","s4p")+'<details class="legend" open><summary>'+t("legH")+'</summary><div class="grid2"><div><b>'+t("legCur")+'</b><ol>'+t("curA").map(function(x){return '<li>'+x+'</li>';}).join("")+'</ol></div><div><b>'+t("legImp")+'</b><ul class="plain"><li><b>1</b> '+t("impA")[1]+'</li><li><b>3</b> '+t("impA")[3]+'</li><li><b>5</b> '+t("impA")[5]+'</li></ul></div></div></details>';
     S.caps.forEach(function(id){ h+='<div class="rate"><h3>'+t("caps")[id]+'</h3>'+
       '<div class="scale"><span>'+t("imp")+'</span>'+seg("imp_"+id,S.imp[id])+'<div class="ends"><span>'+t("lowHigh")[0]+'</span><span>'+t("lowHigh")[1]+'</span></div></div>'+
-      '<div class="scale"><span>'+t("cur")+'</span>'+seg("cur_"+id,S.cur[id])+'<div class="ends"><span>'+t("weakStrong")[0]+'</span><span>'+t("weakStrong")[1]+'</span></div></div></div>'; });
+      '<div class="scale"><span>'+t("cur")+'</span>'+seg("cur_"+id,S.cur[id])+'<div class="ends"><span>'+t("weakStrong")[0]+'</span><span>'+t("weakStrong")[1]+'</span></div></div>'+
+      '<div class="scale"><span>'+t("reach")+'</span><div class="seg three">'+t("reachOpt").map(function(x,i){return '<label><input type="radio" name="reach_'+id+'" value="'+i+'"'+(S.reach[id]===i?' checked':'')+'><span>'+x+'</span></label>';}).join("")+'</div></div></div>'; });
   } else if(S.step===5){
     h=head("s5h","s5p");
     top().forEach(function(id){ h+='<div class="gapbox"><h3>'+t("caps")[id]+'</h3>';
@@ -353,7 +384,7 @@ function render(){
       '<div><label class="f" for="title">'+t("fTitle")+'</label><input type="text" id="title" value="'+esc(S.title)+'" autocomplete="organization-title"></div>'+
       '<div><label class="f" for="email">'+t("fEmail")+'</label><input type="email" id="email" value="'+esc(S.email)+'" autocomplete="email" dir="ltr"></div>'+
       '<div><label class="f" for="phone">'+t("fPhone")+'</label><input type="tel" id="phone" value="'+esc(S.phone)+'" autocomplete="tel" dir="ltr"></div></div>'+
-      '<label class="consent"><input type="checkbox" id="consent"'+(S.consent?' checked':'')+'><span>'+t("consent")+'</span></label>';
+      '<label class="consent"><input type="checkbox" id="consent"'+(S.consent?' checked':'')+'><span>'+t("consent")+' <a href="/privacy/" target="_blank" rel="noopener">'+t("privacy")+'</a></span></label>';
   }
   app.innerHTML=h+foot(S.step===7);
   document.getElementById("next").addEventListener("click",next);
@@ -366,10 +397,10 @@ function radio(name){ var e=document.querySelector('input[name="'+name+'"]:check
 
 function collect(){
   if(S.step===1){ S.team=val("team"); S.size=val("size"); S.func=val("func"); }
-  else if(S.step===2){ S.goals=checked("goal"); S.note=val("note"); }
+  else if(S.step===2){ S.goals=checked("goal"); S.note=val("note"); S.metric=val("metric"); S.mnow=val("mnow"); S.mtarget=val("mtarget"); }
   else if(S.step===3){ S.caps=checked("cap"); }
-  else if(S.step===4){ S.caps.forEach(function(id){ var a=radio("imp_"+id),b=radio("cur_"+id); if(a) S.imp[id]=+a; if(b) S.cur[id]=+b; }); }
-  else if(S.step===5){ top().forEach(function(id){ S.rc[id]=[0,1,2,3].map(function(i){ return radio("rc_"+id+"_"+i); }); }); }
+  else if(S.step===4){ S.caps.forEach(function(id){ var a=radio("imp_"+id),b=radio("cur_"+id),c=radio("reach_"+id); if(a) S.imp[id]=+a; if(b) S.cur[id]=+b; if(c!==undefined) S.reach[id]=+c; }); }
+  else if(S.step===5){ top().forEach(function(id){ S.rc[id]=[0,1,2,3,4,5].map(function(i){ return radio("rc_"+id+"_"+i); }); }); }
   else if(S.step===6){ [0,1,2].forEach(function(i){ var v=radio("rd_"+i); if(v) S.rd[i]=v; }); }
   else if(S.step===7){ S.name=val("name"); S.company=val("company"); S.title=val("title"); S.email=val("email").toLowerCase(); S.phone=val("phone"); S.consent=document.getElementById("consent").checked; }
 }
@@ -377,8 +408,8 @@ function validate(){
   if(S.step===1) return (S.team&&S.size!==""&&S.func!=="")?"":"eReq";
   if(S.step===2) return S.goals.length?"":"ePick";
   if(S.step===3) return S.caps.length>=2?"":"eCaps";
-  if(S.step===4) return S.caps.every(function(id){return S.imp[id]&&S.cur[id];})?"":"eRate";
-  if(S.step===5) return top().every(function(id){return (S.rc[id]||[]).filter(Boolean).length===4;})?"":"eAns";
+  if(S.step===4) return S.caps.every(function(id){return S.imp[id]&&S.cur[id]&&S.reach[id]!==undefined;})?"":"eRate";
+  if(S.step===5) return top().every(function(id){return (S.rc[id]||[]).filter(Boolean).length===6;})?"":"eAns";
   if(S.step===6) return [0,1,2].every(function(i){return S.rd[i];})?"":"eAns";
   if(S.step===7){
     if(!(S.name&&S.company&&S.title&&S.email)) return "eReq";
@@ -402,7 +433,9 @@ function diagnose(id){
   if(r[1]!=="y") causes.push("skill");
   if(r[0]!=="y") causes.push("expect");
   if(r[2]!=="y") causes.push("res");
-  if(r[3]!=="y") causes.push("fb");
+  if(r[3]!=="y") causes.push("inc");
+  if(r[4]!=="y") causes.push("cap");
+  if(r[5]!=="y") causes.push("mot");
   var v = !causes.length ? "u" : causes.indexOf("skill")<0 ? "n" : causes.length===1 ? "t" : "p";
   return {v:v, causes:causes};
 }
@@ -413,10 +446,10 @@ function report(){
   var r=ranked(), tp=top(), h="";
   h+='<div class="rhead"><div><h2 id="sh" tabindex="-1">'+t("rTitle")+'</h2><div class="rmeta">'+t("rFor")+': <b>'+esc(S.name)+'</b>, '+esc(S.company)+'<br>'+t("rTeam")+': <b>'+esc(S.team)+'</b> ('+t("size")[S.size]+') &nbsp; '+t("rDate")+': <span class="ltr">'+fmtDate()+'</span></div></div><img src="/assets/polaris-logo.png" alt="Polaris Human Development"></div>';
   if(tp.length){ var d0=diagnose(tp[0]); h+='<p class="headline">'+t("hl")[d0.v].replace("{cap}",t("caps")[tp[0]])+'</p>'; }
-  h+='<div class="rsec" style="margin-top:0"><h3>'+t("rGoal")+'</h3><p>'+S.goals.map(function(k){return t("goals")[k];}).join(lang==="ar"?"، ":", ")+'.</p>'+(S.note?'<p><b>'+t("rProblem")+':</b> '+esc(S.note)+'</p>':'')+'</div>';
-  h+='<div class="rsec"><h3>'+t("rPri")+'</h3><table><thead><tr><th>'+t("thCap")+'</th><th>'+t("thImp")+'</th><th>'+t("thCur")+'</th><th>'+t("thGap")+'</th><th>'+t("thPri")+'</th></tr></thead><tbody>';
-  r.forEach(function(id){ var p=pri(id),l=level(p); h+='<tr><td>'+t("caps")[id]+'</td><td>'+S.imp[id]+'/5</td><td>'+S.cur[id]+'/5</td><td><div class="bar"><i style="width:'+(p/20*100)+'%"></i></div></td><td><span class="tag '+l+'">'+t("pri")[l]+'</span></td></tr>'; });
-  h+='</tbody></table></div>';
+  h+='<div class="rsec" style="margin-top:0"><h3>'+t("rGoal")+'</h3><p>'+S.goals.map(function(k){return t("goals")[k];}).join(lang==="ar"?"، ":", ")+'.</p>'+(S.note?'<p><b>'+t("rProblem")+':</b> '+esc(S.note)+'</p>':'')+'<p><b>'+t("rMeasure")+':</b> '+(S.metric?esc(S.metric)+(S.mnow?' ('+t("mNow")+': '+esc(S.mnow)+(S.mtarget?(lang==="ar"?"، ":", ")+t("mTarget")+': '+esc(S.mtarget):'')+')':''):t("mNone"))+'</p></div>';
+  h+='<div class="rsec"><h3>'+t("rPri")+'</h3><table><thead><tr><th>'+t("thCap")+'</th><th>'+t("thImp")+'</th><th>'+t("thCur")+'</th><th>'+t("thReach")+'</th><th>'+t("thGap")+'</th><th>'+t("thPri")+'</th></tr></thead><tbody>';
+  r.forEach(function(id){ var p=pri(id),l=level(p); h+='<tr><td>'+t("caps")[id]+'</td><td>'+S.imp[id]+'/5</td><td>'+S.cur[id]+'/5</td><td>'+t("reachOpt")[S.reach[id]]+'</td><td><div class="bar"><i style="width:'+(p/20*100)+'%"></i></div></td><td><span class="tag '+l+'">'+t("pri")[l]+'</span></td></tr>'; });
+  h+='</tbody></table><p class="note">'+t("priNote")+'</p></div>';
   if(tp.length){
     h+='<div class="rsec"><h3>'+t("rDiag")+'</h3>';
     tp.forEach(function(id){ var d=diagnose(id);
@@ -435,7 +468,7 @@ function report(){
   h+='<p class="disc">'+t("disc")+'</p><div class="actions noprint"><button class="btn btn-ghost" type="button" id="again">'+t("again")+'</button><span></span></div>';
   app.innerHTML=h;
   document.getElementById("print").addEventListener("click",function(){ window.print(); });
-  document.getElementById("again").addEventListener("click",function(){ S.step=1; S.team="";S.size="";S.func="";S.goals=[];S.note="";S.caps=[];S.imp={};S.cur={};S.rc={};S.rd={}; render(); focusTop(); });
+  document.getElementById("again").addEventListener("click",function(){ S.step=1; S.team="";S.size="";S.func="";S.goals=[];S.note="";S.metric="";S.mnow="";S.mtarget="";S.caps=[];S.imp={};S.cur={};S.reach={};S.rc={};S.rd={}; render(); focusTop(); });
 }
 function summaryLines(){
   return top().map(function(id,i){ var d=diagnose(id); return (i+1)+". "+T[lang].caps[id]+" ("+T[lang].pri[level(pri(id))]+") - "+T[lang].v[d.v]; });
@@ -449,7 +482,8 @@ function sendLead(){
   try{
     var en=T.en, data={name:S.name,company:S.company,title:S.title,email:S.email,phone:S.phone,team:S.team,size:en.size[S.size],func:en.func[S.func],
       goals:S.goals.map(function(k){return en.goals[k];}).join("; "),note:S.note,
-      gaps:ranked().map(function(id){ var d=(S.rc[id]?diagnose(id):null); return en.caps[id]+" [imp "+S.imp[id]+", now "+S.cur[id]+", priority "+pri(id)+"]"+(d?" -> "+en.v[d.v]+(d.causes.length?" ("+d.causes.join(", ")+")":""):""); }).join("\n"),
+      metric:(S.metric?S.metric+" | now: "+S.mnow+" | target: "+S.mtarget:""),
+      gaps:ranked().map(function(id){ var d=(S.rc[id]?diagnose(id):null); return en.caps[id]+" [imp "+S.imp[id]+", now "+S.cur[id]+", affects "+en.reachOpt[S.reach[id]]+", priority "+pri(id)+"]"+(d?" -> "+en.v[d.v]+(d.causes.length?" ("+d.causes.join(", ")+")":""):""); }).join("\n"),
       ready:[0,1,2].map(function(i){return en.rd[i]+": "+S.rd[i];}).join("\n"),lang:lang};
     var fd=new URLSearchParams(); Object.keys(LEAD.fields).forEach(function(k){ fd.append(LEAD.fields[k], data[k]||""); });
     fetch(LEAD.url,{method:"POST",mode:"no-cors",body:fd});
