@@ -247,7 +247,7 @@ dict(slug="choosing-simulation-training", prog="sim",
 
 CSS = """
 :root{--night:#0B2038;--nile:#2A6CA6;--gold:#D6A94A;--stone:#E8ECF1;--ink:#14202E;--muted:#55636F;--paper:#fff;--wrap:1120px;
---body:"IBM Plex Sans Arabic","IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+--body:"IBM Plex Sans Arabic","Source Sans 3",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
 *{box-sizing:border-box}
 body{margin:0;font-family:var(--body);font-size:18px;line-height:1.9;color:var(--ink);background:var(--paper)}
 img,svg{max-width:100%;display:block}
@@ -294,7 +294,7 @@ article li{margin-bottom:.45em}
 footer{border-top:1px solid var(--stone);padding:26px 0;margin-top:50px;font-size:.95rem;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{color:inherit}
-.en{direction:ltr;unicode-bidi:isolate}
+.en{direction:ltr;unicode-bidi:isolate;font-family:"Source Sans 3","IBM Plex Sans Arabic",sans-serif}
 @media (max-width:720px){.site-header .wrap{flex-wrap:wrap;padding-top:10px;padding-bottom:10px;gap:10px 18px}.nav{margin-inline-start:0;width:100%;order:3;gap:14px}.nav a{font-size:.9rem}.btn{margin-inline-start:auto}}
 """
 
@@ -316,7 +316,7 @@ HEAD = """<!doctype html>
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/articles/articles.css">
 {jsonld}
 </head>
