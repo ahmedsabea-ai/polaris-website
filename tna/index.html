@@ -178,7 +178,7 @@ footer a{color:inherit}
 (function(){
 "use strict";
 // Where completed leads are recorded. Filled in when the response form is connected.
-var LEAD = {url:"", fields:{}};
+var LEAD = {url:"https://docs.google.com/forms/d/e/1FAIpQLSdDjGjfMaziGHbqfxk-LE2zU2JXvGC1cgaRu6zshiQzJCx2Ww/formResponse", fields:{name:"entry.5211273",company:"entry.1800365789",title:"entry.1815963060",email:"entry.1746194532",phone:"entry.1643597895",teamline:"entry.2049687202",result:"entry.1556876537"}};
 var WA = "201028332844";
 
 var T = {
@@ -485,6 +485,8 @@ function sendLead(){
       metric:(S.metric?S.metric+" | now: "+S.mnow+" | target: "+S.mtarget:""),
       gaps:ranked().map(function(id){ var d=(S.rc[id]?diagnose(id):null); return en.caps[id]+" [imp "+S.imp[id]+", now "+S.cur[id]+", affects "+en.reachOpt[S.reach[id]]+", priority "+pri(id)+"]"+(d?" -> "+en.v[d.v]+(d.causes.length?" ("+d.causes.join(", ")+")":""):""); }).join("\n"),
       ready:[0,1,2].map(function(i){return en.rd[i]+": "+S.rd[i];}).join("\n"),lang:lang};
+    data.teamline=data.team+" | "+data.size+" people | "+data.func;
+    data.result="RESULT WANTED: "+data.goals+"\nMEASURE: "+(data.metric||"-")+"\nPROBLEM: "+(data.note||"-")+"\n\nGAPS:\n"+data.gaps+"\n\nREADINESS:\n"+data.ready+"\n\nLanguage: "+data.lang;
     var fd=new URLSearchParams(); Object.keys(LEAD.fields).forEach(function(k){ fd.append(LEAD.fields[k], data[k]||""); });
     fetch(LEAD.url,{method:"POST",mode:"no-cors",body:fd});
   }catch(e){}
