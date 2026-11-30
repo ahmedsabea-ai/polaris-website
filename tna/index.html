@@ -113,6 +113,17 @@ th{font-size:.84rem;color:var(--muted);font-weight:600}
 .bar i{display:block;height:100%;background:var(--nile);border-radius:4px}
 .tag{display:inline-block;font-size:.82rem;font-weight:700;padding:.15em .7em;border-radius:999px;white-space:nowrap}
 .tag.h{background:#FBE9E0;color:var(--warn)}.tag.m{background:#FBF3DD;color:#7A5A00}.tag.l{background:#E6F2EC;color:var(--good)}
+.exec{border:2px solid var(--night);border-radius:10px;padding:20px 24px;margin:0 0 6px}
+.exec h3{font-size:1.2rem;margin-bottom:8px}
+.exec ul{margin:0;padding-inline-start:1.2em}
+.exec li{margin-bottom:6px}
+.map{display:block;width:100%;max-width:560px;height:auto;margin:10px 0 0;font-family:var(--body)}
+.mbg{fill:#F6F8FA}.mq1{fill:#FBE9E0}.mln{stroke:#C6CFDA;stroke-width:1.5;stroke-dasharray:5 5}
+.mq{font-size:12px;fill:var(--muted);font-weight:600}.mq.a{fill:var(--warn)}.mq.e{text-anchor:end}
+.mt{font-size:13px;fill:var(--muted);text-anchor:middle}.ma{font-size:14px;fill:var(--ink);font-weight:600;text-anchor:middle}
+.mp{stroke:#fff;stroke-width:2}.mp.h{fill:var(--warn)}.mp.m{fill:#B98A00}.mp.l{fill:var(--good)}
+.mn{font-size:14px;font-weight:700;fill:#fff;text-anchor:middle}
+table.plan td.when{font-weight:700;color:var(--night);white-space:nowrap;background:#F6F8FA}
 .rsec{margin-top:32px}
 .rsec h3{font-size:1.2rem;margin-bottom:8px}
 .diag{border:1px solid var(--stone);border-radius:8px;padding:18px 20px;margin-top:14px}
@@ -131,12 +142,12 @@ footer .wrap{max-width:1120px;display:flex;justify-content:space-between;gap:14p
 footer a{color:inherit}
 [hidden]{display:none!important}
 .ltr{direction:ltr;unicode-bidi:isolate}
-@media (max-width:640px){table{font-size:.9rem}th,td{padding:9px 4px}.bar{min-width:38px}td:first-child{min-width:7.5em}th:nth-child(4),td:nth-child(4){display:none}.card{padding:22px 18px}.grid2{grid-template-columns:1fr}.scale{grid-template-columns:1fr}.ends{grid-column:1}header nav a.hide-s{display:none}.rhead{flex-direction:column}}
+@media (max-width:640px){table{font-size:.9rem}th,td{padding:9px 4px}.bar{min-width:38px}td:nth-child(2){min-width:7em}table:not(.plan) th:nth-child(5),table:not(.plan) td:nth-child(5){display:none}table.plan td.when{white-space:normal}.card{padding:22px 18px}.grid2{grid-template-columns:1fr}.scale{grid-template-columns:1fr}.ends{grid-column:1}header nav a.hide-s{display:none}.rhead{flex-direction:column}}
 @media print{
   body{background:#fff;font-size:12pt}
   header,footer,.lead,.prog,.actions,.cta .row,.noprint{display:none!important}
   main{padding:0}.card{border:0;padding:0}.cta{background:#fff;color:#000;border:1px solid #999}.cta h3{color:#000}.cta p{color:#333}
-  .diag,.rsec{break-inside:avoid}
+  .diag,.rsec,.exec{break-inside:avoid}.mq1{fill:#f3dcd0}
 }
 </style>
 </head>
@@ -237,6 +248,16 @@ en:{
  progs:{q:"a Quality and Lean Six Sigma programme, from a short workshop up to Green Belt",s:"a Supply chain programme built on your own products and suppliers",p:"the Challenge of Egypt simulation, where the team practises this on a project it can afford to get wrong",k:"a Skills development programme designed for this group"},
  rReady:"Readiness for training", readyAll:"All three conditions are in place. Training has a good chance of turning into results.",
  readyMiss:"Sort these out before the first session:", rdMiss:["Name a manager who will sponsor the training and follow up on it","Agree with line managers when people can be released","Choose one number to measure before and after"],
+ sumH:"Summary for management", sumWant:"wants to improve", sumTop:"Priority gaps", sumRec:"Recommendation", sumNeed:"Needed from management", sumNone:"Nothing outstanding. The conditions for training are in place.",
+ recT:"Training is recommended for {a} of the {n} priority gaps.", recN:" {b} of them need other actions first or alongside, listed in the plan below.", recZero:"No training is recommended yet. Complete the actions in the plan below, then reassess.",
+ mapH:"Priority map", mapX:"Level today", mapY:"Importance", mapQ:["Act first","Keep it up","Watch","No action needed"], mapNote:"Capabilities in the top-left corner matter most and are weakest today.",
+ planH:"Suggested 90-day plan", planWhen:"When", planWhat:"Action", planWho:"Owner", d30:"Days 1 to 30", d60:"Days 31 to 60", d90:"Days 61 to 90",
+ who:{m:"Team manager",t:"Training department",p:"Training department with Polaris"},
+ pa:{expect:"Write down the standard for “{cap}” and brief the team on it",res:"Remove what blocks “{cap}”: time, tools or system access",inc:"Agree how good performance in “{cap}” is recognised",cap:"Review roles and workload behind “{cap}”",mot:"Talk to the team about why “{cap}” is avoided",u:"Observe the work and interview the team about “{cap}”"},
+ pBase:"Record today's value of the measure: {m}", pBaseNone:"Choose one measure of success and record its value today",
+ pTrain:"Run training on “{cap}” ({prog}), built on the team's own work", pShort:{q:"Quality and Lean Six Sigma",s:"Supply chain",p:"Challenge of Egypt simulation",k:"Skills development"},
+ pFollow:"Managers follow up on how the new skills are applied at work", pMeasure:"Measure again and compare with the starting value", pAgain:"Run this analysis again to see what changed",
+ method:"Method: a performance-gap analysis that follows the needs assessment steps of the Association for Talent Development (ATD), with causes examined using Gilbert's Behavior Engineering Model.",
  ctaH:"Want to go through this report with us?", ctaP:"A 20-minute call, free. We will check the conclusions with you and outline a programme that fits this team.",
  ctaWa:"Send the report to Polaris on WhatsApp", ctaPrint:"Print or save as PDF", again:"Analyse another team",
  disc:"This report is based on one person's assessment of the team, so treat it as a starting point. A full needs analysis also uses interviews, observation and performance data.",
@@ -297,6 +318,16 @@ ar:{
  progs:{q:"برنامج في الجودة و Lean Six Sigma، من ورشة قصيرة حتى Green Belt",s:"برنامج في سلاسل الإمداد مبني على منتجاتك ومورديك",p:"محاكاة Challenge of Egypt، حيث يتدرب الفريق على ذلك في مشروع يحتمل الخطأ",k:"برنامج لتنمية المهارات مصمم لهذه المجموعة"},
  rReady:"الجاهزية للتدريب", readyAll:"الشروط الثلاثة متوفرة. فرصة تحول التدريب إلى نتائج جيدة.",
  readyMiss:"عالج هذه النقاط قبل أول جلسة:", rdMiss:["حدّد مديرًا يرعى التدريب ويتابع ما بعده","اتفق مع المديرين المباشرين على مواعيد تفريغ الأفراد","اختر رقمًا واحدًا تقيسه قبل التدريب وبعده"],
+ sumH:"ملخص للإدارة", sumWant:"يريد تحسين", sumTop:"الفجوات ذات الأولوية", sumRec:"التوصية", sumNeed:"المطلوب من الإدارة", sumNone:"لا شيء معلّق. شروط نجاح التدريب متوفرة.",
+ recT:"يُوصى بالتدريب في {a} من {n} فجوات ذات أولوية.", recN:" {b} منها تحتاج إجراءات أخرى قبل التدريب أو معه، وهي مذكورة في الخطة أدناه.", recZero:"لا يُوصى بالتدريب الآن. أكمل الإجراءات في الخطة أدناه ثم أعد التقييم.",
+ mapH:"خريطة الأولويات", mapX:"المستوى اليوم", mapY:"الأهمية", mapQ:["ابدأ بها","حافظ عليها","راقبها","لا تحتاج إجراء"], mapNote:"القدرات في الركن العلوي الأيسر هي الأهم والأضعف اليوم.",
+ planH:"خطة مقترحة لـ 90 يومًا", planWhen:"متى", planWhat:"الإجراء", planWho:"المسؤول", d30:"الأيام 1 إلى 30", d60:"الأيام 31 إلى 60", d90:"الأيام 61 إلى 90",
+ who:{m:"مدير الفريق",t:"إدارة التدريب",p:"إدارة التدريب مع Polaris"},
+ pa:{expect:"اكتب معيار الأداء في «{cap}» واشرحه للفريق",res:"أزل ما يعوق «{cap}»: الوقت أو الأدوات أو صلاحيات النظام",inc:"اتفق على طريقة تقدير الأداء الجيد في «{cap}»",cap:"راجع الأدوار وحجم العمل المرتبط بـ «{cap}»",mot:"تحدث مع الفريق عن سبب تجنّب «{cap}»",u:"راقب العمل وقابل الفريق بخصوص «{cap}»"},
+ pBase:"سجّل قيمة المقياس اليوم: {m}", pBaseNone:"اختر مقياسًا واحدًا للنجاح وسجّل قيمته اليوم",
+ pTrain:"نفّذ تدريبًا في «{cap}» ({prog}) مبنيًا على عمل الفريق نفسه", pShort:{q:"الجودة و Lean Six Sigma",s:"سلاسل الإمداد",p:"محاكاة Challenge of Egypt",k:"تنمية المهارات"},
+ pFollow:"يتابع المديرون تطبيق المهارات الجديدة في العمل", pMeasure:"أعد القياس وقارن بقيمة البداية", pAgain:"أعد هذا التحليل لترى ما الذي تغيّر",
+ method:"المنهجية: تحليل فجوة الأداء وفق خطوات تقييم الاحتياجات لدى جمعية تطوير المواهب (ATD)، مع فحص الأسباب بنموذج Gilbert لهندسة السلوك.",
  ctaH:"تحب نراجع التقرير معك؟", ctaP:"مكالمة 20 دقيقة مجانًا. نراجع معك الاستنتاجات ونقترح برنامجًا يناسب هذا الفريق.",
  ctaWa:"أرسل التقرير إلى Polaris على واتساب", ctaPrint:"اطبع أو احفظ PDF", again:"حلّل فريقًا آخر",
  disc:"هذا التقرير مبني على تقييم شخص واحد للفريق، فاعتبره نقطة بداية. التحليل الكامل يعتمد أيضًا على المقابلات والملاحظة وبيانات الأداء.",
@@ -441,15 +472,50 @@ function diagnose(id){
 }
 function fmtDate(){ var d=new Date(); return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2); }
 
+function rowsPlan(tp){
+  var P={30:[],60:[],90:[]}, trained=0, seen={};
+  P[30].push([S.metric?t("pBase").replace("{m}",esc(S.metric)+(S.mnow?" ("+esc(S.mnow)+")":"")):t("pBaseNone"),"t"]);
+  tp.forEach(function(id){ var d=diagnose(id), cap=t("caps")[id];
+    if(!d.causes.length) P[30].push([t("pa").u.replace("{cap}",cap),"m"]);
+    d.causes.forEach(function(c){ if(c!=="skill") P[30].push([t("pa")[c].replace("{cap}",cap),"m"]); });
+    if(d.causes.indexOf("skill")>-1){ trained++; P[60].push([t("pTrain").replace("{cap}",cap).replace("{prog}",t("pShort")[areaOf(id)]),"p"]); }
+  });
+  [0,1,2].forEach(function(i){ if(S.rd[i]!=="y" && i!==2) P[30].push([t("rdMiss")[i],"t"]); });
+  if(trained) P[90].push([t("pFollow"),"m"]);
+  P[90].push([t("pMeasure"),"t"]); P[90].push([t("pAgain"),"t"]);
+  return {P:P, trained:trained};
+}
+function mapSvg(r){
+  var W=560,H=380,L=64,R=18,T=18,B=56,pw=W-L-R,ph=H-T-B, used={};
+  function X(v){ return L+(v-0.5)/5*pw; } function Y(v){ return T+ph-(v-0.5)/5*ph; }
+  var g='<svg class="map" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(t("mapH"))+'" direction="ltr">';
+  g+='<rect x="'+L+'" y="'+T+'" width="'+pw+'" height="'+ph+'" class="mbg"/>';
+  var cx=X(3.5), cy=Y(3.5);
+  g+='<rect x="'+L+'" y="'+T+'" width="'+(cx-L)+'" height="'+(cy-T)+'" class="mq1"/>';
+  g+='<line x1="'+cx+'" y1="'+T+'" x2="'+cx+'" y2="'+(T+ph)+'" class="mln"/><line x1="'+L+'" y1="'+cy+'" x2="'+(L+pw)+'" y2="'+cy+'" class="mln"/>';
+  var q=t("mapQ"); g+='<text x="'+(cx-7)+'" y="'+(cy-5)+'" class="mq a e">'+q[0]+'</text><text x="'+(cx+7)+'" y="'+(cy-5)+'" class="mq">'+q[1]+'</text><text x="'+(cx-7)+'" y="'+(cy+16)+'" class="mq e">'+q[2]+'</text><text x="'+(cx+7)+'" y="'+(cy+16)+'" class="mq">'+q[3]+'</text>';
+  for(var i=1;i<=5;i++){ g+='<text x="'+X(i)+'" y="'+(T+ph+20)+'" class="mt">'+i+'</text><text x="'+(L-14)+'" y="'+(Y(i)+5)+'" class="mt">'+i+'</text>'; }
+  g+='<text x="'+(L+pw/2)+'" y="'+(H-10)+'" class="ma">'+t("mapX")+'</text><text transform="translate(18,'+(T+ph/2)+') rotate(-90)" class="ma">'+t("mapY")+'</text>';
+  r.forEach(function(id,n){ var k=S.cur[id]+"_"+S.imp[id]; used[k]=(used[k]||0); var dx=used[k]*30; used[k]++;
+    g+='<circle cx="'+(X(S.cur[id])+dx)+'" cy="'+Y(S.imp[id])+'" r="13" class="mp '+level(pri(id))+'"/><text x="'+(X(S.cur[id])+dx)+'" y="'+(Y(S.imp[id])+5)+'" class="mn">'+(n+1)+'</text>'; });
+  return g+'</svg>';
+}
 function report(){
   document.getElementById("lead").hidden=true;
   var r=ranked(), tp=top(), h="";
   h+='<div class="rhead"><div><h2 id="sh" tabindex="-1">'+t("rTitle")+'</h2><div class="rmeta">'+t("rFor")+': <b>'+esc(S.name)+'</b>, '+esc(S.company)+'<br>'+t("rTeam")+': <b>'+esc(S.team)+'</b> ('+t("size")[S.size]+') &nbsp; '+t("rDate")+': <span class="ltr">'+fmtDate()+'</span></div></div><img src="/assets/polaris-logo.png" alt="Polaris Human Development"></div>';
   if(tp.length){ var d0=diagnose(tp[0]); h+='<p class="headline">'+t("hl")[d0.v].replace("{cap}",t("caps")[tp[0]])+'</p>'; }
-  h+='<div class="rsec" style="margin-top:0"><h3>'+t("rGoal")+'</h3><p>'+S.goals.map(function(k){return t("goals")[k];}).join(lang==="ar"?"، ":", ")+'.</p>'+(S.note?'<p><b>'+t("rProblem")+':</b> '+esc(S.note)+'</p>':'')+'<p><b>'+t("rMeasure")+':</b> '+(S.metric?esc(S.metric)+(S.mnow?' ('+t("mNow")+': '+esc(S.mnow)+(S.mtarget?(lang==="ar"?"، ":", ")+t("mTarget")+': '+esc(S.mtarget):'')+')':''):t("mNone"))+'</p></div>';
-  h+='<div class="rsec"><h3>'+t("rPri")+'</h3><table><thead><tr><th>'+t("thCap")+'</th><th>'+t("thImp")+'</th><th>'+t("thCur")+'</th><th>'+t("thReach")+'</th><th>'+t("thGap")+'</th><th>'+t("thPri")+'</th></tr></thead><tbody>';
-  r.forEach(function(id){ var p=pri(id),l=level(p); h+='<tr><td>'+t("caps")[id]+'</td><td>'+S.imp[id]+'/5</td><td>'+S.cur[id]+'/5</td><td>'+t("reachOpt")[S.reach[id]]+'</td><td><div class="bar"><i style="width:'+(p/20*100)+'%"></i></div></td><td><span class="tag '+l+'">'+t("pri")[l]+'</span></td></tr>'; });
+  var pl=rowsPlan(tp), nonT=tp.filter(function(id){var d=diagnose(id); return d.v==="p"||d.v==="n"||d.v==="u";}).length, missM=[0,1].filter(function(i){return S.rd[i]!=="y";});
+  h+='<div class="exec"><h3>'+t("sumH")+'</h3><ul>'+
+     '<li><b>'+esc(S.team)+'</b> '+t("sumWant")+': '+S.goals.map(function(k){return t("goals")[k];}).join(lang==="ar"?"، ":", ")+(S.metric?' ('+esc(S.metric)+(S.mnow?': '+esc(S.mnow):'')+(S.mtarget?' → '+esc(S.mtarget):'')+')':'')+'.</li>'+
+     (tp.length?'<li><b>'+t("sumTop")+':</b> '+tp.map(function(id){return t("caps")[id];}).join(lang==="ar"?"، ":", ")+'.</li>':'')+
+     '<li><b>'+t("sumRec")+':</b> '+(pl.trained?t("recT").replace("{a}",pl.trained).replace("{n}",tp.length)+(nonT?t("recN").replace("{b}",nonT):''):t("recZero"))+'</li>'+
+     '<li><b>'+t("sumNeed")+':</b> '+(missM.length?missM.map(function(i){return t("rdMiss")[i];}).join(lang==="ar"?"؛ ":"; ")+'.':t("sumNone"))+'</li></ul></div>';
+  h+='<div class="rsec"><h3>'+t("rGoal")+'</h3><p>'+S.goals.map(function(k){return t("goals")[k];}).join(lang==="ar"?"، ":", ")+'.</p>'+(S.note?'<p><b>'+t("rProblem")+':</b> '+esc(S.note)+'</p>':'')+'<p><b>'+t("rMeasure")+':</b> '+(S.metric?esc(S.metric)+(S.mnow?' ('+t("mNow")+': '+esc(S.mnow)+(S.mtarget?(lang==="ar"?"، ":", ")+t("mTarget")+': '+esc(S.mtarget):'')+')':''):t("mNone"))+'</p></div>';
+  h+='<div class="rsec"><h3>'+t("rPri")+'</h3><table><thead><tr><th>#</th><th>'+t("thCap")+'</th><th>'+t("thImp")+'</th><th>'+t("thCur")+'</th><th>'+t("thReach")+'</th><th>'+t("thGap")+'</th><th>'+t("thPri")+'</th></tr></thead><tbody>';
+  r.forEach(function(id,n){ var p=pri(id),l=level(p); h+='<tr><td>'+(n+1)+'</td><td>'+t("caps")[id]+'</td><td>'+S.imp[id]+'/5</td><td>'+S.cur[id]+'/5</td><td>'+t("reachOpt")[S.reach[id]]+'</td><td><div class="bar"><i style="width:'+(p/20*100)+'%"></i></div></td><td><span class="tag '+l+'">'+t("pri")[l]+'</span></td></tr>'; });
   h+='</tbody></table><p class="note">'+t("priNote")+'</p></div>';
+  h+='<div class="rsec"><h3>'+t("mapH")+'</h3>'+mapSvg(r)+'<p class="note">'+t("mapNote")+'</p></div>';
   if(tp.length){
     h+='<div class="rsec"><h3>'+t("rDiag")+'</h3>';
     tp.forEach(function(id){ var d=diagnose(id);
@@ -464,8 +530,11 @@ function report(){
   }
   var miss=[0,1,2].filter(function(i){return S.rd[i]!=="y";});
   h+='<div class="rsec"><h3>'+t("rReady")+'</h3>'+(miss.length?'<p>'+t("readyMiss")+'</p><ul>'+miss.map(function(i){return '<li>'+t("rdMiss")[i]+'</li>';}).join("")+'</ul>':'<p>'+t("readyAll")+'</p>')+'</div>';
+  h+='<div class="rsec"><h3>'+t("planH")+'</h3><table class="plan"><thead><tr><th>'+t("planWhen")+'</th><th>'+t("planWhat")+'</th><th>'+t("planWho")+'</th></tr></thead><tbody>';
+  [[30,"d30"],[60,"d60"],[90,"d90"]].forEach(function(x){ var rows=pl.P[x[0]]; rows.forEach(function(rw,i){ h+='<tr>'+(i===0?'<td rowspan="'+rows.length+'" class="when">'+t(x[1])+'</td>':'')+'<td>'+rw[0]+'</td><td>'+t("who")[rw[1]]+'</td></tr>'; }); });
+  h+='</tbody></table></div>';
   h+='<div class="cta"><h3>'+t("ctaH")+'</h3><p>'+t("ctaP")+'</p><div class="row"><a class="btn btn-gold" id="wa" target="_blank" rel="noopener" href="'+waLink()+'">'+t("ctaWa")+'</a><button class="btn btn-ghost" type="button" id="print">'+t("ctaPrint")+'</button></div></div>';
-  h+='<p class="disc">'+t("disc")+'</p><div class="actions noprint"><button class="btn btn-ghost" type="button" id="again">'+t("again")+'</button><span></span></div>';
+  h+='<p class="disc">'+t("method")+'</p><p class="disc" style="margin-top:8px">'+t("disc")+'</p><div class="actions noprint"><button class="btn btn-ghost" type="button" id="again">'+t("again")+'</button><span></span></div>';
   app.innerHTML=h;
   document.getElementById("print").addEventListener("click",function(){ window.print(); });
   document.getElementById("again").addEventListener("click",function(){ S.step=1; S.team="";S.size="";S.func="";S.goals=[];S.note="";S.metric="";S.mnow="";S.mtarget="";S.caps=[];S.imp={};S.cur={};S.reach={};S.rc={};S.rd={}; render(); focusTop(); });
@@ -488,7 +557,7 @@ function sendLead(){
     data.teamline=data.team+" | "+data.size+" people | "+data.func;
     data.result="RESULT WANTED: "+data.goals+"\nMEASURE: "+(data.metric||"-")+"\nPROBLEM: "+(data.note||"-")+"\n\nGAPS:\n"+data.gaps+"\n\nREADINESS:\n"+data.ready+"\n\nLanguage: "+data.lang;
     var fd=new URLSearchParams(); Object.keys(LEAD.fields).forEach(function(k){ fd.append(LEAD.fields[k], data[k]||""); });
-    fetch(LEAD.url,{method:"POST",mode:"no-cors",body:fd});
+    fetch(LEAD.url,{method:"POST",mode:"no-cors",body:fd}).catch(function(){});
   }catch(e){}
 }
 setLang(lang);
