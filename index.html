@@ -7,8 +7,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<title>Polaris Human Development | Supply chain, Lean Six Sigma and simulation training</title>
-<meta name="description" content="Polaris trains teams in supply chain management and Lean Six Sigma Green Belt, and runs the Challenge of Egypt project simulation.">
+<title>Polaris Human Development | Challenge of Egypt simulation and in-house training</title>
+<meta name="description" content="Polaris runs the Challenge of Egypt business simulation and in-house training in quality and Lean Six Sigma, supply chain and skills development for companies in Egypt.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -39,6 +39,17 @@ h2{font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:700}
 h3{font-size:1.35rem;font-weight:700}
 p{margin:0 0 1em;max-width:62ch}
 
+.simfacts{display:flex;flex-wrap:wrap;gap:12px 36px;margin:22px 0 18px;padding:18px 0;border-top:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14)}
+.simfacts dt{font-size:.84rem;color:#9FB3C8}
+.simfacts dd{margin:2px 0 0;font-weight:600;color:#fff}
+.steps{list-style:none;margin:36px 0 0;padding:0;counter-reset:st;display:grid;grid-template-columns:repeat(5,1fr);gap:22px}
+.steps li{counter-increment:st;border-top:4px solid var(--gold);padding-top:14px}
+.steps li::before{content:counter(st);display:block;font-family:var(--display);font-weight:700;font-size:1.5rem;color:var(--nile);line-height:1.1;margin-bottom:6px}
+.steps strong{display:block;font-family:var(--display);font-size:1.08rem;margin-bottom:6px}
+.steps span{color:var(--muted);font-size:.96rem}
+.programme .more{display:inline-block;margin-top:12px}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
 /* placeholder marker: remove this rule when copy is final */
 .tbc{background:#FFF3C4;color:#5A4300;border-bottom:2px dashed #C99700;padding:0 .2em;border-radius:2px}
 .on-dark .tbc{background:rgba(214,169,74,.22);color:#FFE7A8;border-bottom-color:var(--gold)}
@@ -184,9 +195,9 @@ footer a{color:#C9D4E0}
       <img src="assets/polaris-logo.png" alt="Polaris Human Development" width="1299" height="462">
     </a>
     <nav class="nav" aria-label="Main">
-      <a href="#programmes">Programmes</a>
       <a href="#simulation">Challenge of Egypt</a>
-      <a href="#formats">How we deliver</a>
+      <a href="#programmes">What we train</a>
+      <a href="#formats">How we work</a>
       <a href="#clients">Clients</a>
       <a href="/articles/">Articles</a>
       <a href="#contact">Contact</a>
@@ -200,11 +211,11 @@ footer a{color:#C9D4E0}
 <section class="hero on-dark" style="padding:0">
   <div class="wrap">
     <div class="hero-copy">
-      <h1>Training for teams that move goods, cut waste and deliver projects.</h1>
-      <p class="lede">Polaris teaches supply chain management and Lean Six Sigma Green Belt, and runs the Challenge of Egypt, a one-day simulation where your team builds a pyramid against a deadline.</p>
+      <h1>Your team builds a pyramid. Then it runs its own projects better.</h1>
+      <p class="lede">The Challenge of Egypt is a one-day business simulation where people learn project delivery by doing it. Polaris runs it in-house for your team, alongside tailored training in quality and Lean Six Sigma, supply chain and skills development.</p>
       <div class="hero-actions">
-        <a class="btn btn-gold" href="#contact">Talk to an advisor</a>
-        <a class="btn btn-line" href="#programmes">See the programmes</a>
+        <a class="btn btn-gold" href="#contact">Ask about a session for your team</a>
+        <a class="btn btn-line" href="#simulation">See how the day runs</a>
       </div>
       <p class="since">Training professionals since 2014.</p>
     </div>
@@ -227,83 +238,13 @@ footer a{color:#C9D4E0}
   </div>
 </section>
 
-<section id="programmes">
-  <div class="wrap">
-    <h2>Three programmes</h2>
-    <p class="intro">Each one can run as an open course you join, or in-house for your own team with examples from your operation.</p>
-
-    <div style="margin-top:40px">
-
-      <article class="programme">
-        <div>
-          <div class="kind">Course</div>
-          <h3>Supply chain management</h3>
-        </div>
-        <div>
-          <p>How a product gets from supplier to customer, and where the cost and delay hide along the way. For planners, buyers, warehouse and logistics staff, and the managers who run them. The course follows the body of knowledge behind the ASCM (APICS) CSCP exam.</p>
-          <ul>
-            <li>Supply chain design: strategy, network and technology</li>
-            <li>Planning and execution: procuring and delivering goods and services</li>
-            <li>Working with supply chain partners, including returns and recalls</li>
-            <li>Improvement: measuring performance, managing risk, meeting standards</li>
-          </ul>
-        </div>
-        <dl class="facts">
-          <dt>Length</dt><dd>40 hours</dd>
-          <dt>Prepares you for</dt><dd>ASCM (APICS) CSCP exam</dd>
-          <dt>Format</dt><dd>Classroom, online or in-house</dd>
-        </dl>
-      </article>
-
-      <article class="programme">
-        <div>
-          <div class="kind">Certification course</div>
-          <h3>Lean Six Sigma Green Belt</h3>
-        </div>
-        <div>
-          <p>A structured way to find why a process wastes time or produces defects, then fix it and keep it fixed. Participants work through the DMAIC cycle with hands-on workshops on the statistics.</p>
-          <ul>
-            <li>Define: project selection, process mapping, voice of the customer</li>
-            <li>Measure: value stream mapping, data collection, process capability</li>
-            <li>Analyse: analysis tools, regression and ANOVA</li>
-            <li>Improve: Kaizen, Poka Yoke, 5S, line balancing, Kanban, Just in Time</li>
-            <li>Control: process and lean controls, project closure, exam preparation</li>
-          </ul>
-          <p style="margin-top:14px">For engineers, quality and process managers, production and customer service managers, and consultants who want to lead improvement projects.</p>
-        </div>
-        <dl class="facts">
-          <dt>Length</dt><dd>7 days (56 hours)</dd>
-          <dt>Prepares you for</dt><dd>IASSC Certified Lean Six Sigma Green Belt exam</dd>
-          <dt>Format</dt><dd>Classroom, online or in-house</dd>
-        </dl>
-      </article>
-
-      <article class="programme">
-        <div>
-          <div class="kind">Business simulation</div>
-          <h3>The Challenge of Egypt</h3>
-        </div>
-        <div>
-          <p>The Pharaoh wants a pyramid, and your team has to deliver it on time, on budget and to his standard while events keep hitting the plan. Nobody sits through slides: people plan, decide, make mistakes and see the consequences the same day.</p>
-          <a class="more" href="#simulation">How the day runs</a>
-        </div>
-        <dl class="facts">
-          <dt>Length</dt><dd>One day (8 hours)</dd>
-          <dt>Made by</dt><dd>GamingWorks</dd>
-          <dt>Format</dt><dd>In person, facilitated</dd>
-        </dl>
-      </article>
-
-    </div>
-  </div>
-</section>
-
 <section id="simulation" class="sim on-dark">
   <div class="wrap">
     <div>
       <h2>A project you can afford to get wrong</h2>
       <p style="margin-top:18px">The setting is ancient Egypt. The Pharaoh, played by the facilitator, orders a pyramid to secure his journey to the afterlife. Your team takes the roles of a real project: sponsor, project manager, architect, quality manager, build team and project office.</p>
       <p>The problems are the ones every project has. Requirements are unclear, setbacks arrive mid-build, the Pharaoh adds requests, and the team still has to hold scope, quality, budget and time. It suits project teams, departments that depend on each other, and newly trained project managers who need to turn theory into practice.</p>
+      <dl class="simfacts"><div><dt>Length</dt><dd>One day (8 hours)</dd></div><div><dt>Made by</dt><dd>GamingWorks</dd></div><div><dt>Format</dt><dd>In person, facilitated</dd></div></dl>
       <a class="btn btn-gold" href="#contact" style="margin-top:8px">Ask about a session for your team</a>
     </div>
     <ol class="day">
@@ -316,19 +257,89 @@ footer a{color:#C9D4E0}
   </div>
 </section>
 
+<section id="programmes">
+  <div class="wrap">
+    <h2>What we train</h2>
+    <p class="intro">Three areas, all delivered in-house. We agree the content, length and examples with you before the first session.</p>
+
+    <div style="margin-top:40px">
+
+      <article class="programme">
+        <div>
+          <div class="kind">Quality</div>
+          <h3>Quality and Lean Six Sigma</h3>
+        </div>
+        <div>
+          <p>A structured way to find why a process wastes time or produces defects, then fix it and keep it fixed. Programmes run from short awareness workshops for managers to the full Green Belt, where participants work through the DMAIC cycle with hands-on workshops on the statistics.</p>
+          <ul>
+            <li>Define: project selection, process mapping, voice of the customer</li>
+            <li>Measure: value stream mapping, data collection, process capability</li>
+            <li>Analyse: analysis tools, regression and ANOVA</li>
+            <li>Improve: Kaizen, Poka Yoke, 5S, line balancing, Kanban, Just in Time</li>
+            <li>Control: process and lean controls, project closure</li>
+          </ul>
+          <a class="more" href="/articles/six-sigma-terms/">Read: four Six Sigma terms explained (Arabic)</a>
+        </div>
+        <dl class="facts">
+          <dt>Green Belt length</dt><dd>7 days (56 hours)</dd>
+          <dt>Green Belt prepares you for</dt><dd>IASSC Certified Lean Six Sigma Green Belt exam</dd>
+          <dt>Format</dt><dd>In-house, classroom or online</dd>
+        </dl>
+      </article>
+
+      <article class="programme">
+        <div>
+          <div class="kind">Operations</div>
+          <h3>Supply chain</h3>
+        </div>
+        <div>
+          <p>How a product or service gets from supplier to customer, and where the cost and delay hide along the way. For planners, buyers, warehouse and logistics staff, and the managers who run them.</p>
+          <ul>
+            <li>Supply chain design: strategy, network and technology</li>
+            <li>Planning and execution: procuring and delivering goods and services</li>
+            <li>Inventory: what to hold, how much and where</li>
+            <li>Working with suppliers and partners, including returns</li>
+            <li>Improvement: measuring performance and managing risk</li>
+          </ul>
+          <a class="more" href="/articles/inventory-management-tools/">Read: the tools of inventory management (Arabic)</a>
+        </div>
+        <dl class="facts">
+          <dt>Length</dt><dd>Set with you, from two days</dd>
+          <dt>Built around</dt><dd>Your own products, suppliers and processes</dd>
+          <dt>Format</dt><dd>In-house, classroom or online</dd>
+        </dl>
+      </article>
+
+      <article class="programme">
+        <div>
+          <div class="kind">People</div>
+          <h3>Skills development</h3>
+        </div>
+        <div>
+          <p>Programmes for the working skills every team relies on. We do not sell a fixed list: tell us who the group is and what should change after the training, and we design the programme around that.</p>
+        </div>
+        <dl class="facts">
+          <dt>Length</dt><dd>Set with you</dd>
+          <dt>Starts with</dt><dd>A scoping call about your team</dd>
+          <dt>Format</dt><dd>In-house, classroom or online</dd>
+        </dl>
+      </article>
+
+    </div>
+  </div>
+</section>
+
 <section id="formats">
   <div class="wrap">
-    <h2>How we deliver</h2>
-    <div class="formats">
-      <div class="format">
-        <h3>For companies</h3>
-        <p>We run the programme for your team, at your site or online, on dates you choose. Cases and exercises are built around your own products and processes.</p>
-      </div>
-      <div class="format">
-        <h3>For individuals</h3>
-        <p>Join an open course alongside people from other companies.</p>
-      </div>
-    </div>
+    <h2>How we work</h2>
+    <p class="intro">Polaris works in-house only. There is no public calendar to fit around: every programme is scheduled on your dates and adapted to your team.</p>
+    <ol class="steps">
+      <li><strong>Scoping call</strong><span>We talk to the training lead and the sponsoring manager about the group, the problem and what should change afterwards.</span></li>
+      <li><strong>Proposed outline</strong><span>You receive objectives, content, length and delivery method to review.</span></li>
+      <li><strong>Adaptation</strong><span>Cases, exercises and examples are built around your own processes.</span></li>
+      <li><strong>Delivery</strong><span>At your site, a venue you choose, or online, on the dates you set.</span></li>
+      <li><strong>Follow-up</strong><span>A short report on attendance, feedback and recommended next steps.</span></li>
+    </ol>
 
     <h3 style="margin-top:56px">Four ways to learn</h3>
     <dl class="modes">
