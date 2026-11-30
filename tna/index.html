@@ -136,6 +136,9 @@ table.plan td.when{font-weight:700;color:var(--night);white-space:nowrap;backgro
 .cta h3{color:#fff;font-size:1.25rem}
 .cta p{color:#C9D5E2;margin:8px 0 18px}
 .cta .row{display:flex;gap:12px;flex-wrap:wrap}
+.fb{border:1px solid var(--stone);border-radius:10px;padding:22px 24px;margin-top:26px;background:#FAFBFC}
+.fb h3{font-size:1.12rem}
+.fb .btn{margin-top:4px}
 .disc{font-size:.88rem;color:var(--muted);margin-top:22px}
 footer{border-top:1px solid var(--stone);background:#fff;padding:24px 0;font-size:.93rem;color:var(--muted)}
 footer .wrap{max-width:1120px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
@@ -258,6 +261,7 @@ en:{
  pTrain:"Run training on “{cap}” ({prog}), built on the team's own work", pShort:{q:"Quality and Lean Six Sigma",s:"Supply chain",p:"Challenge of Egypt simulation",k:"Skills development"},
  pFollow:"Managers follow up on how the new skills are applied at work", pMeasure:"Measure again and compare with the starting value", pAgain:"Run this analysis again to see what changed",
  method:"Method: a performance-gap analysis that follows the needs assessment steps of the Association for Talent Development (ATD), with causes examined using Gilbert's Behavior Engineering Model.",
+ fbH:"Help us improve this report", fbQ1:"How useful was this report to you?", fbEnds:["Not useful","Very useful"], fbQ2:"What is missing, or what would make it more useful?", fbSend:"Send feedback", fbThanks:"Thank you. Your feedback goes straight to the team that builds this tool.", fbErr:"Please choose a rating first.",
  ctaH:"Want to go through this report with us?", ctaP:"A 20-minute call, free. We will check the conclusions with you and outline a programme that fits this team.",
  ctaWa:"Send the report to Polaris on WhatsApp", ctaPrint:"Print or save as PDF", again:"Analyse another team",
  disc:"This report is based on one person's assessment of the team, so treat it as a starting point. A full needs analysis also uses interviews, observation and performance data.",
@@ -328,6 +332,7 @@ ar:{
  pTrain:"نفّذ تدريبًا في «{cap}» ({prog}) مبنيًا على عمل الفريق نفسه", pShort:{q:"الجودة و Lean Six Sigma",s:"سلاسل الإمداد",p:"محاكاة Challenge of Egypt",k:"تنمية المهارات"},
  pFollow:"يتابع المديرون تطبيق المهارات الجديدة في العمل", pMeasure:"أعد القياس وقارن بقيمة البداية", pAgain:"أعد هذا التحليل لترى ما الذي تغيّر",
  method:"المنهجية: تحليل فجوة الأداء وفق خطوات تقييم الاحتياجات لدى جمعية تطوير المواهب (ATD)، مع فحص الأسباب بنموذج Gilbert لهندسة السلوك.",
+ fbH:"ساعدنا نطوّر هذا التقرير", fbQ1:"ما مدى استفادتك من هذا التقرير؟", fbEnds:["غير مفيد","مفيد جدًا"], fbQ2:"ما الذي ينقصه، أو ما الذي يجعله أكثر فائدة؟", fbSend:"أرسل رأيك", fbThanks:"شكرًا لك. رأيك يصل مباشرة إلى الفريق الذي يطوّر هذه الأداة.", fbErr:"من فضلك اختر تقييمًا أولًا.",
  ctaH:"تحب نراجع التقرير معك؟", ctaP:"مكالمة 20 دقيقة مجانًا. نراجع معك الاستنتاجات ونقترح برنامجًا يناسب هذا الفريق.",
  ctaWa:"أرسل التقرير إلى Polaris على واتساب", ctaPrint:"اطبع أو احفظ PDF", again:"حلّل فريقًا آخر",
  disc:"هذا التقرير مبني على تقييم شخص واحد للفريق، فاعتبره نقطة بداية. التحليل الكامل يعتمد أيضًا على المقابلات والملاحظة وبيانات الأداء.",
@@ -534,9 +539,15 @@ function report(){
   [[30,"d30"],[60,"d60"],[90,"d90"]].forEach(function(x){ var rows=pl.P[x[0]]; rows.forEach(function(rw,i){ h+='<tr>'+(i===0?'<td rowspan="'+rows.length+'" class="when">'+t(x[1])+'</td>':'')+'<td>'+rw[0]+'</td><td>'+t("who")[rw[1]]+'</td></tr>'; }); });
   h+='</tbody></table></div>';
   h+='<div class="cta"><h3>'+t("ctaH")+'</h3><p>'+t("ctaP")+'</p><div class="row"><a class="btn btn-gold" id="wa" target="_blank" rel="noopener" href="'+waLink()+'">'+t("ctaWa")+'</a><button class="btn btn-ghost" type="button" id="print">'+t("ctaPrint")+'</button></div></div>';
+  h+='<div class="fb noprint" id="fb"><h3>'+t("fbH")+'</h3><p style="margin:10px 0 6px;font-weight:500">'+t("fbQ1")+'</p><div style="max-width:420px">'+seg("fbr")+'<div class="ends" style="display:flex"><span>'+t("fbEnds")[0]+'</span><span>'+t("fbEnds")[1]+'</span></div></div><label class="f" for="fbc" style="font-weight:500">'+t("fbQ2")+'</label><textarea id="fbc"></textarea><div class="err" id="fberr" role="alert"></div><button class="btn btn-main" type="button" id="fbsend">'+t("fbSend")+'</button></div>';
   h+='<p class="disc">'+t("method")+'</p><p class="disc" style="margin-top:8px">'+t("disc")+'</p><div class="actions noprint"><button class="btn btn-ghost" type="button" id="again">'+t("again")+'</button><span></span></div>';
   app.innerHTML=h;
   document.getElementById("print").addEventListener("click",function(){ window.print(); });
+  document.getElementById("fbsend").addEventListener("click",function(){
+    var r=radio("fbr"), c=val("fbc"); if(!r){ document.getElementById("fberr").textContent=t("fbErr"); return; }
+    post({name:S.name,company:S.company,title:S.title,email:S.email,phone:S.phone,teamline:S.team,result:"FEEDBACK\nRating: "+r+"/5\nComment: "+(c||"-")+"\nLanguage: "+lang});
+    document.getElementById("fb").innerHTML='<h3>'+t("fbH")+'</h3><p style="margin:10px 0 0">'+t("fbThanks")+'</p>';
+  });
   document.getElementById("again").addEventListener("click",function(){ S.step=1; S.team="";S.size="";S.func="";S.goals=[];S.note="";S.metric="";S.mnow="";S.mtarget="";S.caps=[];S.imp={};S.cur={};S.reach={};S.rc={};S.rd={}; render(); focusTop(); });
 }
 function summaryLines(){
@@ -556,9 +567,13 @@ function sendLead(){
       ready:[0,1,2].map(function(i){return en.rd[i]+": "+S.rd[i];}).join("\n"),lang:lang};
     data.teamline=data.team+" | "+data.size+" people | "+data.func;
     data.result="RESULT WANTED: "+data.goals+"\nMEASURE: "+(data.metric||"-")+"\nPROBLEM: "+(data.note||"-")+"\n\nGAPS:\n"+data.gaps+"\n\nREADINESS:\n"+data.ready+"\n\nLanguage: "+data.lang;
-    var fd=new URLSearchParams(); Object.keys(LEAD.fields).forEach(function(k){ fd.append(LEAD.fields[k], data[k]||""); });
-    fetch(LEAD.url,{method:"POST",mode:"no-cors",body:fd}).catch(function(){});
+    post(data);
   }catch(e){}
+}
+function post(data){
+  if(!LEAD.url) return;
+  try{ var fd=new URLSearchParams(); Object.keys(LEAD.fields).forEach(function(k){ fd.append(LEAD.fields[k], data[k]||""); });
+    fetch(LEAD.url,{method:"POST",mode:"no-cors",body:fd}).catch(function(){}); }catch(e){}
 }
 setLang(lang);
 })();
