@@ -328,6 +328,7 @@ HEAD = """<!doctype html>
       <a href="/#programmes">البرامج</a>
       <a href="/#simulation"><span class="en">Challenge of Egypt</span></a>
       <a href="/articles/"{cur}>المقالات</a>
+      <a href="/tna/">تحليل الاحتياجات مجانًا</a>
       <a href="/#contact">تواصل معنا</a>
     </nav>
     <a class="btn" href="https://wa.me/201028332844" rel="noopener">واتساب</a>
@@ -376,7 +377,7 @@ def page_head(title, desc, url, ogtype, jsonld="", cur=""):
 
 os.makedirs("articles", exist_ok=True)
 open("articles/articles.css", "w", encoding="utf-8").write(CSS.strip() + "\n")
-urls = [SITE + "/", SITE + "/articles/"]
+urls = [SITE + "/", SITE + "/tna/", SITE + "/articles/"]
 for a in ARTICLES:
     url = f"{SITE}/articles/{a['slug']}/"
     urls.append(url)

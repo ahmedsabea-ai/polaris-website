@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Training Needs Analysis | Polaris Human Development</title>
+<meta name="description" content="A free 10-minute training needs analysis for one team. Get a prioritised list of capability gaps and an honest view of which ones training can fix.">
+<link rel="canonical" href="https://polarishd.co/tna/">
+<meta property="og:title" content="Free Training Needs Analysis | Polaris">
+<meta property="og:description" content="Ten minutes, one team, an instant report: which gaps matter most and which ones training can actually fix.">
+<meta property="og:url" content="https://polarishd.co/tna/">
+<meta property="og:image" content="https://polarishd.co/assets/favicon-192.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0B2038;--nile:#2A6CA6;--gold:#D6A94A;--stone:#E8ECF1;--ink:#14202E;--muted:#55636F;--paper:#fff;--good:#1F7A4D;--warn:#B4541A;
+--display:"Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;--body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+html[lang=ar]{--display:"IBM Plex Sans Arabic","IBM Plex Sans",Tahoma,sans-serif;--body:"IBM Plex Sans Arabic","IBM Plex Sans",Tahoma,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.65;color:var(--ink);background:#F6F8FA}
+html[lang=ar] body{line-height:1.85}
+img{max-width:100%;display:block}
+a{color:var(--nile)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{background:#fff;border-bottom:1px solid var(--stone)}
+header .wrap{max-width:1120px;display:flex;align-items:center;gap:18px;min-height:68px}
+header img{height:44px;width:auto}
+header nav{margin-inline-start:auto;display:flex;gap:20px;align-items:center}
+header nav a{text-decoration:none;color:var(--ink);font-weight:500;font-size:.96rem}
+.lang{border:1px solid var(--stone);background:#fff;border-radius:6px;padding:.4em .8em;font:inherit;font-weight:600;font-size:.92rem;color:var(--night);cursor:pointer}
+h1,h2,h3{font-family:var(--display);line-height:1.2;margin:0;color:var(--night)}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{line-height:1.5}
+.lead{background:var(--night);color:#fff;padding:54px 0 46px}
+.lead .wrap{max-width:1120px}
+.lead h1{color:#fff;font-size:clamp(1.9rem,4.6vw,3rem);max-width:17em}
+.lead p{color:#C9D5E2;max-width:38em;margin:16px 0 0;font-size:1.08rem}
+.lead ul{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px 28px;color:#fff;font-weight:500}
+.lead li::before{content:"";display:inline-block;width:9px;height:9px;background:var(--gold);border-radius:50%;margin-inline-end:9px}
+main{padding:34px 0 70px}
+.card{background:#fff;border:1px solid var(--stone);border-radius:10px;padding:30px 30px 26px}
+.prog{display:flex;gap:6px;margin:0 0 22px}
+.prog i{flex:1;height:6px;border-radius:3px;background:var(--stone)}
+.prog i.on{background:var(--gold)}
+.stepno{font-size:.9rem;color:var(--muted);font-weight:600;margin-bottom:4px}
+h2{font-size:1.55rem}
+.hint{color:var(--muted);margin:8px 0 22px;max-width:44em}
+label.f{display:block;font-weight:600;margin:16px 0 6px}
+label.f small{font-weight:400;color:var(--muted)}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;font:inherit;padding:.7em .8em;border:1px solid #C6CFDA;border-radius:6px;background:#fff;color:var(--ink)}
+textarea{min-height:84px;resize:vertical}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.chips span{display:block;border:1px solid #C6CFDA;border-radius:999px;padding:.42em 1em;font-size:.97rem;background:#fff}
+.chips input:checked+span{background:var(--night);border-color:var(--night);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.group{margin-top:22px}
+.group h3{font-size:1.02rem;color:var(--nile);margin-bottom:10px}
+.rate{border-top:1px solid var(--stone);padding:18px 0}
+.rate:first-of-type{border-top:0}
+.rate h3{font-size:1.08rem;margin-bottom:10px}
+.scale{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:center;margin:8px 0}
+.scale>span{font-size:.94rem;color:var(--muted)}
+.seg{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.seg label{position:relative;cursor:pointer}
+.seg input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.seg span{display:block;text-align:center;border:1px solid #C6CFDA;border-radius:6px;padding:.45em 0;font-weight:600;background:#fff}
+.seg input:checked+span{background:var(--nile);border-color:var(--nile);color:#fff}
+.seg input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.ends{display:flex;justify-content:space-between;font-size:.8rem;color:var(--muted);grid-column:2}
+.q{border-top:1px solid var(--stone);padding:14px 0}
+.q p{margin:0 0 8px;font-weight:500}
+.yn{display:flex;gap:8px;flex-wrap:wrap}
+.yn label{position:relative;cursor:pointer}
+.yn input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.yn span{display:block;border:1px solid #C6CFDA;border-radius:6px;padding:.4em 1.1em;font-weight:600;background:#fff}
+.yn input:checked+span{background:var(--night);border-color:var(--night);color:#fff}
+.yn input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.gapbox{background:#F6F8FA;border-radius:8px;padding:18px 20px;margin-top:18px}
+.gapbox>h3{font-size:1.12rem}
+.actions{display:flex;justify-content:space-between;gap:12px;margin-top:26px;flex-wrap:wrap}
+.btn{display:inline-block;font:inherit;font-weight:600;padding:.72em 1.4em;border-radius:6px;border:2px solid transparent;cursor:pointer;text-decoration:none}
+.btn-main{background:var(--night);color:#fff}
+.btn-gold{background:var(--gold);color:#1B1300}
+.btn-ghost{background:#fff;border-color:#C6CFDA;color:var(--ink)}
+.err{color:#A32020;font-weight:600;margin-top:14px;min-height:1.4em}
+.note{font-size:.92rem;color:var(--muted);margin-top:14px}
+.consent{display:flex;gap:10px;align-items:flex-start;margin-top:18px;font-size:.95rem}
+.consent input{margin-top:.35em;width:18px;height:18px;flex:none}
+/* report */
+.rhead{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;border-bottom:3px solid var(--gold);padding-bottom:18px;margin-bottom:22px}
+.rhead img{height:40px;width:auto}
+.rmeta{color:var(--muted);font-size:.95rem;margin-top:6px}
+.headline{font-size:1.14rem;background:#F6F8FA;border-inline-start:6px solid var(--gold);border-radius:6px;padding:16px 18px;margin:0 0 26px}
+table{width:100%;border-collapse:collapse;margin:10px 0 6px;font-size:.97rem}
+th,td{text-align:start;padding:10px 8px;border-bottom:1px solid var(--stone);vertical-align:top}
+th{font-size:.84rem;color:var(--muted);font-weight:600}
+.bar{height:8px;background:var(--stone);border-radius:4px;min-width:70px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--nile);border-radius:4px}
+.tag{display:inline-block;font-size:.82rem;font-weight:700;padding:.15em .7em;border-radius:999px;white-space:nowrap}
+.tag.h{background:#FBE9E0;color:var(--warn)}.tag.m{background:#FBF3DD;color:#7A5A00}.tag.l{background:#E6F2EC;color:var(--good)}
+.rsec{margin-top:32px}
+.rsec h3{font-size:1.2rem;margin-bottom:8px}
+.diag{border:1px solid var(--stone);border-radius:8px;padding:18px 20px;margin-top:14px}
+.diag h4{margin:0 0 6px;font-family:var(--display);font-size:1.08rem;color:var(--night)}
+.verdict{font-weight:700;margin:0 0 8px}
+.verdict.t{color:var(--good)}.verdict.p{color:#7A5A00}.verdict.n{color:var(--warn)}
+.diag ul{margin:6px 0 0;padding-inline-start:1.2em}
+.diag li{margin-bottom:4px}
+.cta{background:var(--night);color:#fff;border-radius:10px;padding:26px 28px;margin-top:34px}
+.cta h3{color:#fff;font-size:1.25rem}
+.cta p{color:#C9D5E2;margin:8px 0 18px}
+.cta .row{display:flex;gap:12px;flex-wrap:wrap}
+.disc{font-size:.88rem;color:var(--muted);margin-top:22px}
+footer{border-top:1px solid var(--stone);background:#fff;padding:24px 0;font-size:.93rem;color:var(--muted)}
+footer .wrap{max-width:1120px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer a{color:inherit}
+[hidden]{display:none!important}
+.ltr{direction:ltr;unicode-bidi:isolate}
+@media (max-width:640px){table{font-size:.9rem}th,td{padding:9px 4px}.bar{min-width:38px}td:first-child{min-width:8.5em}.card{padding:22px 18px}.grid2{grid-template-columns:1fr}.scale{grid-template-columns:1fr}.ends{grid-column:1}header nav a.hide-s{display:none}.rhead{flex-direction:column}}
+@media print{
+  body{background:#fff;font-size:12pt}
+  header,footer,.lead,.prog,.actions,.cta .row,.noprint{display:none!important}
+  main{padding:0}.card{border:0;padding:0}.cta{background:#fff;color:#000;border:1px solid #999}.cta h3{color:#000}.cta p{color:#333}
+  .diag,.rsec{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="/" aria-label="Polaris Human Development"><img src="/assets/polaris-logo.png" alt="Polaris Human Development" width="1299" height="462"></a>
+    <nav>
+      <a class="hide-s" href="/#simulation"><span class="ltr">Challenge of Egypt</span></a>
+      <a class="hide-s" href="/#programmes" data-t="navTrain"></a>
+      <a class="hide-s" href="/articles/" data-t="navArticles"></a>
+      <button class="lang" id="lang" type="button"></button>
+    </nav>
+  </div>
+</header>
+
+<section class="lead" id="lead">
+  <div class="wrap">
+    <h1 data-t="h1"></h1>
+    <p data-t="lede"></p>
+    <ul><li data-t="b1"></li><li data-t="b2"></li><li data-t="b3"></li></ul>
+  </div>
+</section>
+
+<main>
+  <div class="wrap">
+    <div class="card" id="app" aria-live="polite"></div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 <span class="ltr">Polaris for Human Development</span></span>
+    <span><a href="mailto:info@polarishd.co">info@polarishd.co</a> &nbsp; <a href="/">polarishd.co</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+"use strict";
+// Where completed leads are recorded. Filled in when the response form is connected.
+var LEAD = {url:"", fields:{}};
+var WA = "201028332844";
+
+var T = {
+en:{
+ navTrain:"What we train", navArticles:"Articles", langBtn:"العربية",
+ h1:"Find out what your team needs, and whether training will fix it.",
+ lede:"A free training needs analysis for one team or department. Answer a few questions and get a prioritised report you can take to your management.",
+ b1:"About 10 minutes", b2:"Instant report, printable as PDF", b3:"Free, no obligation",
+ step:"Step {n} of {t}", next:"Continue", back:"Back", seeReport:"See my report",
+ s1h:"Which team are we looking at?", s1p:"Pick one team or department. You can run the analysis again for another one.",
+ fTeam:"Team or department name", fSize:"How many people are in it?", fFunc:"What does the team mainly do?",
+ size:["Up to 10","11 to 25","26 to 50","More than 50"],
+ func:["Operations or production","Supply chain, procurement or logistics","Quality","Projects or PMO","Customer service or sales","Finance or administration","Other"],
+ s2h:"What result should improve?", s2p:"Training is worth doing only when it serves a business result. Choose what the team's managers most want to see change.",
+ goals:{quality:"Fewer errors and less rework",speed:"Faster turnaround",cost:"Lower cost",cust:"Higher customer satisfaction",proj:"Projects delivered on time",change:"A new system, process or change adopted",comply:"Meeting standards or audit requirements"},
+ fGoalNote:"In your own words, what is the problem? <small>(optional)</small>",
+ s3h:"Which capabilities matter for that result?", s3p:"Select the ones this team depends on. Three to six is a good number.",
+ areas:{q:"Quality and process improvement",s:"Supply chain",p:"Project work",k:"Working skills"},
+ caps:{q1:"Mapping and standardising processes",q2:"Finding root causes of problems",q3:"Using data to make decisions",q4:"Preventing errors and rework",
+       s1:"Demand planning and forecasting",s2:"Inventory control",s3:"Sourcing and supplier management",s4:"Warehousing and logistics",
+       p1:"Planning and scheduling work",p2:"Managing risks and changes",p3:"Clear roles and cross-team coordination",
+       k1:"Communication and reporting",k2:"Time management and prioritising",k3:"Supervising and leading people"},
+ s4h:"How does the team rate today?", s4p:"For each capability, say how much it matters for the result you chose, and how well the team does it today.",
+ imp:"Importance", cur:"Level today", lowHigh:["Low","High"], weakStrong:["Weak","Strong"],
+ s5h:"Why does the gap exist?", s5p:"These are the biggest gaps. Four quick questions on each tell us whether training is the right fix.",
+ rq:["Do people know exactly what good performance looks like here?","Could they do it well if they really had to?","Do they have the time, tools and systems to do it?","Do they get feedback, and does doing it well matter to them?"],
+ yes:"Yes", no:"No", unsure:"Not sure",
+ s6h:"Is the team ready for training?", s6p:"Three conditions decide whether training turns into results.",
+ rd:["A manager is willing to sponsor this and follow up afterwards","People can be released from work to attend","There is a number we can use to see whether it worked"],
+ s7h:"Where should we send your report?", s7p:"Your report appears on the next screen. We ask for your work details so we can follow up with you and answer questions about it.",
+ fName:"Your name", fCompany:"Company", fTitle:"Job title", fEmail:"Work email", fPhone:"Mobile <small>(optional)</small>",
+ consent:"I agree that Polaris may contact me about this report. Polaris does not share these details with anyone.",
+ eReq:"Please fill in the required fields.", ePick:"Please select at least one option.", eCaps:"Please select at least two capabilities.", eRate:"Please rate every capability on both scales.", eAns:"Please answer every question.",
+ eEmail:"Please enter a valid email address.", eWork:"Please use your company email address, not a personal one.", eConsent:"Please tick the box to continue.",
+ rTitle:"Training needs analysis", rFor:"Prepared for", rTeam:"Team", rDate:"Date",
+ hl:{t:"The priority is <b>{cap}</b>. The answers point to a skill gap, so training is the right tool.",
+     p:"The priority is <b>{cap}</b>. Training will help, but only if the other causes listed below are fixed as well.",
+     n:"The priority is <b>{cap}</b>, but the answers suggest training alone will not fix it. Start with the actions listed below.",
+     u:"The priority is <b>{cap}</b>. The cause is not clear yet, so observe the work or interview the team before committing budget."},
+ rGoal:"Result the team wants to improve", rProblem:"The problem in your words",
+ rPri:"Priority of each capability", thCap:"Capability", thImp:"Importance", thCur:"Today", thGap:"Gap", thPri:"Priority",
+ pri:{h:"High",m:"Medium",l:"Low"},
+ rDiag:"What is behind the top gaps", cause:"Likely causes", rec:"Recommended action",
+ v:{t:"Training is the right fix",p:"Training will help, with conditions",n:"Training alone will not fix this",u:"Cause not clear yet"},
+ c:{skill:"People lack the knowledge or skill to do it well",expect:"The expected standard is not clear to people",res:"Time, tools or systems are getting in the way",fb:"There is little feedback, or doing it well makes no difference to people"},
+ a:{skill:"Run training built around this team's own work: {prog}.",expect:"Before any training, write down the standard: what good looks like, with examples. A one-page guide is often enough.",res:"Fix the obstacle first: workload, tools, system access or the process itself. Training people to do what the system prevents wastes the budget.",fb:"Agree how managers will give feedback and what doing it well means for people. Without this, skills learned in training fade within weeks.",u:"Spend a day observing the work and talk to three or four people in the team. Then run this analysis again."},
+ progs:{q:"a Quality and Lean Six Sigma programme, from a short workshop up to Green Belt",s:"a Supply chain programme built on your own products and suppliers",p:"the Challenge of Egypt simulation, where the team practises this on a project it can afford to get wrong",k:"a Skills development programme designed for this group"},
+ rReady:"Readiness for training", readyAll:"All three conditions are in place. Training has a good chance of turning into results.",
+ readyMiss:"Sort these out before the first session:", rdMiss:["Name a manager who will sponsor the training and follow up on it","Agree with line managers when people can be released","Choose one number to measure before and after"],
+ ctaH:"Want to go through this report with us?", ctaP:"A 20-minute call, free. We will check the conclusions with you and outline a programme that fits this team.",
+ ctaWa:"Send the report to Polaris on WhatsApp", ctaPrint:"Print or save as PDF", again:"Analyse another team",
+ disc:"This report is based on one person's assessment of the team, so treat it as a starting point. A full needs analysis also uses interviews, observation and performance data.",
+ waIntro:"Hello Polaris, here is my training needs analysis.", waTop:"Top gaps", waAsk:"I would like to go through the report with you."
+},
+ar:{
+ navTrain:"مجالات التدريب", navArticles:"المقالات", langBtn:"English",
+ h1:"اعرف فريقك محتاج إيه، وهل التدريب هو الحل فعلًا.",
+ lede:"تحليل احتياجات تدريبية مجاني لفريق أو إدارة واحدة. جاوب على أسئلة قليلة واستلم تقريرًا بالأولويات تقدر تعرضه على إدارتك.",
+ b1:"حوالي 10 دقائق", b2:"تقرير فوري يُطبع أو يُحفظ PDF", b3:"مجاني وبدون أي التزام",
+ step:"الخطوة {n} من {t}", next:"التالي", back:"رجوع", seeReport:"اعرض التقرير",
+ s1h:"أي فريق سنحلله؟", s1p:"اختر فريقًا أو إدارة واحدة. تقدر تعيد التحليل لفريق آخر بعد ذلك.",
+ fTeam:"اسم الفريق أو الإدارة", fSize:"كم عدد أفراده؟", fFunc:"ما العمل الأساسي للفريق؟",
+ size:["حتى 10","من 11 إلى 25","من 26 إلى 50","أكثر من 50"],
+ func:["التشغيل أو الإنتاج","سلاسل الإمداد أو المشتريات أو اللوجستيات","الجودة","المشاريع أو PMO","خدمة العملاء أو المبيعات","المالية أو الشؤون الإدارية","أخرى"],
+ s2h:"ما النتيجة المطلوب تحسينها؟", s2p:"التدريب يستحق التكلفة فقط عندما يخدم نتيجة في العمل. اختر ما يريد مديرو الفريق أن يتغير.",
+ goals:{quality:"أخطاء أقل وإعادة عمل أقل",speed:"إنجاز أسرع",cost:"تكلفة أقل",cust:"رضا أعلى للعملاء",proj:"تسليم المشاريع في موعدها",change:"تطبيق نظام أو إجراء أو تغيير جديد",comply:"الالتزام بالمعايير أو متطلبات المراجعة"},
+ fGoalNote:"ما المشكلة بكلماتك؟ <small>(اختياري)</small>",
+ s3h:"ما القدرات التي تعتمد عليها هذه النتيجة؟", s3p:"اختر القدرات التي يعتمد عليها هذا الفريق. من ثلاث إلى ست قدرات عدد مناسب.",
+ areas:{q:"الجودة وتحسين العمليات",s:"سلاسل الإمداد",p:"العمل في المشاريع",k:"مهارات العمل"},
+ caps:{q1:"رسم العمليات وتوحيد طريقة العمل",q2:"الوصول إلى السبب الجذري للمشكلات",q3:"استخدام البيانات في اتخاذ القرار",q4:"منع الأخطاء وإعادة العمل",
+       s1:"تخطيط الطلب والتنبؤ به",s2:"ضبط المخزون",s3:"الشراء وإدارة الموردين",s4:"المخازن واللوجستيات",
+       p1:"تخطيط العمل وجدولته",p2:"إدارة المخاطر والتغييرات",p3:"وضوح الأدوار والتنسيق بين الفرق",
+       k1:"التواصل وإعداد التقارير",k2:"إدارة الوقت وترتيب الأولويات",k3:"الإشراف وقيادة الأفراد"},
+ s4h:"ما مستوى الفريق اليوم؟", s4p:"لكل قدرة، حدّد أهميتها للنتيجة التي اخترتها، ومستوى الفريق فيها اليوم.",
+ imp:"الأهمية", cur:"المستوى اليوم", lowHigh:["منخفضة","عالية"], weakStrong:["ضعيف","قوي"],
+ s5h:"لماذا توجد الفجوة؟", s5p:"هذه أكبر الفجوات. أربعة أسئلة سريعة عن كل واحدة توضّح هل التدريب هو الحل المناسب.",
+ rq:["هل يعرف الأفراد بوضوح ما هو الأداء الجيد المطلوب هنا؟","هل يستطيعون أداءها جيدًا لو اضطروا لذلك فعلًا؟","هل لديهم الوقت والأدوات والأنظمة اللازمة؟","هل يحصلون على ملاحظات على أدائهم، وهل يفرق معهم أن يؤدوها جيدًا؟"],
+ yes:"نعم", no:"لا", unsure:"غير متأكد",
+ s6h:"هل الفريق جاهز للتدريب؟", s6p:"ثلاثة شروط تحدد هل سيتحول التدريب إلى نتائج.",
+ rd:["يوجد مدير مستعد لرعاية التدريب ومتابعة ما بعده","يمكن تفريغ الأفراد من العمل للحضور","يوجد رقم نقيس به هل نجح التدريب"],
+ s7h:"إلى من نرسل التقرير؟", s7p:"سيظهر تقريرك في الشاشة التالية. نطلب بيانات عملك لنتابع معك ونجيب عن أي سؤال حوله.",
+ fName:"الاسم", fCompany:"الشركة", fTitle:"المسمى الوظيفي", fEmail:"البريد الإلكتروني للشركة", fPhone:"الموبايل <small>(اختياري)</small>",
+ consent:"أوافق على أن تتواصل معي Polaris بخصوص هذا التقرير. Polaris لا تشارك هذه البيانات مع أي جهة.",
+ eReq:"من فضلك أكمل الحقول المطلوبة.", ePick:"من فضلك اختر خيارًا واحدًا على الأقل.", eCaps:"من فضلك اختر قدرتين على الأقل.", eRate:"من فضلك قيّم كل قدرة على المقياسين.", eAns:"من فضلك أجب عن كل الأسئلة.",
+ eEmail:"من فضلك اكتب بريدًا إلكترونيًا صحيحًا.", eWork:"من فضلك استخدم بريد الشركة وليس بريدًا شخصيًا.", eConsent:"من فضلك ضع علامة الموافقة للمتابعة.",
+ rTitle:"تحليل الاحتياجات التدريبية", rFor:"أُعدّ لـ", rTeam:"الفريق", rDate:"التاريخ",
+ hl:{t:"الأولوية هي <b>{cap}</b>. الإجابات تشير إلى فجوة مهارة، فالتدريب هو الأداة المناسبة.",
+     p:"الأولوية هي <b>{cap}</b>. التدريب سيفيد، بشرط معالجة الأسباب الأخرى المذكورة أدناه معه.",
+     n:"الأولوية هي <b>{cap}</b>، لكن الإجابات تشير إلى أن التدريب وحده لن يحلها. ابدأ بالإجراءات المذكورة أدناه.",
+     u:"الأولوية هي <b>{cap}</b>. السبب غير واضح بعد، فراقب العمل أو قابل الفريق قبل تخصيص ميزانية."},
+ rGoal:"النتيجة التي يريد الفريق تحسينها", rProblem:"المشكلة بكلماتك",
+ rPri:"أولوية كل قدرة", thCap:"القدرة", thImp:"الأهمية", thCur:"اليوم", thGap:"الفجوة", thPri:"الأولوية",
+ pri:{h:"عالية",m:"متوسطة",l:"منخفضة"},
+ rDiag:"ما وراء أكبر الفجوات", cause:"الأسباب المرجحة", rec:"الإجراء المقترح",
+ v:{t:"التدريب هو الحل المناسب",p:"التدريب سيفيد بشروط",n:"التدريب وحده لن يحل هذه الفجوة",u:"السبب غير واضح بعد"},
+ c:{skill:"الأفراد تنقصهم المعرفة أو المهارة لأدائها جيدًا",expect:"مستوى الأداء المطلوب غير واضح للأفراد",res:"الوقت أو الأدوات أو الأنظمة تعوق الأداء",fb:"الملاحظات على الأداء قليلة، أو لا يفرق مع الأفراد أن يؤدوها جيدًا"},
+ a:{skill:"نفّذ تدريبًا مبنيًا على عمل هذا الفريق نفسه: {prog}.",expect:"قبل أي تدريب، اكتب المعيار: ما هو الأداء الجيد، مع أمثلة. دليل من صفحة واحدة يكفي غالبًا.",res:"عالج العائق أولًا: ضغط العمل أو الأدوات أو صلاحيات النظام أو الإجراء نفسه. تدريب الأفراد على ما يمنعهم النظام من تطبيقه يضيّع الميزانية.",fb:"اتفق على طريقة تقديم المديرين للملاحظات، وعلى ما يعنيه الأداء الجيد للأفراد. بدون ذلك تختفي مهارات التدريب خلال أسابيع.",u:"خصّص يومًا لمراقبة العمل وتحدث مع ثلاثة أو أربعة من الفريق، ثم أعد هذا التحليل."},
+ progs:{q:"برنامج في الجودة و Lean Six Sigma، من ورشة قصيرة حتى Green Belt",s:"برنامج في سلاسل الإمداد مبني على منتجاتك ومورديك",p:"محاكاة Challenge of Egypt، حيث يتدرب الفريق على ذلك في مشروع يحتمل الخطأ",k:"برنامج لتنمية المهارات مصمم لهذه المجموعة"},
+ rReady:"الجاهزية للتدريب", readyAll:"الشروط الثلاثة متوفرة. فرصة تحول التدريب إلى نتائج جيدة.",
+ readyMiss:"عالج هذه النقاط قبل أول جلسة:", rdMiss:["حدّد مديرًا يرعى التدريب ويتابع ما بعده","اتفق مع المديرين المباشرين على مواعيد تفريغ الأفراد","اختر رقمًا واحدًا تقيسه قبل التدريب وبعده"],
+ ctaH:"تحب نراجع التقرير معك؟", ctaP:"مكالمة 20 دقيقة مجانًا. نراجع معك الاستنتاجات ونقترح برنامجًا يناسب هذا الفريق.",
+ ctaWa:"أرسل التقرير إلى Polaris على واتساب", ctaPrint:"اطبع أو احفظ PDF", again:"حلّل فريقًا آخر",
+ disc:"هذا التقرير مبني على تقييم شخص واحد للفريق، فاعتبره نقطة بداية. التحليل الكامل يعتمد أيضًا على المقابلات والملاحظة وبيانات الأداء.",
+ waIntro:"مرحبًا Polaris، هذا تحليل الاحتياجات التدريبية الخاص بي.", waTop:"أكبر الفجوات", waAsk:"أود مراجعة التقرير معكم."
+}};
+
+var FREE = ["gmail.com","googlemail.com","yahoo.com","yahoo.co.uk","ymail.com","hotmail.com","hotmail.co.uk","outlook.com","outlook.sa","live.com","msn.com","icloud.com","me.com","aol.com","proton.me","protonmail.com","gmx.com","mail.com","yandex.com","zoho.com"];
+var CAPS = {q:["q1","q2","q3","q4"],s:["s1","s2","s3","s4"],p:["p1","p2","p3"],k:["k1","k2","k3"]};
+var TOTAL = 7;
+var S = {step:1, team:"", size:"", func:"", goals:[], note:"", caps:[], imp:{}, cur:{}, rc:{}, rd:{}, name:"", company:"", title:"", email:"", phone:"", consent:false};
+var lang = (function(){ try{var s=localStorage.getItem("tnaLang"); if(s) return s;}catch(e){} return (navigator.language||"en").toLowerCase().indexOf("ar")===0?"ar":"en"; })();
+var app = document.getElementById("app");
+function t(k){ return T[lang][k]; }
+function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+function areaOf(id){ return id.charAt(0); }
+function pri(id){ return S.imp[id]*(5-S.cur[id]); }
+function level(p){ return p>=12?"h":p>=6?"m":"l"; }
+function ranked(){ return S.caps.slice().sort(function(a,b){ return pri(b)-pri(a) || S.imp[b]-S.imp[a]; }); }
+function top(){ return ranked().filter(function(id){return pri(id)>0;}).slice(0,3); }
+
+function setLang(l){
+  lang=l; try{localStorage.setItem("tnaLang",l);}catch(e){}
+  document.documentElement.lang=l; document.documentElement.dir=l==="ar"?"rtl":"ltr";
+  document.querySelectorAll("[data-t]").forEach(function(n){ n.innerHTML=t(n.getAttribute("data-t")); });
+  document.getElementById("lang").textContent=t("langBtn");
+  render();
+}
+document.getElementById("lang").addEventListener("click",function(){ collect(); setLang(lang==="ar"?"en":"ar"); });
+
+function head(h,p){
+  var bars=""; for(var i=1;i<=TOTAL;i++) bars+='<i'+(i<=S.step?' class="on"':'')+'></i>';
+  return '<div class="prog" aria-hidden="true">'+bars+'</div><div class="stepno">'+t("step").replace("{n}",S.step).replace("{t}",TOTAL)+'</div><h2 id="sh" tabindex="-1">'+t(h)+'</h2><p class="hint">'+t(p)+'</p>';
+}
+function foot(last){
+  return '<div class="err" id="err" role="alert"></div><div class="actions">'+(S.step>1?'<button class="btn btn-ghost" type="button" id="back">'+t("back")+'</button>':'<span></span>')+'<button class="btn btn-main" type="button" id="next">'+t(last?"seeReport":"next")+'</button></div>';
+}
+function seg(name,val){
+  var h='<div class="seg">'; for(var i=1;i<=5;i++) h+='<label><input type="radio" name="'+name+'" value="'+i+'"'+(val===i?' checked':'')+'><span>'+i+'</span></label>'; return h+'</div>';
+}
+function yn(name,val){
+  var o=[["y","yes"],["n","no"],["u","unsure"]],h='<div class="yn">';
+  o.forEach(function(x){ h+='<label><input type="radio" name="'+name+'" value="'+x[0]+'"'+(val===x[0]?' checked':'')+'><span>'+t(x[1])+'</span></label>'; });
+  return h+'</div>';
+}
+function opts(arr,val){ var h='<option value=""></option>'; arr.forEach(function(x,i){ h+='<option value="'+i+'"'+(String(val)===String(i)?' selected':'')+'>'+esc(x)+'</option>'; }); return h; }
+
+function render(){
+  if(S.step===8){ return report(); }
+  document.getElementById("lead").hidden = S.step!==1;
+  var h="";
+  if(S.step===1){
+    h=head("s1h","s1p")+'<label class="f" for="team">'+t("fTeam")+'</label><input type="text" id="team" value="'+esc(S.team)+'" autocomplete="off">'+
+      '<div class="grid2"><div><label class="f" for="size">'+t("fSize")+'</label><select id="size">'+opts(t("size"),S.size)+'</select></div>'+
+      '<div><label class="f" for="func">'+t("fFunc")+'</label><select id="func">'+opts(t("func"),S.func)+'</select></div></div>';
+  } else if(S.step===2){
+    var g=t("goals"); h=head("s2h","s2p")+'<div class="chips">';
+    Object.keys(g).forEach(function(k){ h+='<label><input type="checkbox" name="goal" value="'+k+'"'+(S.goals.indexOf(k)>-1?' checked':'')+'><span>'+g[k]+'</span></label>'; });
+    h+='</div><label class="f" for="note">'+t("fGoalNote")+'</label><textarea id="note">'+esc(S.note)+'</textarea>';
+  } else if(S.step===3){
+    h=head("s3h","s3p");
+    Object.keys(CAPS).forEach(function(a){ h+='<div class="group"><h3>'+t("areas")[a]+'</h3><div class="chips">';
+      CAPS[a].forEach(function(id){ h+='<label><input type="checkbox" name="cap" value="'+id+'"'+(S.caps.indexOf(id)>-1?' checked':'')+'><span>'+t("caps")[id]+'</span></label>'; });
+      h+='</div></div>'; });
+  } else if(S.step===4){
+    h=head("s4h","s4p");
+    S.caps.forEach(function(id){ h+='<div class="rate"><h3>'+t("caps")[id]+'</h3>'+
+      '<div class="scale"><span>'+t("imp")+'</span>'+seg("imp_"+id,S.imp[id])+'<div class="ends"><span>'+t("lowHigh")[0]+'</span><span>'+t("lowHigh")[1]+'</span></div></div>'+
+      '<div class="scale"><span>'+t("cur")+'</span>'+seg("cur_"+id,S.cur[id])+'<div class="ends"><span>'+t("weakStrong")[0]+'</span><span>'+t("weakStrong")[1]+'</span></div></div></div>'; });
+  } else if(S.step===5){
+    h=head("s5h","s5p");
+    top().forEach(function(id){ h+='<div class="gapbox"><h3>'+t("caps")[id]+'</h3>';
+      t("rq").forEach(function(q,i){ h+='<div class="q"><p>'+q+'</p>'+yn("rc_"+id+"_"+i,(S.rc[id]||[])[i])+'</div>'; });
+      h+='</div>'; });
+  } else if(S.step===6){
+    h=head("s6h","s6p");
+    t("rd").forEach(function(q,i){ h+='<div class="q"><p>'+q+'</p>'+yn("rd_"+i,S.rd[i])+'</div>'; });
+  } else if(S.step===7){
+    h=head("s7h","s7p")+'<div class="grid2"><div><label class="f" for="name">'+t("fName")+'</label><input type="text" id="name" value="'+esc(S.name)+'" autocomplete="name"></div>'+
+      '<div><label class="f" for="company">'+t("fCompany")+'</label><input type="text" id="company" value="'+esc(S.company)+'" autocomplete="organization"></div>'+
+      '<div><label class="f" for="title">'+t("fTitle")+'</label><input type="text" id="title" value="'+esc(S.title)+'" autocomplete="organization-title"></div>'+
+      '<div><label class="f" for="email">'+t("fEmail")+'</label><input type="email" id="email" value="'+esc(S.email)+'" autocomplete="email" dir="ltr"></div>'+
+      '<div><label class="f" for="phone">'+t("fPhone")+'</label><input type="tel" id="phone" value="'+esc(S.phone)+'" autocomplete="tel" dir="ltr"></div></div>'+
+      '<label class="consent"><input type="checkbox" id="consent"'+(S.consent?' checked':'')+'><span>'+t("consent")+'</span></label>';
+  }
+  app.innerHTML=h+foot(S.step===7);
+  document.getElementById("next").addEventListener("click",next);
+  var b=document.getElementById("back"); if(b) b.addEventListener("click",function(){ collect(); S.step--; if(S.step===5 && !top().length) S.step=4; render(); focusTop(); });
+}
+function focusTop(){ var e=document.getElementById("sh"); if(e){ e.focus({preventScroll:true}); window.scrollTo(0, Math.max(0, app.getBoundingClientRect().top+window.scrollY-20)); } }
+function val(id){ var e=document.getElementById(id); return e?e.value.trim():""; }
+function checked(name){ return Array.prototype.map.call(document.querySelectorAll('input[name="'+name+'"]:checked'),function(i){return i.value;}); }
+function radio(name){ var e=document.querySelector('input[name="'+name+'"]:checked'); return e?e.value:undefined; }
+
+function collect(){
+  if(S.step===1){ S.team=val("team"); S.size=val("size"); S.func=val("func"); }
+  else if(S.step===2){ S.goals=checked("goal"); S.note=val("note"); }
+  else if(S.step===3){ S.caps=checked("cap"); }
+  else if(S.step===4){ S.caps.forEach(function(id){ var a=radio("imp_"+id),b=radio("cur_"+id); if(a) S.imp[id]=+a; if(b) S.cur[id]=+b; }); }
+  else if(S.step===5){ top().forEach(function(id){ S.rc[id]=[0,1,2,3].map(function(i){ return radio("rc_"+id+"_"+i); }); }); }
+  else if(S.step===6){ [0,1,2].forEach(function(i){ var v=radio("rd_"+i); if(v) S.rd[i]=v; }); }
+  else if(S.step===7){ S.name=val("name"); S.company=val("company"); S.title=val("title"); S.email=val("email").toLowerCase(); S.phone=val("phone"); S.consent=document.getElementById("consent").checked; }
+}
+function validate(){
+  if(S.step===1) return (S.team&&S.size!==""&&S.func!=="")?"":"eReq";
+  if(S.step===2) return S.goals.length?"":"ePick";
+  if(S.step===3) return S.caps.length>=2?"":"eCaps";
+  if(S.step===4) return S.caps.every(function(id){return S.imp[id]&&S.cur[id];})?"":"eRate";
+  if(S.step===5) return top().every(function(id){return (S.rc[id]||[]).filter(Boolean).length===4;})?"":"eAns";
+  if(S.step===6) return [0,1,2].every(function(i){return S.rd[i];})?"":"eAns";
+  if(S.step===7){
+    if(!(S.name&&S.company&&S.title&&S.email)) return "eReq";
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(S.email)) return "eEmail";
+    if(FREE.indexOf(S.email.split("@")[1])>-1) return "eWork";
+    if(!S.consent) return "eConsent";
+  }
+  return "";
+}
+function next(){
+  collect(); var e=validate();
+  if(e){ document.getElementById("err").textContent=t(e); return; }
+  S.step++;
+  if(S.step===5 && !top().length) S.step=6;
+  if(S.step===8) sendLead();
+  render(); focusTop();
+}
+
+function diagnose(id){
+  var r=S.rc[id]||[], causes=[];
+  if(r[1]!=="y") causes.push("skill");
+  if(r[0]!=="y") causes.push("expect");
+  if(r[2]!=="y") causes.push("res");
+  if(r[3]!=="y") causes.push("fb");
+  var v = !causes.length ? "u" : causes.indexOf("skill")<0 ? "n" : causes.length===1 ? "t" : "p";
+  return {v:v, causes:causes};
+}
+function fmtDate(){ var d=new Date(); return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2); }
+
+function report(){
+  document.getElementById("lead").hidden=true;
+  var r=ranked(), tp=top(), h="";
+  h+='<div class="rhead"><div><h2 id="sh" tabindex="-1">'+t("rTitle")+'</h2><div class="rmeta">'+t("rFor")+': <b>'+esc(S.name)+'</b>, '+esc(S.company)+'<br>'+t("rTeam")+': <b>'+esc(S.team)+'</b> ('+t("size")[S.size]+') &nbsp; '+t("rDate")+': <span class="ltr">'+fmtDate()+'</span></div></div><img src="/assets/polaris-logo.png" alt="Polaris Human Development"></div>';
+  if(tp.length){ var d0=diagnose(tp[0]); h+='<p class="headline">'+t("hl")[d0.v].replace("{cap}",t("caps")[tp[0]])+'</p>'; }
+  h+='<div class="rsec" style="margin-top:0"><h3>'+t("rGoal")+'</h3><p>'+S.goals.map(function(k){return t("goals")[k];}).join(lang==="ar"?"، ":", ")+'.</p>'+(S.note?'<p><b>'+t("rProblem")+':</b> '+esc(S.note)+'</p>':'')+'</div>';
+  h+='<div class="rsec"><h3>'+t("rPri")+'</h3><table><thead><tr><th>'+t("thCap")+'</th><th>'+t("thImp")+'</th><th>'+t("thCur")+'</th><th>'+t("thGap")+'</th><th>'+t("thPri")+'</th></tr></thead><tbody>';
+  r.forEach(function(id){ var p=pri(id),l=level(p); h+='<tr><td>'+t("caps")[id]+'</td><td>'+S.imp[id]+'/5</td><td>'+S.cur[id]+'/5</td><td><div class="bar"><i style="width:'+(p/20*100)+'%"></i></div></td><td><span class="tag '+l+'">'+t("pri")[l]+'</span></td></tr>'; });
+  h+='</tbody></table></div>';
+  if(tp.length){
+    h+='<div class="rsec"><h3>'+t("rDiag")+'</h3>';
+    tp.forEach(function(id){ var d=diagnose(id);
+      h+='<div class="diag"><h4>'+t("caps")[id]+'</h4><p class="verdict '+d.v+'">'+t("v")[d.v]+'</p>';
+      if(d.causes.length){ h+='<b>'+t("cause")+'</b><ul>'+d.causes.map(function(c){return '<li>'+t("c")[c]+'</li>';}).join("")+'</ul>'; }
+      h+='<p style="margin:10px 0 0"><b>'+t("rec")+'</b></p><ul>';
+      if(!d.causes.length) h+='<li>'+t("a").u+'</li>';
+      d.causes.filter(function(c){return c!=="skill";}).forEach(function(c){ h+='<li>'+t("a")[c]+'</li>'; });
+      if(d.causes.indexOf("skill")>-1) h+='<li>'+t("a").skill.replace("{prog}",t("progs")[areaOf(id)])+'</li>';
+      h+='</ul></div>'; });
+    h+='</div>';
+  }
+  var miss=[0,1,2].filter(function(i){return S.rd[i]!=="y";});
+  h+='<div class="rsec"><h3>'+t("rReady")+'</h3>'+(miss.length?'<p>'+t("readyMiss")+'</p><ul>'+miss.map(function(i){return '<li>'+t("rdMiss")[i]+'</li>';}).join("")+'</ul>':'<p>'+t("readyAll")+'</p>')+'</div>';
+  h+='<div class="cta"><h3>'+t("ctaH")+'</h3><p>'+t("ctaP")+'</p><div class="row"><a class="btn btn-gold" id="wa" target="_blank" rel="noopener" href="'+waLink()+'">'+t("ctaWa")+'</a><button class="btn btn-ghost" type="button" id="print">'+t("ctaPrint")+'</button></div></div>';
+  h+='<p class="disc">'+t("disc")+'</p><div class="actions noprint"><button class="btn btn-ghost" type="button" id="again">'+t("again")+'</button><span></span></div>';
+  app.innerHTML=h;
+  document.getElementById("print").addEventListener("click",function(){ window.print(); });
+  document.getElementById("again").addEventListener("click",function(){ S.step=1; S.team="";S.size="";S.func="";S.goals=[];S.note="";S.caps=[];S.imp={};S.cur={};S.rc={};S.rd={}; render(); focusTop(); });
+}
+function summaryLines(){
+  return top().map(function(id,i){ var d=diagnose(id); return (i+1)+". "+T[lang].caps[id]+" ("+T[lang].pri[level(pri(id))]+") - "+T[lang].v[d.v]; });
+}
+function waLink(){
+  var m=[t("waIntro"),"",S.name+", "+S.title+", "+S.company,t("rTeam")+": "+S.team,"",t("waTop")+":"].concat(summaryLines(),["",t("waAsk")]).join("\n");
+  return "https://wa.me/"+WA+"?text="+encodeURIComponent(m);
+}
+function sendLead(){
+  if(!LEAD.url) return;
+  try{
+    var en=T.en, data={name:S.name,company:S.company,title:S.title,email:S.email,phone:S.phone,team:S.team,size:en.size[S.size],func:en.func[S.func],
+      goals:S.goals.map(function(k){return en.goals[k];}).join("; "),note:S.note,
+      gaps:ranked().map(function(id){ var d=(S.rc[id]?diagnose(id):null); return en.caps[id]+" [imp "+S.imp[id]+", now "+S.cur[id]+", priority "+pri(id)+"]"+(d?" -> "+en.v[d.v]+(d.causes.length?" ("+d.causes.join(", ")+")":""):""); }).join("\n"),
+      ready:[0,1,2].map(function(i){return en.rd[i]+": "+S.rd[i];}).join("\n"),lang:lang};
+    var fd=new URLSearchParams(); Object.keys(LEAD.fields).forEach(function(k){ fd.append(LEAD.fields[k], data[k]||""); });
+    fetch(LEAD.url,{method:"POST",mode:"no-cors",body:fd});
+  }catch(e){}
+}
+setLang(lang);
+})();
+</script>
+</body>
+</html>
