@@ -61,6 +61,21 @@ p{margin:0 0 1em;max-width:62ch}
 .tna-bar .go{font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 .tna-bar:hover{background:#E3BA61}
 .tna-bar:focus-visible{outline:3px solid var(--night);outline-offset:-3px}
+.tnapromo{background:var(--stone);padding:64px 0}
+.tnapromo .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.tnapromo h2{font-size:clamp(1.6rem,3vw,2.2rem)}
+.tnapromo p{color:var(--muted);margin-top:14px}
+.tnapromo .meta{display:flex;flex-wrap:wrap;gap:6px 24px;margin:18px 0 24px;padding:0;list-style:none;font-weight:600;color:var(--night);font-size:.98rem}
+.tnapromo .meta li::before{content:"";display:inline-block;width:8px;height:8px;background:var(--gold);margin-right:9px}
+.tnapromo .report{background:var(--paper);border-top:4px solid var(--gold);padding:26px 28px;box-shadow:0 1px 0 rgba(11,32,56,.08)}
+.tnapromo .report h3{font-size:1.08rem;color:var(--night);margin-bottom:14px}
+.tnapromo .report ul{margin:0;padding:0;list-style:none}
+.tnapromo .report li{padding:10px 0;border-top:1px solid var(--stone);font-size:.98rem}
+.tnapromo .report li:first-child{border-top:0;padding-top:0}
+.tnapromo .report strong{display:block;color:var(--ink)}
+.tnapromo .report span{color:var(--muted);font-size:.93rem}
+.tnapromo .basis{margin:16px 0 0;font-size:.88rem;color:var(--muted)}
+@media (max-width:900px){.tnapromo{padding:48px 0}.tnapromo .wrap{grid-template-columns:1fr;gap:28px}}
 .site-header{background:var(--paper);border-bottom:1px solid var(--stone);position:sticky;top:0;z-index:10}
 .site-header .wrap{display:flex;align-items:center;gap:28px;min-height:68px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.3rem;color:var(--night)}
@@ -248,6 +263,27 @@ footer a{color:#C9D4E0}
         <g class="row r6"><rect class="blk" x="32" y="280" width="56" height="30"/><rect class="blk" x="92" y="280" width="56" height="30"/><rect class="blk" x="152" y="280" width="56" height="30"/><rect class="blk" x="212" y="280" width="56" height="30"/><rect class="blk" x="272" y="280" width="56" height="30"/><rect class="blk" x="332" y="280" width="56" height="30"/></g>
         <line class="ground" x1="0" y1="315" x2="420" y2="315"/>
       </svg>
+    </div>
+  </div>
+</section>
+
+<section class="tnapromo" id="tna">
+  <div class="wrap">
+    <div>
+      <h2>Which training deserves your budget? Find out in 10 minutes.</h2>
+      <p>Answer a few questions about one team and get a prioritised report you can take to your management, including an honest view of which gaps training can fix and which it cannot.</p>
+      <ul class="meta"><li>Free, no obligation</li><li>About 10 minutes</li><li>Instant report, printable as PDF</li></ul>
+      <a class="btn btn-night" href="/tna/">Start the free analysis</a>
+    </div>
+    <div class="report">
+      <h3>What the report gives you</h3>
+      <ul>
+        <li><strong>Management summary</strong><span>One page you can share as it is</span></li>
+        <li><strong>Priority map of capability gaps</strong><span>Ranked by importance, size of the gap and number of people affected</span></li>
+        <li><strong>Diagnosis</strong><span>Where training is the right answer and where the cause lies elsewhere</span></li>
+        <li><strong>90-day action plan</strong><span>What to do first, and how to measure it</span></li>
+      </ul>
+      <p class="basis">Built on the ATD needs assessment process and Gilbert's Behavior Engineering Model.</p>
     </div>
   </div>
 </section>
