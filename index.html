@@ -55,6 +55,12 @@ p{margin:0 0 1em;max-width:62ch}
 .on-dark .tbc{background:rgba(214,169,74,.22);color:#FFE7A8;border-bottom-color:var(--gold)}
 
 /* header */
+.tna-bar{display:block;background:var(--gold);color:#1B1300;text-decoration:none;font-size:.98rem;line-height:1.35}
+.tna-bar .wrap{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:2px 14px;padding-top:9px;padding-bottom:9px;text-align:center}
+.tna-bar strong{font-weight:700}
+.tna-bar .go{font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.tna-bar:hover{background:#E3BA61}
+.tna-bar:focus-visible{outline:3px solid var(--night);outline-offset:-3px}
 .site-header{background:var(--paper);border-bottom:1px solid var(--stone);position:sticky;top:0;z-index:10}
 .site-header .wrap{display:flex;align-items:center;gap:28px;min-height:68px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.3rem;color:var(--night)}
@@ -188,6 +194,13 @@ footer a{color:#C9D4E0}
 </style>
 </head>
 <body>
+
+<a class="tna-bar" href="/tna/">
+  <div class="wrap">
+    <span><strong>Free Training Needs Analysis.</strong> Rank your team's training priorities in 10 minutes.</span>
+    <span class="go">Start the analysis</span>
+  </div>
+</a>
 
 <header class="site-header">
   <div class="wrap">
