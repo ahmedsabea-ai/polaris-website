@@ -1,4 +1,4 @@
-:root{--night:#0B2038;--nile:#2A6CA6;--gold:#D6A94A;--stone:#E8ECF1;--ink:#14202E;--muted:#55636F;--paper:#fff;--wrap:1120px;
+:root{--night:#0B4F82;--nile:#0672BA;--gold:#06AED2;--stone:#E3EEF8;--ink:#12263A;--muted:#4D6378;--paper:#fff;--wrap:1120px;
 --body:"IBM Plex Sans Arabic","Source Sans 3",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
 *{box-sizing:border-box}
 body{margin:0;font-family:var(--body);font-size:18px;line-height:1.9;color:var(--ink);background:var(--paper)}
@@ -18,7 +18,7 @@ h1{font-size:clamp(1.8rem,4.2vw,2.7rem)}
 .lead{background:var(--night);color:#fff;padding:56px 0 48px}
 .lead h1{color:#fff;max-width:22em}
 .lead p{color:#C9D5E2;max-width:40em;margin:.8em 0 0;font-size:1.08rem}
-.crumb{font-size:.92rem;color:#9FB3C8;margin:0 0 1em}
+.crumb{font-size:.92rem;color:#A9CCE8;margin:0 0 1em}
 .crumb a{color:#DCE6F0}
 .topic{display:inline-block;color:var(--gold);font-weight:600;font-size:.98rem;margin-bottom:.5em}
 article{max-width:44em;margin:0 auto;padding:44px 24px 20px}
