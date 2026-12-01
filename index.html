@@ -11,7 +11,7 @@
 <meta name="description" content="Polaris trains teams in Egypt in-house: board games such as the Challenge of Egypt simulation, international certifications such as Lean Six Sigma Green Belt, and customized programs in quality, supply chain and skills development.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Montserrat:wght@500;600;700&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
 <style>
 :root{
   --night:#0B4F82;      /* brand navy */
@@ -180,16 +180,48 @@ section{padding:88px 0}
 
 .proof{margin-top:10px;color:var(--muted);font-size:1rem}
 .proof a{color:var(--nile);font-weight:600}
-.voices{background:var(--stone)}
-.voices .head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 24px;margin-bottom:22px}
-.voices .head h2{margin:0}
-.voices .head a{color:var(--nile);font-weight:600}
-.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.quotes blockquote{margin:0;background:#fff;border-radius:10px;border-inline-start:4px solid var(--gold);padding:24px 26px}
-.quotes p{margin:0 0 14px;font-size:1.25rem;line-height:1.5;color:var(--ink);font-weight:500}
-.quotes .by{color:var(--muted);font-size:.95rem}
-.quotes .by b{color:var(--ink);font-weight:600}
-@media (max-width:760px){.quotes{grid-template-columns:1fr}}
+.voices{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--deep) 0%,var(--night) 100%);color:#fff;padding:96px 0}
+.voices .wrap{position:relative;display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);grid-template-areas:"head quotes" "foot quotes";column-gap:72px;row-gap:40px}
+.voices .polestar{position:absolute;top:-300px;right:-250px;width:760px;height:760px;max-width:none;fill:rgba(255,255,255,.035);pointer-events:none}
+.voices .head{grid-area:head}
+.voices h2{max-width:13ch;font-size:clamp(1.7rem,3.1vw,2.35rem);line-height:1.14}
+.voices .tally{width:100%;max-width:372px;height:auto;margin-top:30px;overflow:visible}
+.voices .tally line{stroke:rgba(169,204,232,.4);stroke-width:1}
+.voices .tally use{fill:var(--gold)}
+.voices .tally-note{margin:12px 0 0;color:#A9CCE8;font-size:.95rem;max-width:34ch}
+.voices .foot{grid-area:foot;align-self:end}
+.voices .facts{display:flex;flex-wrap:wrap;gap:14px 34px;margin:0 0 26px;padding:18px 0;border-top:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14);background:none;border-radius:0;font-size:inherit}
+.voices .facts div{display:flex;flex-direction:column-reverse}
+.voices .facts dt{margin:2px 0 0;font-size:.84rem;color:#A9CCE8}
+.voices .facts dd{margin:0;font-family:var(--display);font-weight:700;font-size:1.7rem;line-height:1.1;color:#fff;letter-spacing:-.01em}
+.voices .fb{display:inline-flex;align-items:center;gap:12px;background:#fff;color:var(--deep);text-decoration:none;font-weight:600;font-size:.98rem;line-height:1.25;padding:9px 20px 9px 9px;border-radius:999px}
+.voices .fb svg{flex:none;width:34px;height:34px}
+.voices .fb:hover{background:#D5F4FB}
+.voices .fb:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:999px}
+.quotes{grid-area:quotes;display:grid;align-content:center;gap:44px}
+.quotes figure{margin:0;max-width:90%;position:relative;padding-inline-start:30px;border-inline-start:3px solid var(--gold)}
+.quotes figure[dir="rtl"]{justify-self:end;font-family:"IBM Plex Sans Arabic","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif}
+.quotes blockquote{margin:0}
+.quotes blockquote::before{content:"\201C";display:block;height:.42em;font-family:var(--display);font-weight:700;font-size:5.4rem;line-height:.9;color:var(--gold)}
+.quotes figure[dir="rtl"] blockquote::before{content:"\201D"}
+.quotes p{margin:0;max-width:none;font-family:var(--display);font-weight:700;font-size:clamp(1.7rem,3.2vw,2.5rem);line-height:1.16;letter-spacing:-.015em;color:#fff;text-wrap:balance}
+.quotes figure[dir="rtl"] p{font-family:inherit;font-weight:600;line-height:1.5;letter-spacing:0}
+.quotes .by{margin-top:18px;color:#A9CCE8;font-size:.92rem;text-wrap:balance}
+.quotes .by b{color:#fff;font-weight:600}
+@media (prefers-reduced-motion:no-preference){.voices .fb{transition:background-color .15s ease}}
+@media (max-width:900px){
+  .voices{padding:72px 0}
+  .voices .wrap{grid-template-columns:1fr;grid-template-areas:"head" "quotes" "foot";row-gap:44px}
+  .voices h2{max-width:18ch}
+  .voices .polestar{width:520px;height:520px;top:-230px;right:-230px}
+  .quotes{gap:38px}
+  .quotes figure{max-width:88%}
+}
+@media (max-width:480px){
+  .quotes figure{max-width:100%;padding-inline-start:20px}
+  .voices .facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:14px 16px}
+  .voices .facts dd{font-size:1.5rem}
+}
 .wa{position:fixed;right:20px;bottom:20px;z-index:20;display:flex;align-items:center;gap:8px;background:#1F8F4E;color:#fff;text-decoration:none;font-weight:600;font-size:.98rem;padding:.75em 1.1em;border-radius:999px;box-shadow:0 6px 18px rgba(6,20,42,.28)}
 .wa:hover{background:#19783F}
 .wa svg{width:20px;height:20px}
@@ -456,21 +488,38 @@ footer a{color:#D2E6F6}
   </div>
 </section>
 
-<section id="voices" class="voices">
+<section id="voices" class="voices on-dark">
+  <svg class="polestar" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg>
   <div class="wrap">
     <div class="head">
-      <h2>What participants say</h2>
-      <a href="https://www.facebook.com/polarisHDpage/reviews" rel="noopener">100% recommend, 17 reviews on Facebook</a>
+      <h2>All 17 Facebook reviewers recommend Polaris</h2>
+      <svg class="tally" viewBox="0 0 408 24" role="img" aria-label="17 of 17 reviewers recommend Polaris">
+        <defs><path id="v-star" d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></defs>
+        <line x1="12" y1="12" x2="396" y2="12"/>
+        <use href="#v-star" x="0"/><use href="#v-star" x="24"/><use href="#v-star" x="48"/><use href="#v-star" x="72"/><use href="#v-star" x="96"/><use href="#v-star" x="120"/><use href="#v-star" x="144"/><use href="#v-star" x="168"/><use href="#v-star" x="192"/><use href="#v-star" x="216"/><use href="#v-star" x="240"/><use href="#v-star" x="264"/><use href="#v-star" x="288"/><use href="#v-star" x="312"/><use href="#v-star" x="336"/><use href="#v-star" x="360"/><use href="#v-star" x="384"/>
+      </svg>
+      <p class="tally-note">One star for each review. Every one is a recommendation.</p>
     </div>
     <div class="quotes">
-      <blockquote>
-        <p>Distinguished training and instructor</p>
-        <div class="by"><b>Ahmed Elmogy</b>, Facebook review, July 2018</div>
-      </blockquote>
-      <blockquote lang="ar" dir="rtl">
-        <p>انتم رائعين، استمروا، ربنا يوفقكم</p>
-        <div class="by"><b>Boshkash Boshkash</b>، تقييم على فيسبوك، أبريل 2019</div>
-      </blockquote>
+      <figure>
+        <blockquote><p>Distinguished training and instructor</p></blockquote>
+        <figcaption class="by"><b>Ahmed Elmogy</b>, Facebook review, July 2018</figcaption>
+      </figure>
+      <figure lang="ar" dir="rtl">
+        <blockquote><p>انتم رائعين، استمروا، ربنا يوفقكم</p></blockquote>
+        <figcaption class="by"><b>Boshkash Boshkash</b>، تقييم على فيسبوك، أبريل 2019</figcaption>
+      </figure>
+    </div>
+    <div class="foot">
+      <dl class="facts">
+        <div><dt>recommend</dt><dd>100%</dd></div>
+        <div><dt>reviews</dt><dd>17</dd></div>
+        <div><dt>followers</dt><dd>11K</dd></div>
+      </dl>
+      <a class="fb" href="https://www.facebook.com/polarisHDpage/reviews" rel="noopener">
+        <svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#1877F2"/><path fill="#fff" d="M18.9 27.5v-9.3h3.1l.5-3.7h-3.6v-2.3c0-1.1.3-1.8 1.8-1.8h1.9V7.1c-.3 0-1.5-.1-2.8-.1-2.8 0-4.7 1.7-4.7 4.8v2.7H12v3.7h3.1v9.3z"/></svg>
+        <span>Read the reviews on Facebook</span>
+      </a>
     </div>
   </div>
 </section>
