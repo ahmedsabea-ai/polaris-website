@@ -161,6 +161,22 @@ section{padding:88px 0}
 .modes{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin:22px 0 0}
 .modes dt{font-weight:600;color:var(--night)}
 .modes dd{margin:4px 0 0;color:var(--muted);font-size:.96rem}
+/* hover: steps and learning modes lift, light follows the pointer */
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .steps li,.modes>div{position:relative;border-radius:10px;transition:transform .25s ease,box-shadow .25s ease,background-color .25s ease,opacity .25s ease}
+  .steps li{padding:14px 14px 16px;margin:-14px -14px 0}
+  .steps li{border-top-left-radius:0;border-top-right-radius:0}
+  .modes>div{padding:14px 16px;margin:-14px -16px}
+  .steps li::after,.modes>div::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .25s ease;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(6,174,210,.16),transparent 70%)}
+  .steps li:hover,.modes>div:hover{transform:translateY(-6px);background:#fff;box-shadow:0 14px 30px rgba(11,79,130,.16)}
+  .steps li:hover::after,.modes>div:hover::after{opacity:1}
+  .steps li:hover{border-top-color:var(--nile)}
+  .steps li:hover::before{transform:scale(1.18);transform-origin:left center}
+  .steps li::before{transition:transform .25s ease}
+  .steps:hover li:not(:hover),.modes:hover>div:not(:hover){opacity:.55}
+  .modes dt{transition:color .25s ease}
+  .modes>div:hover dt{color:var(--nile)}
+}
 @media (max-width:900px){.modes{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.modes{grid-template-columns:1fr}}
 
@@ -599,6 +615,14 @@ footer a{color:#D2E6F6}
       var c=li.cloneNode(true); c.setAttribute('aria-hidden','true'); ul.appendChild(c);
     });
     m.classList.add('run');
+  });
+})();
+</script>
+<script>
+(function(){
+  if(!matchMedia('(hover:hover)').matches)return;
+  document.querySelectorAll('.steps li,.modes>div').forEach(function(el){
+    el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px');});
   });
 })();
 </script>
