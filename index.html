@@ -181,50 +181,53 @@ section{padding:88px 0}
 .proof{margin-top:10px;color:var(--muted);font-size:1rem}
 .proof a{color:var(--nile);font-weight:600}
 .voices{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--deep) 0%,var(--night) 100%);color:#fff;padding:96px 0}
-.voices .wrap{position:relative;display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);grid-template-areas:"head quotes" "foot quotes";column-gap:72px;row-gap:40px}
+.voices .wrap{position:relative;display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);column-gap:72px;row-gap:40px;align-items:center}
 .voices .polestar{position:absolute;top:-300px;right:-250px;width:760px;height:760px;max-width:none;fill:rgba(255,255,255,.035);pointer-events:none}
-.voices .head{grid-area:head}
 .voices h2{max-width:13ch;font-size:clamp(1.7rem,3.1vw,2.35rem);line-height:1.14}
-.voices .tally{width:100%;max-width:372px;height:auto;margin-top:30px;overflow:visible}
-.voices .tally line{stroke:rgba(169,204,232,.4);stroke-width:1}
-.voices .tally use{fill:var(--gold)}
-.voices .tally-note{margin:12px 0 0;color:#A9CCE8;font-size:.95rem;max-width:34ch}
-.voices .foot{grid-area:foot;align-self:end}
-.voices .facts{display:flex;flex-wrap:wrap;gap:14px 34px;margin:0 0 26px;padding:18px 0;border-top:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14);background:none;border-radius:0;font-size:inherit}
+.voices .facts{align-items:flex-start;display:flex;flex-wrap:wrap;gap:14px 34px;margin:34px 0 26px;padding:18px 0;border-top:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14);background:none;border-radius:0;font-size:inherit}
 .voices .facts div{display:flex;flex-direction:column-reverse}
-.voices .facts dt{margin:2px 0 0;font-size:.84rem;color:#A9CCE8}
+.voices .facts dt{margin:2px 0 0;font-size:.84rem;color:#A9CCE8;max-width:14ch}
 .voices .facts dd{margin:0;font-family:var(--display);font-weight:700;font-size:1.7rem;line-height:1.1;color:#fff;letter-spacing:-.01em}
 .voices .fb{display:inline-flex;align-items:center;gap:12px;background:#fff;color:var(--deep);text-decoration:none;font-weight:600;font-size:.98rem;line-height:1.25;padding:9px 20px 9px 9px;border-radius:999px}
 .voices .fb svg{flex:none;width:34px;height:34px}
 .voices .fb:hover{background:#D5F4FB}
-.voices .fb:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:999px}
-.quotes{grid-area:quotes;display:grid;align-content:center;gap:34px}
-.quotes figure{margin:0;position:relative;padding-inline-start:26px;border-inline-start:3px solid var(--gold)}
-.quotes blockquote{margin:0}
-.quotes p{margin:0;max-width:none;font-family:var(--display);font-weight:600;font-size:clamp(1.05rem,1.55vw,1.2rem);line-height:1.5;color:#fff}
-.quotes .lead p{font-weight:700;font-size:clamp(1.6rem,2.9vw,2.3rem);line-height:1.18;letter-spacing:-.015em;text-wrap:balance}
-.quotes .lead blockquote::before{content:"\201C";display:block;height:.42em;font-family:var(--display);font-weight:700;font-size:5rem;line-height:.9;color:var(--gold)}
-.quotes .by{display:flex;align-items:center;gap:14px;margin-top:18px;color:#A9CCE8;font-size:.9rem;line-height:1.4}
-.quotes .by img{flex:none;width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
-.quotes .by b{color:#fff;font-weight:600;font-size:1rem}
-.fbnotes{display:grid;grid-template-columns:1fr 1fr;gap:20px 28px;padding-top:26px;border-top:1px solid rgba(255,255,255,.14)}
-.fbnotes p{font-family:var(--body);font-weight:500;font-size:1rem;line-height:1.5;color:#fff}
-.fbnotes p[dir="rtl"]{font-family:"IBM Plex Sans Arabic","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif}
-.fbnotes q{quotes:"\201C" "\201D"}
-.fbnotes span{display:block;margin-top:4px;font-weight:400;font-size:.85rem;color:#A9CCE8}
-@media (prefers-reduced-motion:no-preference){.voices .fb{transition:background-color .15s ease}}
+.voices .fb:focus-visible,.carousel button:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.carousel .slides{display:grid}
+.carousel .slide{grid-area:1/1;margin:0;align-self:center;padding-inline-start:26px;border-inline-start:3px solid var(--gold)}
+.carousel.js .slide{opacity:0;visibility:hidden}
+.carousel.js .slide.on{opacity:1;visibility:visible}
+.carousel:not(.js) .slide{grid-area:auto;margin-bottom:34px}
+.carousel:not(.js) .ctrl{display:none}
+.carousel .slide[dir="rtl"]{font-family:"IBM Plex Sans Arabic","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif}
+.carousel blockquote{margin:0}
+.carousel blockquote::before{content:"\201C";display:block;height:.42em;font-family:var(--display);font-weight:700;font-size:5rem;line-height:.9;color:var(--gold)}
+.carousel .slide[dir="rtl"] blockquote::before{content:"\201D"}
+.carousel p{margin:0;max-width:none;font-family:var(--display);font-weight:700;font-size:clamp(1.25rem,2.2vw,1.7rem);line-height:1.35;letter-spacing:-.01em;color:#fff}
+.carousel .slide[dir="rtl"] p{font-family:inherit;font-weight:600;line-height:1.6;letter-spacing:0}
+.carousel .by{display:flex;align-items:center;gap:14px;margin-top:20px;color:#A9CCE8;font-size:.9rem;line-height:1.4}
+.carousel .by img,.carousel .by .ini{flex:none;width:56px;height:56px;border-radius:50%;border:2px solid var(--gold)}
+.carousel .by img{object-fit:cover}
+.carousel .by .ini{display:flex;align-items:center;justify-content:center;background:rgba(6,174,210,.16);color:#fff;font-family:var(--display);font-weight:700;font-size:1.05rem}
+.carousel .by b{color:#fff;font-weight:600;font-size:1rem}
+.carousel .ctrl{display:flex;align-items:center;gap:18px;margin-top:30px;padding-inline-start:29px}
+.carousel .ctrl>button{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:none;color:#fff;font-size:1.5rem;line-height:1;cursor:pointer}
+.carousel .ctrl>button:hover{background:rgba(255,255,255,.12)}
+.carousel .dots{display:flex;gap:10px}
+.carousel .dots button{width:10px;height:10px;padding:0;border-radius:50%;border:0;background:rgba(255,255,255,.3);cursor:pointer}
+.carousel .dots button[aria-selected="true"]{background:var(--gold);transform:scale(1.25)}
+@media (prefers-reduced-motion:no-preference){.voices .fb{transition:background-color .15s ease}.carousel.js .slide{transition:opacity .5s ease,visibility .5s}}
 @media (max-width:900px){
   .voices{padding:72px 0}
-  .voices .wrap{grid-template-columns:1fr;grid-template-areas:"head" "quotes" "foot";row-gap:44px}
+  .voices .wrap{grid-template-columns:1fr;row-gap:36px}
   .voices h2{max-width:18ch}
   .voices .polestar{width:520px;height:520px;top:-230px;right:-230px}
-  .quotes{gap:32px}
 }
 @media (max-width:480px){
-  .quotes figure{padding-inline-start:18px}
-  .fbnotes{grid-template-columns:1fr}
+  .carousel .slide{padding-inline-start:18px}
+  .carousel .ctrl{padding-inline-start:21px}
   .voices .facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:14px 16px}
   .voices .facts dd{font-size:1.5rem}
+  .voices .facts dt{max-width:12ch}
 }
 .wa{position:fixed;right:20px;bottom:20px;z-index:20;display:flex;align-items:center;gap:8px;background:#1F8F4E;color:#fff;text-decoration:none;font-weight:600;font-size:.98rem;padding:.75em 1.1em;border-radius:999px;box-shadow:0 6px 18px rgba(6,20,42,.28)}
 .wa:hover{background:#19783F}
@@ -496,45 +499,64 @@ footer a{color:#D2E6F6}
   <svg class="polestar" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg>
   <div class="wrap">
     <div class="head">
-      <h2>All 17 Facebook reviewers recommend Polaris</h2>
-      <svg class="tally" viewBox="0 0 408 24" role="img" aria-label="17 of 17 reviewers recommend Polaris">
-        <defs><path id="v-star" d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></defs>
-        <line x1="12" y1="12" x2="396" y2="12"/>
-        <use href="#v-star" x="0"/><use href="#v-star" x="24"/><use href="#v-star" x="48"/><use href="#v-star" x="72"/><use href="#v-star" x="96"/><use href="#v-star" x="120"/><use href="#v-star" x="144"/><use href="#v-star" x="168"/><use href="#v-star" x="192"/><use href="#v-star" x="216"/><use href="#v-star" x="240"/><use href="#v-star" x="264"/><use href="#v-star" x="288"/><use href="#v-star" x="312"/><use href="#v-star" x="336"/><use href="#v-star" x="360"/><use href="#v-star" x="384"/>
-      </svg>
-      <p class="tally-note">One star for each review. Every one is a recommendation.</p>
-    </div>
-    <div class="quotes">
-      <figure class="lead">
-        <blockquote><p>Just wanted to say that the PMP course with Polaris is really very good and I’ll be recommending it to everyone.</p></blockquote>
-        <figcaption class="by"><img src="assets/people/mohamed-el-aidy.jpg" alt="Mohamed El Aidy" width="64" height="64" loading="lazy"><span><b>Mohamed El Aidy</b><br>Service Quality Coordinator, Halliburton</span></figcaption>
-      </figure>
-      <figure class="">
-        <blockquote><p>The PMP exam is tough – you need to prepare. This is a great course to get you ready, Instructor knows PM and PMBOK very well. He is able to translate the theories into realities, so this is less about a course and more about real-life</p></blockquote>
-        <figcaption class="by"><img src="assets/people/ramy-abou-el-ela.jpg" alt="Ramy Abou El Ela" width="64" height="64" loading="lazy"><span><b>Ramy Abou El Ela</b><br>IT Manager, Nile Air</span></figcaption>
-      </figure>
-      <figure class="">
-        <blockquote><p>Our company needs to make sure we receive the best possible training we can from our training providers and I can say we are more than happy with the service we have received from Polaris Human Development</p></blockquote>
-        <figcaption class="by"><img src="assets/people/hassan-eltawdy.jpg" alt="Hassan Eltawdy" width="64" height="64" loading="lazy"><span><b>Hassan Eltawdy</b><br>Project Manager Officer, Alahly for Real Estate Development</span></figcaption>
-      </figure>
-      <div class="fbnotes">
-        <p><q>Distinguished training and instructor</q> <span>Ahmed Elmogy, Facebook review, 2018</span></p>
-        <p lang="ar" dir="rtl"><q>انتم رائعين، استمروا، ربنا يوفقكم</q> <span>Boshkash Boshkash، تقييم على فيسبوك، 2019</span></p>
-      </div>
-    </div>
-    <div class="foot">
+      <h2>What our participants say</h2>
       <dl class="facts">
-        <div><dt>recommend</dt><dd>100%</dd></div>
-        <div><dt>reviews</dt><dd>17</dd></div>
-        <div><dt>followers</dt><dd>11K</dd></div>
+        <div><dt>recommend Polaris on Facebook</dt><dd>100%</dd></div>
+        <div><dt>followers on Facebook</dt><dd>11K</dd></div>
+        <div><dt>training since</dt><dd>2014</dd></div>
       </dl>
       <a class="fb" href="https://www.facebook.com/polarisHDpage/reviews" rel="noopener">
         <svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#1877F2"/><path fill="#fff" d="M18.9 27.5v-9.3h3.1l.5-3.7h-3.6v-2.3c0-1.1.3-1.8 1.8-1.8h1.9V7.1c-.3 0-1.5-.1-2.8-.1-2.8 0-4.7 1.7-4.7 4.8v2.7H12v3.7h3.1v9.3z"/></svg>
         <span>Read the reviews on Facebook</span>
       </a>
     </div>
+    <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Participant reviews">
+      <div class="slides" aria-live="off">
+        <figure class="slide">
+          <blockquote><p>Just wanted to say that the PMP course with Polaris is really very good and I’ll be recommending it to everyone.</p></blockquote>
+          <figcaption class="by"><img src="assets/people/mohamed-el-aidy.jpg" alt="Mohamed El Aidy" width="64" height="64" loading="lazy"><span><b>Mohamed El Aidy</b><br>Service Quality Coordinator, Halliburton</span></figcaption>
+        </figure>
+        <figure class="slide">
+          <blockquote><p>The PMP exam is tough – you need to prepare. This is a great course to get you ready, Instructor knows PM and PMBOK very well. He is able to translate the theories into realities, so this is less about a course and more about real-life</p></blockquote>
+          <figcaption class="by"><img src="assets/people/ramy-abou-el-ela.jpg" alt="Ramy Abou El Ela" width="64" height="64" loading="lazy"><span><b>Ramy Abou El Ela</b><br>IT Manager, Nile Air</span></figcaption>
+        </figure>
+        <figure class="slide">
+          <blockquote><p>Our company needs to make sure we receive the best possible training we can from our training providers and I can say we are more than happy with the service we have received from Polaris Human Development</p></blockquote>
+          <figcaption class="by"><img src="assets/people/hassan-eltawdy.jpg" alt="Hassan Eltawdy" width="64" height="64" loading="lazy"><span><b>Hassan Eltawdy</b><br>Project Manager Officer, Alahly for Real Estate Development</span></figcaption>
+        </figure>
+        <figure class="slide">
+          <blockquote><p>Distinguished training and instructor</p></blockquote>
+          <figcaption class="by"><span class="ini" aria-hidden="true">AE</span><span><b>Ahmed Elmogy</b><br>Participant, Facebook review</span></figcaption>
+        </figure>
+        <figure class="slide" lang="ar" dir="rtl">
+          <blockquote><p>انتم رائعين، استمروا، ربنا يوفقكم</p></blockquote>
+          <figcaption class="by"><span class="ini" aria-hidden="true">BB</span><span><b>Boshkash Boshkash</b><br>مشارك، تقييم على فيسبوك</span></figcaption>
+        </figure>
+      </div>
+      <div class="ctrl">
+        <button type="button" class="prev" aria-label="Previous review">&#8249;</button>
+        <div class="dots" role="tablist" aria-label="Choose a review"></div>
+        <button type="button" class="next" aria-label="Next review">&#8250;</button>
+      </div>
+    </div>
   </div>
 </section>
+<script>
+(function(){
+  var c=document.querySelector('#voices .carousel');if(!c)return;
+  var sl=[].slice.call(c.querySelectorAll('.slide')),dots=c.querySelector('.dots'),i=0,t=null;
+  var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+  c.classList.add('js');
+  sl.forEach(function(_,k){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-label','Review '+(k+1)+' of '+sl.length);b.onclick=function(){go(k);play();};dots.appendChild(b);});
+  function go(n){i=(n+sl.length)%sl.length;sl.forEach(function(s,k){s.classList.toggle('on',k===i);s.setAttribute('aria-hidden',k===i?'false':'true');});[].forEach.call(dots.children,function(d,k){d.setAttribute('aria-selected',k===i?'true':'false');});}
+  function play(){clearInterval(t);if(rm)return;t=setInterval(function(){go(i+1);},7000);}
+  function stop(){clearInterval(t);}
+  c.querySelector('.prev').onclick=function(){go(i-1);play();};
+  c.querySelector('.next').onclick=function(){go(i+1);play();};
+  c.addEventListener('mouseenter',stop);c.addEventListener('mouseleave',play);c.addEventListener('focusin',stop);c.addEventListener('focusout',play);
+  go(0);play();
+})();
+</script>
 
 <section id="contact" class="contact">
   <div class="wrap">
