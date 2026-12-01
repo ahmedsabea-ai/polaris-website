@@ -198,27 +198,31 @@ section{padding:88px 0}
 .voices .fb svg{flex:none;width:34px;height:34px}
 .voices .fb:hover{background:#D5F4FB}
 .voices .fb:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:999px}
-.quotes{grid-area:quotes;display:grid;align-content:center;gap:44px}
-.quotes figure{margin:0;max-width:90%;position:relative;padding-inline-start:30px;border-inline-start:3px solid var(--gold)}
-.quotes figure[dir="rtl"]{justify-self:end;font-family:"IBM Plex Sans Arabic","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif}
+.quotes{grid-area:quotes;display:grid;align-content:center;gap:34px}
+.quotes figure{margin:0;position:relative;padding-inline-start:26px;border-inline-start:3px solid var(--gold)}
 .quotes blockquote{margin:0}
-.quotes blockquote::before{content:"\201C";display:block;height:.42em;font-family:var(--display);font-weight:700;font-size:5.4rem;line-height:.9;color:var(--gold)}
-.quotes figure[dir="rtl"] blockquote::before{content:"\201D"}
-.quotes p{margin:0;max-width:none;font-family:var(--display);font-weight:700;font-size:clamp(1.7rem,3.2vw,2.5rem);line-height:1.16;letter-spacing:-.015em;color:#fff;text-wrap:balance}
-.quotes figure[dir="rtl"] p{font-family:inherit;font-weight:600;line-height:1.5;letter-spacing:0}
-.quotes .by{margin-top:18px;color:#A9CCE8;font-size:.92rem;text-wrap:balance}
-.quotes .by b{color:#fff;font-weight:600}
+.quotes p{margin:0;max-width:none;font-family:var(--display);font-weight:600;font-size:clamp(1.05rem,1.55vw,1.2rem);line-height:1.5;color:#fff}
+.quotes .lead p{font-weight:700;font-size:clamp(1.6rem,2.9vw,2.3rem);line-height:1.18;letter-spacing:-.015em;text-wrap:balance}
+.quotes .lead blockquote::before{content:"\201C";display:block;height:.42em;font-family:var(--display);font-weight:700;font-size:5rem;line-height:.9;color:var(--gold)}
+.quotes .by{display:flex;align-items:center;gap:14px;margin-top:18px;color:#A9CCE8;font-size:.9rem;line-height:1.4}
+.quotes .by img{flex:none;width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+.quotes .by b{color:#fff;font-weight:600;font-size:1rem}
+.fbnotes{display:grid;grid-template-columns:1fr 1fr;gap:20px 28px;padding-top:26px;border-top:1px solid rgba(255,255,255,.14)}
+.fbnotes p{font-family:var(--body);font-weight:500;font-size:1rem;line-height:1.5;color:#fff}
+.fbnotes p[dir="rtl"]{font-family:"IBM Plex Sans Arabic","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif}
+.fbnotes q{quotes:"\201C" "\201D"}
+.fbnotes span{display:block;margin-top:4px;font-weight:400;font-size:.85rem;color:#A9CCE8}
 @media (prefers-reduced-motion:no-preference){.voices .fb{transition:background-color .15s ease}}
 @media (max-width:900px){
   .voices{padding:72px 0}
   .voices .wrap{grid-template-columns:1fr;grid-template-areas:"head" "quotes" "foot";row-gap:44px}
   .voices h2{max-width:18ch}
   .voices .polestar{width:520px;height:520px;top:-230px;right:-230px}
-  .quotes{gap:38px}
-  .quotes figure{max-width:88%}
+  .quotes{gap:32px}
 }
 @media (max-width:480px){
-  .quotes figure{max-width:100%;padding-inline-start:20px}
+  .quotes figure{padding-inline-start:18px}
+  .fbnotes{grid-template-columns:1fr}
   .voices .facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:14px 16px}
   .voices .facts dd{font-size:1.5rem}
 }
@@ -501,14 +505,22 @@ footer a{color:#D2E6F6}
       <p class="tally-note">One star for each review. Every one is a recommendation.</p>
     </div>
     <div class="quotes">
-      <figure>
-        <blockquote><p>Distinguished training and instructor</p></blockquote>
-        <figcaption class="by"><b>Ahmed Elmogy</b>, Facebook review, July 2018</figcaption>
+      <figure class="lead">
+        <blockquote><p>Just wanted to say that the PMP course with Polaris is really very good and I’ll be recommending it to everyone.</p></blockquote>
+        <figcaption class="by"><img src="assets/people/mohamed-el-aidy.jpg" alt="Mohamed El Aidy" width="64" height="64" loading="lazy"><span><b>Mohamed El Aidy</b><br>Service Quality Coordinator, Halliburton</span></figcaption>
       </figure>
-      <figure lang="ar" dir="rtl">
-        <blockquote><p>انتم رائعين، استمروا، ربنا يوفقكم</p></blockquote>
-        <figcaption class="by"><b>Boshkash Boshkash</b>، تقييم على فيسبوك، أبريل 2019</figcaption>
+      <figure class="">
+        <blockquote><p>The PMP exam is tough – you need to prepare. This is a great course to get you ready, Instructor knows PM and PMBOK very well. He is able to translate the theories into realities, so this is less about a course and more about real-life</p></blockquote>
+        <figcaption class="by"><img src="assets/people/ramy-abou-el-ela.jpg" alt="Ramy Abou El Ela" width="64" height="64" loading="lazy"><span><b>Ramy Abou El Ela</b><br>IT Manager, Nile Air</span></figcaption>
       </figure>
+      <figure class="">
+        <blockquote><p>Our company needs to make sure we receive the best possible training we can from our training providers and I can say we are more than happy with the service we have received from Polaris Human Development</p></blockquote>
+        <figcaption class="by"><img src="assets/people/hassan-eltawdy.jpg" alt="Hassan Eltawdy" width="64" height="64" loading="lazy"><span><b>Hassan Eltawdy</b><br>Project Manager Officer, Alahly for Real Estate Development</span></figcaption>
+      </figure>
+      <div class="fbnotes">
+        <p><q>Distinguished training and instructor</q> <span>Ahmed Elmogy, Facebook review, 2018</span></p>
+        <p lang="ar" dir="rtl"><q>انتم رائعين، استمروا، ربنا يوفقكم</q> <span>Boshkash Boshkash، تقييم على فيسبوك، 2019</span></p>
+      </div>
     </div>
     <div class="foot">
       <dl class="facts">
