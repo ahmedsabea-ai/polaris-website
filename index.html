@@ -180,6 +180,16 @@ section{padding:88px 0}
 
 .proof{margin-top:10px;color:var(--muted);font-size:1rem}
 .proof a{color:var(--nile);font-weight:600}
+.voices{background:var(--stone)}
+.voices .head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 24px;margin-bottom:22px}
+.voices .head h2{margin:0}
+.voices .head a{color:var(--nile);font-weight:600}
+.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.quotes blockquote{margin:0;background:#fff;border-radius:10px;border-inline-start:4px solid var(--gold);padding:24px 26px}
+.quotes p{margin:0 0 14px;font-size:1.25rem;line-height:1.5;color:var(--ink);font-weight:500}
+.quotes .by{color:var(--muted);font-size:.95rem}
+.quotes .by b{color:var(--ink);font-weight:600}
+@media (max-width:760px){.quotes{grid-template-columns:1fr}}
 .wa{position:fixed;right:20px;bottom:20px;z-index:20;display:flex;align-items:center;gap:8px;background:#1F8F4E;color:#fff;text-decoration:none;font-weight:600;font-size:.98rem;padding:.75em 1.1em;border-radius:999px;box-shadow:0 6px 18px rgba(6,20,42,.28)}
 .wa:hover{background:#19783F}
 .wa svg{width:20px;height:20px}
@@ -412,7 +422,7 @@ footer a{color:#D2E6F6}
   <div class="wrap">
     <h2>Some of our clients</h2>
     <p class="intro">Organisations whose people have trained with Polaris.</p>
-    <p class="proof"><a href="https://www.facebook.com/polarisHDpage/reviews" rel="noopener">All 19 reviewers on Facebook recommend Polaris</a>, where 11,000 people follow our page.</p>
+    <p class="proof"><a href="https://www.facebook.com/polarisHDpage/reviews" rel="noopener">All 17 reviewers on Facebook recommend Polaris</a>, where 11,000 people follow our page.</p>
     <div class="logo-rows" aria-label="Client logos">
   <div class="marquee fwd">
       <ul class="clients">
@@ -442,6 +452,25 @@ footer a{color:#D2E6F6}
         <li><img src="assets/clients/elios.png" alt="Elios" width="360" height="178"></li>
       </ul>
     </div>
+    </div>
+  </div>
+</section>
+
+<section id="voices" class="voices">
+  <div class="wrap">
+    <div class="head">
+      <h2>What participants say</h2>
+      <a href="https://www.facebook.com/polarisHDpage/reviews" rel="noopener">100% recommend, 17 reviews on Facebook</a>
+    </div>
+    <div class="quotes">
+      <blockquote>
+        <p>Distinguished training and instructor</p>
+        <div class="by"><b>Ahmed Elmogy</b>, Facebook review, July 2018</div>
+      </blockquote>
+      <blockquote lang="ar" dir="rtl">
+        <p>انتم رائعين، استمروا، ربنا يوفقكم</p>
+        <div class="by"><b>Boshkash Boshkash</b>، تقييم على فيسبوك، أبريل 2019</div>
+      </blockquote>
     </div>
   </div>
 </section>
