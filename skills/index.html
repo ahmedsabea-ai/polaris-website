@@ -18,6 +18,9 @@ header.top img{height:44px;width:auto;display:block}
 header.top a.back{font-weight:500;text-decoration:none}
 h1,h2,h3{font-family:var(--display);line-height:1.18;margin:0}
 .hero{background:linear-gradient(180deg,var(--deep),var(--night));color:#fff;padding:84px 0 76px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hv{width:100%;height:auto;display:block}
+.si{display:block;width:100%;height:auto;margin-bottom:16px;border-radius:8px}
 .hero h1{font-size:clamp(2rem,4.6vw,3.2rem);font-weight:700;letter-spacing:-.015em;max-width:18ch}
 .hero p{max-width:56ch;font-size:1.15rem;color:#D2E6F6;margin:22px 0 0}
 .btn{display:inline-block;margin-top:30px;background:var(--gold);color:#04202E;font-weight:700;text-decoration:none;padding:14px 26px;border-radius:6px}
@@ -45,29 +48,39 @@ ul.tick li::before{content:"";position:absolute;inset-inline-start:2px;top:.55em
 .cta p{color:#D2E6F6;max-width:56ch}
 footer{background:var(--deep);color:#A9CCE8;padding:26px 0 40px;font-size:.92rem;border-top:1px solid rgba(255,255,255,.14)}
 footer a{color:#D2E6F6}
-@media (max-width:820px){.steps{grid-template-columns:1fr}.two{grid-template-columns:1fr;gap:34px}section{padding:56px 0}.hero{padding:64px 0 56px}}
+@media (max-width:820px){.hero .wrap{grid-template-columns:1fr}.hv{max-width:420px}.steps{grid-template-columns:1fr}.two{grid-template-columns:1fr;gap:34px}section{padding:56px 0}.hero{padding:64px 0 56px}}
 </style></head>
 <body>
 <header class="top"><div class="wrap"><a href="/"><img src="/assets/polaris-logo.png" alt="Polaris Human Development" width="1299" height="462"></a><a class="back" href="/">Back to polarishd.co</a></div></header>
 <main>
 <div class="hero"><div class="wrap">
+<div>
 <h1>Skills in Action</h1>
 <p>Soft skills training for supervisors and team leaders, built around one question: what will people do differently on Monday morning? We pick the behaviour, practise it in a simulation, and come back after 90 days to report what changed.</p>
 <a class="btn" href="/#contact">Talk to an advisor</a>
+</div>
+<svg class="hv" viewBox="0 0 480 320" role="img" aria-label="Illustration: a 90-day line from diagnosis to practice to a report, with a measure that improves">
+<g fill="none" stroke="#A9CCE8" stroke-opacity=".28"><path d="M30 250 H450"/><path d="M30 200 H450"/><path d="M30 150 H450"/><path d="M30 100 H450"/></g>
+<g stroke="#04202E" stroke-width="1"><rect x="70" y="160" width="46" height="90" rx="4" fill="#0672BA"/><rect x="170" y="140" width="46" height="110" rx="4" fill="#0672BA"/><rect x="270" y="112" width="46" height="138" rx="4" fill="#3CC3E0"/><rect x="370" y="76" width="46" height="174" rx="4" fill="#06AED2"/></g>
+<path d="M93 148 L193 124 L293 96 L393 58" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 8"/>
+<g fill="#fff" stroke="#04202E"><circle cx="93" cy="148" r="7"/><circle cx="193" cy="124" r="7"/><circle cx="293" cy="96" r="7"/><circle cx="393" cy="58" r="9" fill="#06AED2"/></g>
+<g font-family="Montserrat,Arial,sans-serif" font-size="13" font-weight="700" fill="#D2E6F6" text-anchor="middle"><text x="93" y="278">Day 0</text><text x="193" y="278">Day 30</text><text x="293" y="278">Day 60</text><text x="393" y="278">Day 90</text></g>
+<text x="240" y="24" text-anchor="middle" font-family="Roboto,Arial,sans-serif" font-size="12" fill="#A9CCE8">Illustration only: not a promised result</text><g font-family="Roboto,Arial,sans-serif" font-size="12" fill="#A9CCE8" text-anchor="middle"><text x="93" y="298">Diagnose</text><text x="193" y="298">Practise</text><text x="293" y="298">Observe</text><text x="393" y="298">Report</text></g>
+</svg>
 </div></div>
 
 <section><div class="wrap">
 <h2>Why most soft skills courses fade</h2>
 <p class="lead">A good workshop ends with high scores on the feedback form. Three months later the team works the same way, and nobody can say whether the training helped. Skills in Action starts from the other end: a specific behaviour, linked to a result your business already tracks.</p>
 <ol class="steps">
-<li><h3>Diagnose</h3>
+<li><svg class="si" viewBox="0 0 320 120" role="img" aria-label="Illustration: a magnifier over a bar chart"><rect width="320" height="120" rx="8" fill="#E3EEF8"/><g stroke="#0F3556" stroke-width="1"><rect x="60" y="62" width="30" height="38" rx="3" fill="#0672BA"/><rect x="100" y="42" width="30" height="58" rx="3" fill="#0672BA"/><rect x="140" y="74" width="30" height="26" rx="3" fill="#0672BA"/><rect x="180" y="52" width="30" height="48" rx="3" fill="#0672BA"/></g><circle cx="212" cy="46" r="26" fill="#fff" fill-opacity=".6" stroke="#06AED2" stroke-width="5"/><path d="M231 65 L258 92" stroke="#0F3556" stroke-width="8" stroke-linecap="round"/><path d="M200 46 h24 M212 34 v24" stroke="#06AED2" stroke-width="3" stroke-linecap="round" opacity="0"/><circle cx="212" cy="46" r="8" fill="#06AED2"/></svg><h3>Diagnose</h3>
 <p>We use our training needs analysis to find the one or two behaviours that hold the team back, such as unclear instructions, late escalation of problems or weak shift handovers. We link each one to a measure you already have: errors, rework, delays or complaints.</p>
 <p>If the cause is tools, workload or incentives, we say so. Training is not always the answer.</p>
 <p class="out">You receive: the target behaviours and the measure for each.</p></li>
-<li><h3>Practise</h3>
+<li><svg class="si" viewBox="0 0 320 120" role="img" aria-label="Illustration: a team gathered around a board game"><rect width="320" height="120" rx="8" fill="#E3EEF8"/><path d="M160 40 L260 80 L160 118 L60 80 Z" fill="#0B4F82"/><path d="M160 40 L260 80 L160 118 L60 80 Z" fill="none" stroke="#A9CCE8" stroke-opacity=".6"/><path d="M135 50 L235 90 M110 60 L210 100 M185 50 L85 90 M210 60 L110 100" stroke="#A9CCE8" stroke-opacity=".35"/><g stroke="#04202E"><path d="M160 58 L184 69 L160 80 L136 69 Z" fill="#3CC3E0"/><path d="M136 69 L160 80 L160 90 L136 79 Z" fill="#0672BA"/><path d="M160 80 L184 69 L184 79 L160 90 Z" fill="#0F3556"/><path d="M160 46 L172 51.5 L160 57 L148 51.5 Z" fill="#fff"/></g><g stroke="#04202E"><circle cx="86" cy="42" r="9" fill="#06AED2"/><path d="M72 76 Q86 38 100 76 Z" fill="#06AED2"/><circle cx="236" cy="42" r="9" fill="#0672BA"/><path d="M222 76 Q236 38 250 76 Z" fill="#0672BA"/><circle cx="160" cy="16" r="0"/></g></svg><h3>Practise</h3>
 <p>People learn by doing, so the team works through a realistic scenario together in a business simulation, with cases built from your own processes. A facilitator stops the action at the right moments and helps the group see what they did and what to change.</p>
 <p class="out">You receive: a facilitated session at your site, a venue you choose or online.</p></li>
-<li><h3>Follow up</h3>
+<li><svg class="si" viewBox="0 0 320 120" role="img" aria-label="Illustration: a 90 day calendar next to a report with a rising line"><rect width="320" height="120" rx="8" fill="#E3EEF8"/><g stroke="#0F3556"><rect x="52" y="22" width="84" height="80" rx="6" fill="#fff"/><path d="M52 44 H136" /><rect x="52" y="22" width="84" height="22" rx="6" fill="#0B4F82"/></g><text x="94" y="82" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-weight="700" font-size="30" fill="#0B4F82">90</text><text x="94" y="38" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-weight="700" font-size="11" fill="#fff">DAYS</text><g stroke="#0F3556"><rect x="170" y="14" width="98" height="92" rx="6" fill="#fff"/></g><path d="M184 88 L208 70 L228 78 L254 40" fill="none" stroke="#06AED2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="254" cy="40" r="5" fill="#0B4F82"/><path d="M184 28 h44 M184 38 h30" stroke="#B9CCDD" stroke-width="3" stroke-linecap="round"/></svg><h3>Follow up</h3>
 <p>Ninety days later we come back. Managers use a short observation checklist, we compare the measure you chose, and we meet the sponsor.</p>
 <p class="out">You receive: a short report on what changed, what did not, and the next step.</p></li>
 </ol>
