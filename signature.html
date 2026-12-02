@@ -1,6 +1,9 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Polaris email signature</title></head>
 <body style="margin:24px;background:#ffffff">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#12263A;margin:0 0 6px"><button id="cp" type="button" style="font-size:15px;font-weight:bold;padding:10px 18px;background:#0B4F82;color:#fff;border:0;border-radius:6px;cursor:pointer">Copy signature</button> <span id="cpm" style="margin-left:10px;color:#0A6B3A"></span></p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#4D6378;margin:0 0 22px">Press the button, then paste in Gmail: Settings, See all settings, Signature, Create new, paste, Save changes.</p>
+<div id="sig">
 <table cellpadding="0" cellspacing="0" border="0" style="font-family:Arial,Helvetica,sans-serif;color:#12263A;border-collapse:collapse">
   <tr>
     <td style="padding:0 18px 0 0;vertical-align:middle">
@@ -24,4 +27,8 @@
     </td>
   </tr>
 </table>
+</div>
+<script>
+document.getElementById("cp").onclick=function(){var r=document.createRange();r.selectNode(document.getElementById("sig"));var x=window.getSelection();x.removeAllRanges();x.addRange(r);var ok=false;try{ok=document.execCommand("copy")}catch(e){}document.getElementById("cpm").textContent=ok?"Copied. Now paste it in Gmail.":"Press Ctrl+C to copy the selected signature.";};
+</script>
 </body></html>
