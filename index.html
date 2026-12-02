@@ -89,8 +89,8 @@ footer .soc svg{width:14px;height:14px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.3rem;color:var(--night)}
 .brand small{display:block;font-family:var(--body);font-weight:500;font-size:.62rem;letter-spacing:.14em;color:var(--muted)}
 .brand img{height:46px;width:auto}
-.brand .tag{font-family:var(--display);font-style:italic;font-weight:400;font-size:.95rem;color:var(--muted);padding-inline-start:14px;border-inline-start:1px solid #B9CCDD;line-height:1.2;max-width:11ch}
-@media (max-width:1500px){.brand .tag{display:none}}
+.brand{flex-direction:column;align-items:flex-start;gap:3px}
+.brand .tag{font-family:var(--body);font-style:normal;font-weight:500;font-size:.74rem;letter-spacing:.04em;color:#717171;line-height:1;white-space:nowrap}
 .nav{display:flex;gap:26px;margin-left:auto}
 .nav a{text-decoration:none;font-weight:500;font-size:.96rem;color:var(--ink)}
 .nav a:hover{color:var(--nile)}
@@ -259,7 +259,7 @@ section{padding:88px 0}
 footer{background:var(--deep);color:#A9CCE8;padding:26px 0 76px;font-size:.88rem}
 footer .wrap{display:grid;gap:10px}
 footer .fname{margin:0;font-family:var(--display);font-weight:700;font-size:1rem;color:#fff}
-footer .ftag{margin:-6px 0 4px;font-family:var(--display);font-style:italic;font-size:.95rem;color:#A9CCE8}
+footer .ftag{margin:-6px 0 4px;font-family:var(--body);font-weight:500;letter-spacing:.04em;font-size:.88rem;color:#A9CCE8}
 footer .fcontact{margin:0;display:grid;gap:5px}
 footer .fcontact div{display:grid;grid-template-columns:90px 1fr;gap:10px;align-items:center}
 footer dt{color:#7FA6C6;font-size:.82rem}
