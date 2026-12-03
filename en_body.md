@@ -61,7 +61,7 @@ One or two pages is enough, with five parts:
 - Hiding results that did not improve, which are often the most useful for the next decision.
 
 ## What if nothing changed?
-It may mean the behaviour has not yet settled and needs longer follow-up. It may also mean the problem was never a skill problem but one of tools, workload, incentives or procedures. That is exactly what a [training needs analysis](/tna/) reveals before training, which is why we start with one.
+It may mean the behaviour has not yet settled and needs longer follow-up. It may also mean the problem was never a skill problem but one of tools, workload, incentives or procedures. That is exactly what a [training needs analysis](/tna/) reveals before training, which is why we start with one. If you would like to try it yourself on a sheet, download our [free needs analysis template for Excel](/tna-template/).
 
 ## How we apply this at Polaris
 In [Skills in Action](/skills/) we agree the behaviour and the measure with you before the first session, work on the behaviour in a simulation using cases from your own operations, and return after 90 days with a report on what changed and what did not. The first half-day pilot with one team is free.
