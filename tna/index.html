@@ -6,6 +6,9 @@
 <title>Free Training Needs Analysis | Polaris Human Development</title>
 <meta name="description" content="A free 10-minute training needs analysis for one team. Get a prioritised list of capability gaps and an honest view of which ones training can fix.">
 <link rel="canonical" href="https://polarishd.co/tna/">
+<link rel="alternate" hreflang="en" href="https://polarishd.co/tna/">
+<link rel="alternate" hreflang="ar" href="https://polarishd.co/ar/tna/">
+<link rel="alternate" hreflang="x-default" href="https://polarishd.co/tna/">
 <meta property="og:title" content="Free Training Needs Analysis | Polaris">
 <meta property="og:description" content="Ten minutes, one team, an instant report: which gaps matter most and which ones training can actually fix.">
 <meta property="og:url" content="https://polarishd.co/tna/">
@@ -152,6 +155,7 @@ footer a{color:inherit}
   main{padding:0}.card{border:0;padding:0}.cta{background:#fff;color:#000;border:1px solid #999}.cta h3{color:#000}.cta p{color:#333}
   .diag,.rsec,.exec{break-inside:avoid}.mq1{fill:#f3dcd0}
 }
+.seo{margin-top:44px;color:var(--ink)}.seo h2{font-size:1.35rem;margin:28px 0 8px}.seo p,.seo li{max-width:46em}.seo ol{padding-inline-start:1.3em}
 :is(h1,h2,h3){font-weight:500!important}
 </style>
 </head>
@@ -170,15 +174,33 @@ footer a{color:inherit}
 
 <section class="lead" id="lead">
   <div class="wrap">
-    <h1 data-t="h1"></h1>
-    <p data-t="lede"></p>
-    <ul><li data-t="b1"></li><li data-t="b2"></li><li data-t="b3"></li></ul>
+    <h1 data-t="h1">Find out what your team needs, and whether training will fix it.</h1>
+    <p data-t="lede">A free training needs analysis for one team or department. Answer a few questions and get a prioritised report you can take to your management.</p>
+    <ul><li data-t="b1">About 10 minutes</li><li data-t="b2">Instant report, printable as PDF</li><li data-t="b3">Free, no obligation</li></ul>
   </div>
 </section>
 
 <main>
   <div class="wrap">
     <div class="card" id="app" aria-live="polite"></div>
+
+    <section class="seo noprint" lang="en" dir="ltr">
+      <h2>What a training needs analysis tells you</h2>
+      <p>A training needs analysis compares what the work requires with what the team does today, then separates gaps that training can close (skills and knowledge) from gaps it cannot (missing tools, workload, incentives, unclear procedures). It is the step to take before you commit a training budget, so that money does not go to a course that will not fix the problem.</p>
+      <h2>How the free analysis works</h2>
+      <ol>
+        <li><b>Describe the team and the goal.</b> Team, size, function, the result you want to improve and the measure you track today.</li>
+        <li><b>Rate the capabilities.</b> For each capability you mark how important it is, how strong the team is now and how many people it reaches, and check what else must be in place for training to work.</li>
+        <li><b>Get the report.</b> A prioritised list of gaps, an honest view of which ones training can fix, and a report you can print or save as PDF for your management.</li>
+      </ol>
+      <h2>Who it is for</h2>
+      <p>Training and HR managers who receive requests from departments and need to rank them, and department heads who see a performance problem and want to know whether skills are the cause.</p>
+      <h2>Questions</h2>
+      <p><b>How long does it take?</b> About 10 minutes for one team.</p>
+      <p><b>Is it free?</b> Yes, with no obligation.</p>
+      <p><b>What happens to my details?</b> We ask for contact details to send you the report and follow up, with your consent. See the <a href="/privacy/">privacy notice</a>.</p>
+      <p><b>What comes after the report?</b> If training is the answer, you can try our <a href="/skills/">measured soft skills training</a> with a free half-day pilot. This page is also available <a href="/ar/tna/" hreflang="ar" lang="ar">بالعربية</a>.</p>
+    </section>
   </div>
 </main>
 
@@ -346,7 +368,7 @@ var TOTAL = 7;
 var ORDER = ["qpks","sqpk","qpks","pkqs","kqps","qkps","qpks"];
 var REACH = [0.6,0.8,1];
 var S = {step:1, team:"", size:"", func:"", goals:[], note:"", metric:"", mnow:"", mtarget:"", caps:[], imp:{}, cur:{}, reach:{}, rc:{}, rd:{}, name:"", company:"", title:"", email:"", phone:"", consent:false};
-var lang = (function(){ try{var s=localStorage.getItem("tnaLang"); if(s) return s;}catch(e){} return (navigator.language||"en").toLowerCase().indexOf("ar")===0?"ar":"en"; })();
+var lang = (function(){ try{var q=new URLSearchParams(location.search).get("lang"); if(q==="ar"||q==="en") return q;}catch(e){} try{var s=localStorage.getItem("tnaLang"); if(s) return s;}catch(e){} return (navigator.language||"en").toLowerCase().indexOf("ar")===0?"ar":"en"; })();
 var app = document.getElementById("app");
 function t(k){ return T[lang][k]; }
 function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
