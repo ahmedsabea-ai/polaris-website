@@ -6,11 +6,12 @@ SITE = "https://polarishd.co"
 DATE = "2026-11-23"
 
 PROG = {
+    "skills": ("Skills in Action", "/ar/skills/", "برنامج Skills in Action من Polaris: تدريب مهارات ناعمة للمشرفين وقادة الفرق، مع تقرير بعد 90 يومًا بما تغيّر. وأول نصف يوم تجريبي مجاني."),
     "lss": ("Lean Six Sigma Green Belt", "/#programmes", "برنامج Lean Six Sigma Green Belt من Polaris: سبعة أيام (56 ساعة) مع التحضير لامتحان IASSC."),
     "sc": ("Supply Chain", "/#programmes", "برامج سلاسل الإمداد من Polaris تُنفَّذ داخل شركتك وتُبنى على منتجاتك ومورديك وعملياتك."),
     "sim": ("Challenge of Egypt", "/#simulation", "Challenge of Egypt: محاكاة ليوم واحد (8 ساعات) من تصميم GamingWorks، يبني فيها الفريق هرمًا كمشروع كامل."),
 }
-TOPIC = {"lss": "Lean Six Sigma", "sc": "سلاسل الإمداد", "sim": "التعلم بالمحاكاة"}
+TOPIC = {"skills": "قياس أثر التدريب", "lss": "Lean Six Sigma", "sc": "سلاسل الإمداد", "sim": "التعلم بالمحاكاة"}
 
 ARTICLES = [
 dict(slug="six-sigma-terms", prog="lss",
@@ -243,6 +244,77 @@ dict(slug="choosing-simulation-training", prog="sim",
 ## مثال: Challenge of Egypt
 في هذه المحاكاة من تصميم GamingWorks يعمل المشاركون كفريق مشروع مكلف ببناء هرم: يخططون، يوزعون الأدوار، يتعاملون مع المخاطر والتغييرات، ثم يتوقفون بعد كل مرحلة ليحللوا ما حدث ويحسّنوا طريقتهم. هي مناسبة للفرق التي تعمل معًا على مشاريع وتريد لغة مشتركة في التخطيط والتنفيذ.
 """),
+dict(slug="measure-training-impact-90-days", prog="skills", date="2026-12-03", img="/assets/email/banner-skills.png",
+ title="كيف تقيس أثر التدريب بعد 90 يومًا: دليل عملي لمسؤولي التدريب",
+ desc="استمارة التقييم تقيس الرضا لا التغيير. سبع خطوات عملية لقياس أثر التدريب على السلوك والنتائج بعد 90 يومًا، مع مثال وقائمة ملاحظة.",
+ body="""
+تنتهي أغلب الدورات بالطريقة نفسها: استمارة تقييم، ودرجات مرتفعة، وصورة جماعية. ثم يعود الجميع إلى مكاتبهم، وبعد ثلاثة أشهر يسأل أحدهم: هل تغيّر شيء؟ لا أحد يعرف بالتحديد. المشكلة ليست في التدريب بالضرورة، بل في أننا لم نحدد مسبقًا ما الذي سنقيسه ومتى. يشرح هذا الدليل كيف تقيس أثر التدريب بعد 90 يومًا بأدوات بسيطة تناسب مسؤول التدريب في أي شركة، بدون برامج معقدة.
+
+## ما الذي تقيسه استمارة التقييم فعلًا؟
+استمارة نهاية الدورة تقيس رضا المشاركين: هل أعجبهم المدرب، وهل كانت القاعة مريحة، وهل شعروا أنهم تعلّموا. هذه معلومات مفيدة لتحسين الدورة نفسها، لكنها لا تقول شيئًا عن عمل الفريق بعد أسبوع أو شهر. يقسّم نموذج Kirkpatrick المعروف تقييم التدريب إلى أربعة مستويات:
+- المستوى الأول، ردة الفعل: هل أعجب التدريب المشاركين؟
+- المستوى الثاني، التعلّم: هل اكتسبوا معرفة أو مهارة؟
+- المستوى الثالث، السلوك: هل يعملون بطريقة مختلفة في مكان العمل؟
+- المستوى الرابع، النتائج: هل تحسّن مقياس في العمل بسبب ذلك؟
+تتوقف أغلب الشركات عند المستويين الأول والثاني لأنهما سريعان وسهلان. أما ما يهم الإدارة فهو الثالث والرابع، وهما يحتاجان وقتًا وتخطيطًا مسبقًا. ويضيف نموذج Phillips مستوى خامسًا هو العائد المالي على الاستثمار، وهو مفيد لكنك لا تحتاجه في أول تجربة.
+
+## لماذا 90 يومًا؟
+السلوك الجديد يحتاج وقتًا ليظهر ويثبت. إذا قسّت بعد أسبوع فسترى حماس الدورة لا العادة الجديدة. وإذا انتظرت ستة أشهر تداخلت عوامل كثيرة وصعُب ربط التغيير بالتدريب. التسعون يومًا مدة معقولة: تكفي ليمارس المشرف السلوك عشرات المرات، وتقصر بما يكفي ليتذكر الجميع ما الذي تدرّبوا عليه. هذه ليست قاعدة علمية ثابتة بل اختيار عملي، والمهم أن تحدد الموعد قبل الدورة وليس بعدها.
+
+[[fig]]
+
+## سبع خطوات عملية
+### 1. اختر سلوكًا واحدًا أو اثنين
+لا تقِس «مهارات التواصل». اكتب جملة يمكن لشخص أن يلاحظها، مثل «المشرف يكرر التعليمات ويطلب من العامل أن يعيدها بكلماته» أو «المشرف يرفع المشكلة لمديره في اليوم نفسه». كلما كان السلوك أدق كان قياسه أسهل.
+### 2. اربطه بمقياس موجود
+اسأل: أي رقم نتابعه بالفعل يتأثر بهذا السلوك؟ قد يكون الأخطاء أو إعادة التشغيل أو التأخيرات أو الشكاوى أو دوران العمالة أو زمن الاستجابة. لا تخترع مقياسًا جديدًا إن كان لديك مقياس جاهز، فالرقم الموجود له تاريخ تقارن به.
+### 3. سجّل قراءة الأساس قبل الدورة
+خذ قيمة المقياس لآخر ثلاثة أشهر قبل التدريب، وسجّل نتيجة قائمة الملاحظة الأولى للفريق. بدون قراءة الأساس لن تستطيع أن تقول إن شيئًا تغيّر.
+### 4. جهّز قائمة ملاحظة قصيرة
+من ثلاثة إلى خمسة بنود، كل بند سلوك يُرى بالعين، ويجيب عنه المدير المباشر بـ «دائمًا» أو «أحيانًا» أو «أبدًا». تجد نموذجًا بعد قليل.
+### 5. اجعل المدير المباشر شريكًا
+التدريب وحده لا يغيّر السلوك إذا عاد المشرف إلى مدير لا يطلب هذا السلوك ولا يلاحظه. اطلب من المدير قبل الدورة أن يعرف السلوك المستهدف، وأن يخصص خمس دقائق أسبوعيًا لملاحظته.
+### 6. قِس بعد 30 يومًا وبعد 90 يومًا
+قراءة الثلاثين يومًا تنبّهك إن كان الفريق يتراجع، فتتدخل بتذكير أو جلسة قصيرة. قراءة التسعين يومًا هي التي تدخل التقرير.
+### 7. انتبه للعوامل الأخرى
+إذا تحسّن المقياس فقد يكون السبب موسمًا هادئًا أو نظامًا جديدًا. أبسط حل أن تقارن بفريق مشابه لم يتدرّب إن وُجد، وأن تكتب في التقرير أي تغييرات أخرى حدثت في الفترة نفسها. الصراحة هنا ترفع مصداقية التقرير ولا تضعفها.
+
+## مثال توضيحي
+هذا مثال افتراضي لتوضيح الفكرة، وليس نتيجة فعلية لعميل. فريق مشرفي مستودع يعاني من أخطاء في تجهيز الطلبات عند تغيير الورديات.
+- السلوك المستهدف: تسليم الوردية بمذكرة مكتوبة من خمسة بنود.
+- المقياس: عدد أخطاء التجهيز لكل ألف طلب.
+- قراءة الأساس: متوسط الأشهر الثلاثة التي سبقت الدورة.
+- بعد 30 يومًا: يراجع مدير المستودع نسبة الورديات التي سُلّمت بمذكرة.
+- بعد 90 يومًا: نقارن أخطاء التجهيز بقراءة الأساس ونكتب التقرير.
+
+## قائمة ملاحظة نموذجية لتسليم الوردية
+يملؤها المدير المباشر مرة أسبوعيًا لمدة أسبوعين متتاليين.
+- هل سلّم المشرف المهام المفتوحة بمذكرة مكتوبة؟
+- هل ذكرت المذكرة المشكلات التي لم تُحل وما يلزم لإغلاقها؟
+- هل طلب المشرف المستلم أن يعيد ما فهمه؟
+- هل خُصص الوقت المتفق عليه للتسليم؟
+
+## ماذا تكتب في تقرير الـ 90 يومًا؟
+تقرير من صفحة أو صفحتين يكفي، ويضم خمسة أجزاء:
+- السلوك المستهدف والمقياس، بالصيغة نفسها التي اتفقتم عليها قبل الدورة.
+- قراءة الأساس وقراءة التسعين يومًا جنبًا إلى جنب.
+- نتيجة قائمة الملاحظة عند 30 يومًا وعند 90 يومًا.
+- أي عوامل أخرى قد تكون أثّرت في الرقم.
+- توصية واضحة: نكمل كما هو، أو نقوّي المتابعة، أو نبحث عن سبب آخر غير التدريب.
+
+## أخطاء شائعة
+- الاكتفاء بقياس الرضا.
+- اختيار مقياس لا يتأثر بالسلوك المستهدف.
+- ترك المدير المباشر خارج الصورة.
+- الوعد بنسبة تحسّن قبل معرفة قراءة الأساس.
+- إخفاء النتائج التي لم تتحسّن، وهي غالبًا أكثر ما يفيد القرار التالي.
+
+## وماذا لو لم يتغيّر شيء؟
+قد يعني ذلك أن السلوك لم يترسخ بعد فتحتاج إلى متابعة أطول. وقد يعني أن المشكلة ليست في المهارة أصلًا، بل في الأدوات أو عبء العمل أو الحوافز أو الإجراءات. وهذا بالضبط ما يكشفه [تحليل الاحتياجات التدريبية](/ar/tna/) قبل التدريب، ولذلك نبدأ به.
+
+## كيف نطبّق هذا في Polaris
+في برنامج [Skills in Action](/ar/skills/) نتفق معكم على السلوك والمقياس قبل الجلسة الأولى، ونعمل على السلوك في محاكاة بحالات من عملياتكم، ثم نعود بعد 90 يومًا بتقرير يقول ما تغيّر وما لم يتغيّر. وأول نصف يوم تجريبي مع فريق واحد مجاني.
+"""),
 ]
 
 CSS = """
@@ -294,7 +366,11 @@ article li{margin-bottom:.45em}
 footer{border-top:1px solid var(--stone);padding:26px 0;margin-top:50px;font-size:.95rem;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{color:inherit}
+.fig{margin:1.6em 0}.fig svg{width:100%;height:auto;border-radius:10px}
 .en{direction:ltr;unicode-bidi:isolate;font-family:"Source Sans 3","IBM Plex Sans Arabic",sans-serif}
+html[lang=en]{--body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif}
+html[lang=en] body{line-height:1.7;font-size:18px}
+html[lang=en] h1,html[lang=en] h2,html[lang=en] h3{line-height:1.25}
 @media (max-width:720px){.site-header .wrap{flex-wrap:wrap;padding-top:10px;padding-bottom:10px;gap:10px 18px}.nav{margin-inline-start:0;width:100%;order:3;gap:14px}.nav a{font-size:.9rem}.btn{margin-inline-start:auto}}
 """
 
@@ -310,7 +386,8 @@ HEAD = """<!doctype html>
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="{ogtype}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{site}/assets/favicon-192.png">
+<meta property="og:image" content="{site}{img}">
+{alt}
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -350,7 +427,31 @@ FOOT = """</main>
 LATIN = re.compile(r"[A-Za-z][A-Za-z0-9&.\-]*(?:[ /][A-Za-z0-9&.\-]+)*")
 def esc(t):
     return html.escape(t, quote=False)
-def render(body):
+
+FIG_LABELS = {
+ "ar": ("قبل الدورة", "قراءة الأساس", "بعد 30 يومًا", "متابعة وتصحيح", "بعد 90 يومًا", "تقرير بما تغيّر", "الجدول الزمني لقياس أثر التدريب: قراءة الأساس قبل الدورة، ثم متابعة بعد 30 يومًا، ثم تقرير بعد 90 يومًا"),
+ "en": ("Before the course", "Baseline reading", "Day 30", "Check and correct", "Day 90", "Report on what changed", "Timeline for measuring training impact: a baseline before the course, a check at 30 days, a report at 90 days"),
+}
+def figure(lang):
+    a1,a2,b1,b2,c1,c2,alt = FIG_LABELS[lang]
+    pts = [(110,a1,a2),(320,b1,b2),(530,c1,c2)]
+    if lang == "ar":
+        pts = [(530,a1,a2),(320,b1,b2),(110,c1,c2)]
+    svg = '<svg viewBox="0 0 640 190" role="img" aria-label="%s" xmlns="http://www.w3.org/2000/svg"><rect width="640" height="190" rx="10" fill="#E3EEF8"/>' % html.escape(alt)
+    svg += '<path d="M110 70 H530" stroke="#0672BA" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>'
+    for i,(x,t1,t2) in enumerate(pts):
+        fill = "#06AED2" if i == 2 else "#0B4F82"
+        svg += '<circle cx="%d" cy="70" r="14" fill="%s" stroke="#fff" stroke-width="3"/>' % (x, fill)
+        svg += '<text x="%d" y="120" text-anchor="middle" font-family="IBM Plex Sans Arabic,Source Sans 3,sans-serif" font-size="17" font-weight="700" fill="#0B4F82">%s</text>' % (x, t1)
+        svg += '<text x="%d" y="146" text-anchor="middle" font-family="IBM Plex Sans Arabic,Source Sans 3,sans-serif" font-size="15" fill="#4D6378">%s</text>' % (x, t2)
+    svg += '</svg>'
+    return '<figure class="fig">' + svg + '</figure>'
+
+def inline(t):
+    t = esc(t)
+    return re.sub(r"\[([^\]]+)\]\((/[^)\s]*)\)", r'<a href="\2">\1</a>', t)
+
+def render(body, lang="ar"):
     out, in_ul = [], False
     for raw in body.strip().split("\n"):
         line = raw.strip()
@@ -359,35 +460,45 @@ def render(body):
         if line.startswith("- "):
             if not in_ul:
                 out.append("<ul>"); in_ul = True
-            out.append("<li>" + esc(line[2:]) + "</li>"); continue
+            out.append("<li>" + inline(line[2:]) + "</li>"); continue
         if in_ul:
             out.append("</ul>"); in_ul = False
         if line.startswith("### "):
             out.append("<h3>" + esc(line[4:]) + "</h3>")
         elif line.startswith("## "):
             out.append("<h2>" + esc(line[3:]) + "</h2>")
+        elif line == "[[fig]]":
+            out.append(figure(lang))
         else:
-            out.append("<p>" + esc(line) + "</p>")
+            out.append("<p>" + inline(line) + "</p>")
     if in_ul:
         out.append("</ul>")
     return "\n".join(out)
 
-def page_head(title, desc, url, ogtype, jsonld="", cur=""):
-    return HEAD.format(title=html.escape(title), desc=html.escape(desc), url=url, ogtype=ogtype, site=SITE, jsonld=jsonld, cur=cur)
+def page_head(title, desc, url, ogtype, jsonld="", cur="", img="/assets/favicon-192.png", alt=""):
+    return HEAD.format(title=html.escape(title), desc=html.escape(desc), url=url, ogtype=ogtype, site=SITE, jsonld=jsonld, cur=cur, img=img, alt=alt)
 
 os.makedirs("articles", exist_ok=True)
 open("articles/articles.css", "w", encoding="utf-8").write(CSS.strip() + "\n")
+LASTMOD = {}
+EN_PAGES = {"measure-training-impact-90-days"}
 urls = [SITE + "/", SITE + "/tna/", SITE + "/articles/"]
 for a in ARTICLES:
     url = f"{SITE}/articles/{a['slug']}/"
     urls.append(url)
+    adate = a.get("date", DATE)
+    LASTMOD[url] = adate
     pname, plink, ptext = PROG[a["prog"]]
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": a["title"], "description": a["desc"], "inLanguage": "ar",
-          "datePublished": DATE, "dateModified": DATE, "mainEntityOfPage": url,
+          "datePublished": adate, "dateModified": adate, "mainEntityOfPage": url,
           "author": {"@type": "Organization", "name": "Polaris Human Development", "url": SITE},
           "publisher": {"@type": "Organization", "name": "Polaris Human Development", "logo": {"@type": "ImageObject", "url": SITE + "/assets/polaris-logo.png"}}}
     related = [b for b in ARTICLES if b["prog"] == a["prog"] and b is not a]
-    h = page_head(a["title"], a["desc"], url, "article", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>")
+    alt = ""
+    if a["slug"] in EN_PAGES:
+        enurl = f"{SITE}/en/articles/{a['slug']}/"
+        alt = f'<link rel="alternate" hreflang="ar" href="{url}">\n<link rel="alternate" hreflang="en" href="{enurl}">\n<link rel="alternate" hreflang="x-default" href="{enurl}">'
+    h = page_head(a["title"], a["desc"], url, "article", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>", img=a.get("img", "/assets/favicon-192.png"), alt=alt)
     h += f"""<section class="lead"><div class="wrap">
   <p class="crumb"><a href="/">الرئيسية</a> / <a href="/articles/">المقالات</a></p>
   <span class="topic">{esc(TOPIC[a['prog']])}</span>
@@ -399,15 +510,15 @@ for a in ARTICLES:
 </article>
 <aside class="cta"><div>
   <p>{esc(ptext)}</p>
-  <a class="btn" href="{plink}">تفاصيل البرنامج</a>
+  <a class="btn" href="{plink}">تفاصيل البرنامج</a> &nbsp; <a href="/ar/tna/">أو ابدأ بالتحليل المجاني</a>
 </div></aside>
-<nav class="more" aria-label="مقالات ذات صلة">
+""" + ("""<nav class="more" aria-label="مقالات ذات صلة">
   <h2>اقرأ أيضًا</h2>
   <ul>
 """ + "\n".join(f'    <li><a href="/articles/{b["slug"]}/">{esc(b["title"])}</a></li>' for b in related) + """
   </ul>
 </nav>
-""" + FOOT
+""" if related else "") + FOOT
     os.makedirs(f"articles/{a['slug']}", exist_ok=True)
     open(f"articles/{a['slug']}/index.html", "w", encoding="utf-8").write(h)
 
@@ -421,7 +532,7 @@ idx += """<section class="lead"><div class="wrap">
 </div></section>
 <div class="wrap">
 """
-for key in ("lss", "sc", "sim"):
+for key in ("skills", "lss", "sc", "sim"):
     idx += f'<section class="group"><h2>{esc(TOPIC[key])}</h2>\n<ul class="cards">\n'
     for a in ARTICLES:
         if a["prog"] == key:
@@ -430,8 +541,53 @@ for key in ("lss", "sc", "sim"):
 idx += "</div>\n" + FOOT
 open("articles/index.html", "w", encoding="utf-8").write(idx)
 
+
+EN_ARTICLES = {
+ "measure-training-impact-90-days": dict(
+  title="How to measure training impact after 90 days: a practical guide for training managers",
+  desc="A feedback form measures satisfaction, not change. Seven practical steps to measure the effect of training on behaviour and results after 90 days, with an example and a checklist.",
+  body=open("en_body.md", encoding="utf-8").read(), date="2026-12-03", img="/assets/email/banner-skills.png")}
+EN_HEAD_FIX = [('<html lang="ar" dir="rtl">', '<html lang="en" dir="ltr">'), ("القائمة الرئيسية", "Main menu"), ("الصفحة الرئيسية", "home"),
+ ('<a href="/#programmes">البرامج</a>', '<a href="/#programmes">Programmes</a>'), ('<a href="/articles/">المقالات</a>', '<a href="/articles/">Articles (Arabic)</a>'),
+ ('<a href="/tna/">تحليل الاحتياجات مجانًا</a>', '<a href="/tna/">Free needs analysis</a>'), ('<a href="/#contact">تواصل معنا</a>', '<a href="/#contact">Contact</a>'), (">واتساب<", ">WhatsApp<")]
+for slug, e in EN_ARTICLES.items():
+    ar = [x for x in ARTICLES if x["slug"] == slug][0]
+    url = f"{SITE}/en/articles/{slug}/"
+    arurl = f"{SITE}/articles/{slug}/"
+    urls.append(url); LASTMOD[url] = e["date"]
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": e["title"], "description": e["desc"], "inLanguage": "en",
+          "datePublished": e["date"], "dateModified": e["date"], "mainEntityOfPage": url,
+          "author": {"@type": "Organization", "name": "Polaris Human Development", "url": SITE},
+          "publisher": {"@type": "Organization", "name": "Polaris Human Development", "logo": {"@type": "ImageObject", "url": SITE + "/assets/polaris-logo.png"}}}
+    alt = f'<link rel="alternate" hreflang="en" href="{url}">\n<link rel="alternate" hreflang="ar" href="{arurl}">\n<link rel="alternate" hreflang="x-default" href="{url}">'
+    h = page_head(e["title"], e["desc"], url, "article", '<script type="application/ld+json">' + json.dumps(ld) + "</script>", img=e["img"], alt=alt)
+    h += f"""<section class="lead"><div class="wrap">
+  <p class="crumb"><a href="/">Home</a> / Training impact</p>
+  <span class="topic">Measuring training impact</span>
+  <h1>{esc(e['title'])}</h1>
+  <p>{esc(e['desc'])}</p>
+  <p class="crumb"><a href="{arurl}" hreflang="ar" lang="ar">اقرأ بالعربية</a></p>
+</div></section>
+<article>
+{render(e['body'], "en")}
+</article>
+<aside class="cta"><div>
+  <p>Skills in Action from Polaris: soft skills training for supervisors and team leaders, with a report after 90 days on what changed. The first half-day pilot is free.</p>
+  <a class="btn" href="/skills/">About the programme</a> &nbsp; <a href="/tna/">or start with the free analysis</a>
+</div></aside>
+""" + FOOT
+    for a_, b_ in EN_HEAD_FIX:
+        h = h.replace(a_, b_)
+    os.makedirs(f"en/articles/{slug}", exist_ok=True)
+    open(f"en/articles/{slug}/index.html", "w", encoding="utf-8").write(h)
+
+EXTRA = [("/skills/", "2026-12-03"), ("/ar/skills/", "2026-12-03"), ("/ar/tna/", "2026-12-03"), ("/privacy/", "2026-11-23")]
+for p_, d_ in EXTRA:
+    urls.append(SITE + p_); LASTMOD[SITE + p_] = d_
+LASTMOD[SITE + "/tna/"] = "2026-12-03"; LASTMOD[SITE + "/articles/"] = "2026-12-03"
+
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
-    f"  <url><loc>{u}</loc><lastmod>{DATE}</lastmod></url>\n" for u in urls) + "</urlset>\n"
+    f"  <url><loc>{u}</loc><lastmod>{LASTMOD.get(u, DATE)}</lastmod></url>\n" for u in urls) + "</urlset>\n"
 open("sitemap.xml", "w", encoding="utf-8").write(sm)
 open("robots.txt", "w", encoding="utf-8").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
 print(len(ARTICLES), "articles,", len(urls), "urls")

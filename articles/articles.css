@@ -46,6 +46,9 @@ article li{margin-bottom:.45em}
 footer{border-top:1px solid var(--stone);padding:26px 0;margin-top:50px;font-size:.95rem;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{color:inherit}
+.fig{margin:1.6em 0}.fig svg{width:100%;height:auto;border-radius:10px}
 .en{direction:ltr;unicode-bidi:isolate;font-family:"Source Sans 3","IBM Plex Sans Arabic",sans-serif}
+html[lang=en]{--body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif}
+html[lang=en] body{line-height:1.7;font-size:18px}
+html[lang=en] h1,html[lang=en] h2,html[lang=en] h3{line-height:1.25}
 @media (max-width:720px){.site-header .wrap{flex-wrap:wrap;padding-top:10px;padding-bottom:10px;gap:10px 18px}.nav{margin-inline-start:0;width:100%;order:3;gap:14px}.nav a{font-size:.9rem}.btn{margin-inline-start:auto}}
-:is(h1,h2,h3){font-weight:500!important}
