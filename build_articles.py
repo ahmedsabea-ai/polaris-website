@@ -581,7 +581,7 @@ for slug, e in EN_ARTICLES.items():
     os.makedirs(f"en/articles/{slug}", exist_ok=True)
     open(f"en/articles/{slug}/index.html", "w", encoding="utf-8").write(h)
 
-EXTRA = [("/skills/", "2026-12-03"), ("/ar/skills/", "2026-12-03"), ("/ar/tna/", "2026-12-03"), ("/privacy/", "2026-11-23")]
+EXTRA = [("/skills/", "2026-12-03"), ("/ar/skills/", "2026-12-03"), ("/ar/tna/", "2026-12-03"), ("/privacy/", "2026-11-23"), ("/tna-template/", "2026-12-03"), ("/ar/tna-template/", "2026-12-03")]
 for p_, d_ in EXTRA:
     urls.append(SITE + p_); LASTMOD[SITE + p_] = d_
 LASTMOD[SITE + "/tna/"] = "2026-12-03"; LASTMOD[SITE + "/articles/"] = "2026-12-03"

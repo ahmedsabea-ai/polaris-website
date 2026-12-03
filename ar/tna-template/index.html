@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>قالب تحليل الاحتياجات التدريبية المجاني (Excel) | Polaris Human Development</title>
+<meta name="description" content="قالب Excel مجاني من ورقة واحدة يرتّب فجوات القدرات في فريقك ويبيّن أيها يعالجه التدريب. بنفس طريقة تحليلنا عبر الإنترنت.">
+<link rel="canonical" href="https://polarishd.co/ar/tna-template/">
+<link rel="alternate" hreflang="en" href="https://polarishd.co/tna-template/">
+<link rel="alternate" hreflang="ar" href="https://polarishd.co/ar/tna-template/">
+<link rel="alternate" hreflang="x-default" href="https://polarishd.co/tna-template/">
+<meta property="og:type" content="website"><meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="قالب تحليل الاحتياجات التدريبية المجاني (Excel) | Polaris Human Development">
+<meta property="og:description" content="قالب Excel مجاني من ورقة واحدة يرتّب فجوات القدرات في فريقك ويبيّن أيها يعالجه التدريب. بنفس طريقة تحليلنا عبر الإنترنت.">
+<meta property="og:url" content="https://polarishd.co/ar/tna-template/">
+<meta property="og:image" content="https://polarishd.co/assets/email/banner-skills.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0B4F82;--deep:#0F3556;--nile:#0672BA;--gold:#06AED2;--stone:#E3EEF8;--ink:#12263A;--muted:#4D6378;--display:"Baskervville",Georgia,"Times New Roman",serif;--body:"Source Sans 3",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--body);font-size:18px;line-height:1.7;color:var(--ink);background:#fff}
+a{color:var(--nile)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header.top{border-bottom:1px solid var(--stone);padding:12px 0}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px}
+header.top img{height:44px;width:auto;display:block}
+header.top a.back{font-weight:500;text-decoration:none}
+h1,h2,h3{font-family:var(--display);line-height:1.18;margin:0}
+.hero{background:linear-gradient(180deg,var(--deep),var(--night));color:#fff;padding:84px 0 76px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hv{width:100%;height:auto;display:block}
+.si{display:block;width:100%;height:auto;margin-bottom:16px;border-radius:8px}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);font-weight:700;letter-spacing:-.015em;max-width:18ch}
+.hero p{max-width:56ch;font-size:1.15rem;color:#D2E6F6;margin:22px 0 0}
+.btn{display:inline-block;margin-top:30px;background:var(--gold);color:#04202E;font-weight:700;text-decoration:none;padding:14px 26px;border-radius:6px}
+.btn:hover{background:#3CC3E0}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+section{padding:72px 0}
+section h2{font-size:clamp(1.55rem,2.9vw,2.15rem);font-weight:700;margin-bottom:14px;color:var(--ink)}
+.lead{max-width:62ch;color:var(--muted);font-size:1.08rem;margin:0}
+.steps{list-style:none;counter-reset:s;margin:38px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.steps li{counter-increment:s;border-top:4px solid var(--gold);padding-top:16px}
+.steps li::before{content:counter(s);display:block;font-family:var(--display);font-weight:700;font-size:1.6rem;color:var(--nile);line-height:1.1;margin-bottom:6px}
+.steps h3{font-size:1.2rem;margin-bottom:8px}
+.steps p{margin:0 0 10px;color:var(--muted);font-size:1rem}
+.steps .out{margin-top:12px;font-weight:600;color:var(--ink);font-size:.95rem}
+.band{background:var(--stone)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:30px}
+.two h3{font-size:1.2rem;margin-bottom:10px}
+ul.tick{margin:0;padding:0;list-style:none}
+ul.tick li{position:relative;padding-inline-start:26px;margin:.55em 0}
+ul.tick li::before{content:"";position:absolute;inset-inline-start:2px;top:.55em;width:10px;height:10px;background:var(--gold);transform:rotate(45deg)}
+.note{border-inline-start:4px solid var(--gold);background:var(--stone);padding:18px 22px;max-width:64ch;margin-top:30px;border-radius:0 8px 8px 0}
+.note p{margin:0}
+.cta{background:var(--deep);color:#fff;text-align:left}
+.cta h2{color:#fff}
+.cta p{color:#D2E6F6;max-width:56ch}
+footer{background:var(--deep);color:#A9CCE8;padding:26px 0 40px;font-size:.92rem;border-top:1px solid rgba(255,255,255,.14)}
+footer a{color:#D2E6F6}
+@media (max-width:820px){.hero .wrap{grid-template-columns:1fr}.hv{max-width:420px}.steps{grid-template-columns:1fr}.two{grid-template-columns:1fr;gap:34px}section{padding:56px 0}.hero{padding:64px 0 56px}}
+:is(h1,h2,h3){font-weight:500!important}
+html[lang=ar]{--display:"IBM Plex Sans Arabic","Source Sans 3",Tahoma,sans-serif;--body:"IBM Plex Sans Arabic","Source Sans 3",Tahoma,sans-serif}
+html[lang=ar] body{line-height:1.9;font-size:17px}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{line-height:1.5;letter-spacing:0}
+html[lang=ar] .hero h1{max-width:20ch}
+html[lang=ar] .cta{text-align:start}
+html[lang=ar] .note{border-radius:8px 0 0 8px}
+.ltr{direction:ltr;unicode-bidi:isolate}
+.hero .wrap.single{grid-template-columns:1fr}
+.formbox{background:#fff;border:1px solid var(--stone);border-radius:10px;padding:8px;max-width:560px}
+.formbox iframe{display:block;width:100%;border:0;min-height:430px}
+.fine{font-size:.88rem;color:var(--muted);max-width:56ch;margin-top:12px}
+.dl{display:inline-block;margin-top:18px}
+table.t{border-collapse:collapse;width:100%;margin-top:18px;font-size:.95rem}
+table.t th,table.t td{border:1px solid #C6CFDA;padding:.5em .7em;text-align:start}
+table.t th{background:var(--stone)}
+</style></head>
+<body>
+<header class="top"><div class="wrap"><a href="/"><img src="/assets/polaris-logo.png" alt="Polaris Human Development" width="1299" height="462"></a><span><a class="back" href="/tna-template/" hreflang="en" lang="en">English</a> &nbsp; <a class="back" href="/">الموقع الرئيسي</a></span></div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div>
+<h1>قالب تحليل الاحتياجات التدريبية المجاني</h1>
+<p>ملف Excel من ورقة واحدة يرتّب فجوات القدرات في فريقك ويبيّن أيها يعالجه التدريب. يعتمد الطريقة نفسها في تحليلنا عبر الإنترنت، فتستطيع تشغيله بنفسك أو عرضه على إدارتك.</p>
+</div>
+<div><div class="formbox"><iframe src="https://07696ea7.sibforms.com/serve/MUIFAMbjJfGcIHkVboSQFaQDd1XyQV3zsYcYJ-dplYncyDMj3KHc_EVzQy-eqO6aVopoRhLY7ygTmlq04D60WbirO46MItpf-achRhjSD_ty7wwydDN76wCK614gp_59bCRyXE21nXp-077s7wd3bmPDa9C6mctIX4z_UU6LgemiqtjvO1aegPwPtsyb6Zv5tVyHYbw5KJla1AjPzg==" title="Template sign-up form" loading="lazy" scrolling="auto" allowfullscreen></iframe></div><p class="fine" style="color:#D2E6F6">سنرسل لك رابط تأكيد على بريدك. بعد التأكيد تحصل على القالب، ويُضاف عنوانك إلى قائمتنا لنرسل لك مقالات تدريبية من وقت لآخر. يمكنك إلغاء الاشتراك في أي وقت. راجع <a href="/privacy/" style="color:#fff">إشعار الخصوصية</a>.</p></div>
+</div></div>
+
+<section><div class="wrap">
+<h2>ماذا يحتوي القالب</h2>
+<ul class="tick" style="max-width:62ch;margin-top:18px">
+<li>ورقة تقييم جاهزة لما يصل إلى 14 قدرة أو سلوكًا، والمعادلة مبنية فيها</li>
+<li>قوائم منسدلة تُبقي الدرجات بين 1 و5</li>
+<li>تصنيف تلقائي للأولوية: عالية أو متوسطة أو منخفضة</li>
+<li>عمود للسؤال الذي يحسم الميزانية: هل يعالج التدريب هذه الفجوة؟</li>
+<li>ورقة تعليمات قصيرة وصف واحد كمثال محلول (النص داخل الملف بالإنجليزية)</li>
+</ul>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>كيف يعمل الترتيب</h2>
+<p class="lead">تعطي لكل قدرة ثلاثة أرقام، ويضربها القالب في رقم أولوية واحد، فترتفع إلى الأعلى الفجوة المهمة والكبيرة والتي تمس عددًا كبيرًا من الناس.</p>
+<table class="t"><tr><th>ما تدخله</th><th>المقياس</th><th>المعنى</th></tr>
+<tr><td>الأهمية</td><td>من 1 إلى 5</td><td>مقدار تأثير القدرة في النتيجة التي تريدها</td></tr>
+<tr><td>المستوى الحالي</td><td>من 1 إلى 5</td><td>مدى اتساق الفريق في ممارستها اليوم</td></tr>
+<tr><td>معامل الوصول</td><td>0.6 أو 0.8 أو 1</td><td>عدد من تمسّهم الفجوة: قلة، أو كثيرون، أو الجميع تقريبًا</td></tr></table>
+<p style="margin-top:18px"><b>درجة الأولوية = الأهمية × (5 − المستوى الحالي) × معامل الوصول.</b> الدرجة 12 فأكثر عالية، ومن 6 إلى 11.9 متوسطة، وأقل من 6 منخفضة. مثال: أهمية 5 ومستوى حالي 2 ووصول 1 تعطي 5 × 3 × 1 = 15، وهي أولوية عالية.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>قبل أن تحجز دورة: هل يعالج التدريب المشكلة؟</h2>
+<p class="lead">التدريب يسدّ فجوات المعرفة والمهارة، ولا يعالج نقص الأدوات أو زيادة عبء العمل أو الحوافز التي تكافئ سلوكًا خاطئًا أو الإجراءات غير الواضحة. لكل بند عالٍ أو متوسط اكتب ما يلزم توافره غير التدريب، وسجّل القيمة الحالية للنتيجة التي تتابعها لتقارنها بعد 90 يومًا. شرحنا الطريقة في مقال <a href="/articles/measure-training-impact-90-days/">كيف تقيس أثر التدريب بعد 90 يومًا</a>.</p>
+<p class="lead" style="margin-top:18px">تفضّل طريقة أسرع؟ <a href="/ar/tna/">التحليل عبر الإنترنت</a> يرتّب لك الأولويات ويعطيك تقريرًا قابلًا للطباعة في حوالي 10 دقائق.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><span class="ltr">© 2026 Polaris for Human Development</span> &nbsp; <a href="mailto:info@polarishd.co">info@polarishd.co</a> &nbsp; <a class="ltr" href="tel:+201028332844">010 2833 2844</a></div></footer>
+</body></html>
